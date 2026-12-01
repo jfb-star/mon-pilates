@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-09-14 08:32:59+0000\n"
+"PO-Revision-Date: 2026-11-11 07:20:58+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,94 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: fr\n"
 "Project-Id-Version: Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release)\n"
+
+#: includes/migrations/class-wc-stripe-express-checkout-password-cleanup.php:619
+msgid "No customer passwords were reset. A notice with this information is also available in the WordPress admin."
+msgstr "Aucun mot de passe client n’a été réinitialisé. Une notification contenant cette information est également disponible dans l’administration WordPress."
+
+#: includes/migrations/class-wc-stripe-express-checkout-password-cleanup.php:610
+msgid "[WooCommerce Stripe] Customer password data removed from order records"
+msgstr "[WooCommerce Stripe] Données de mots de passe clients supprimées des enregistrements de commandes"
+
+#: includes/class-wc-stripe-payment-method-configurations.php:560
+msgid "Unable to update payment method configuration."
+msgstr "Impossible de mettre à jour la configuration des moyens de paiement."
+
+#: includes/class-wc-stripe-payment-method-configurations.php:526
+msgid "No primary payment method configuration found."
+msgstr "Aucune configuration principale des moyens de paiement trouvée."
+
+#: includes/class-wc-stripe-order-handler.php:637
+msgid "Stripe reports this payment as successful or still processing, but the payment confirmation never reached this site (e.g. a missed webhook). The order was updated from Stripe instead of being auto-cancelled as unpaid."
+msgstr "Stripe indique que ce paiement a réussi ou est toujours en cours de traitement, mais la confirmation du paiement n’est jamais parvenue à ce site (par exemple, en raison d’un webhook non reçu). La commande a été mise à jour à partir de Stripe au lieu d’être automatiquement annulée pour défaut de paiement."
+
+#: includes/agentic-commerce/class-wc-stripe-agentic-commerce-product-mapper.php:1192
+msgid "Locations not covered by your other zones"
+msgstr "Emplacements non couverts par vos autres zones"
+
+#: includes/agentic-commerce/class-wc-stripe-agentic-commerce-product-mapper.php:878
+#: includes/agentic-commerce/class-wc-stripe-agentic-commerce-product-mapper.php:997
+msgid "(unnamed zone)"
+msgstr "(zone sans nom)"
+
+#. translators: %s: shipping zone name
+#: includes/agentic-commerce/class-wc-stripe-agentic-commerce-feed-preview.php:169
+msgid "We cannot precompute a shipping price for shipping zone \"%s\", so we cannot send any shipping costs to Stripe."
+msgstr "Nous ne pouvons pas calculer à l’avance les frais d’expédition pour la zone d’expédition « %s ». Nous ne pouvons donc pas transmettre de frais d’expédition à Stripe."
+
+#: includes/admin/class-wc-stripe-settings-controller.php:153
+#: build/upe-settings.js:1
+msgid "An issue occurred generating a connection to Stripe. Please try again."
+msgstr "Un problème est survenu lors de la création d’une connexion à Stripe. Veuillez réessayer."
+
+#: includes/admin/class-wc-stripe-settings-controller.php:129
+msgid "Your session has expired. Please reload the page and try again."
+msgstr "Votre session a expiré. Veuillez recharger la page et réessayer."
+
+#. translators: 1) HTML anchor open tag 2) HTML anchor closing tag
+#: includes/admin/class-wc-stripe-admin-notices.php:506
+msgid "WooCommerce Stripe - Automatic reconfiguration of your test-mode webhook was skipped because its signing secret in your settings was set manually. Please verify your test webhook configuration in the Stripe Dashboard, or %1$sre-configure your webhooks%2$s to let the plugin manage them."
+msgstr "WooCommerce Stripe - La reconfiguration automatique de votre webhook en mode TEST a été ignorée, car son secret de signature a été défini manuellement dans vos réglages. Veuillez vérifier la configuration de votre webhook TEST dans le tableau de bord Stripe, ou %1$sreconfigurer vos webhooks%2$s pour permettre à l’extension de les gérer."
+
+#. translators: 1) HTML anchor open tag 2) HTML anchor closing tag
+#: includes/admin/class-wc-stripe-admin-notices.php:498
+msgid "WooCommerce Stripe - Automatic reconfiguration of your live-mode webhook was skipped because its signing secret in your settings was set manually. Please verify your live webhook configuration in the Stripe Dashboard, or %1$sre-configure your webhooks%2$s to let the plugin manage them."
+msgstr "WooCommerce Stripe - La reconfiguration automatique de votre webhook en mode LIVE a été ignorée, car son secret de signature a été défini manuellement dans vos réglages. Veuillez vérifier la configuration de votre webhook LIVE dans le tableau de bord Stripe, ou %1$sreconfigurer vos webhooks%2$s pour permettre à l’extension de les gérer."
+
+#. translators: 1) HTML anchor open tag 2) HTML anchor closing tag
+#: includes/admin/class-wc-stripe-admin-notices.php:479
+msgid "WooCommerce Stripe - Your test-mode webhook endpoint saved in your settings no longer exists in your Stripe account, so test order updates from Stripe are not being received. Please %1$sre-configure your webhooks%2$s."
+msgstr "WooCommerce Stripe - Le point de terminaison de votre webhook en mode TEST enregistré dans vos réglages n’existe plus dans votre compte Stripe. Les mises à jour des commandes de test provenant de Stripe ne sont donc pas reçues. Veuillez %1$sreconfigurer vos webhooks%2$s."
+
+#. translators: 1) HTML anchor open tag 2) HTML anchor closing tag
+#: includes/admin/class-wc-stripe-admin-notices.php:471
+msgid "WooCommerce Stripe - Your live-mode webhook endpoint saved in your settings no longer exists in your Stripe account, so live order updates from Stripe are not being received. Please %1$sre-configure your webhooks%2$s."
+msgstr "WooCommerce Stripe - Le point de terminaison de votre webhook en mode LIVE enregistré dans vos réglages n’existe plus dans votre compte Stripe. Les mises à jour des commandes réelles provenant de Stripe ne sont donc pas reçues. Veuillez %1$sreconfigurer vos webhooks%2$s."
+
+#: includes/admin/class-wc-stripe-admin-notices.php:207
+msgid "No customer passwords were reset."
+msgstr "Aucun mot de passe client n’a été réinitialisé."
+
+#. translators: %d: affected customer account count
+#: includes/admin/class-wc-stripe-admin-notices.php:203
+#: includes/migrations/class-wc-stripe-express-checkout-password-cleanup.php:615
+msgid "%d customer account was identified as still using a password that appeared in the removed data."
+msgid_plural "%d customer accounts were identified as still using a password that appeared in the removed data."
+msgstr[0] "%d compte client a été identifié comme utilisant encore un mot de passe qui figurait dans les données supprimées."
+msgstr[1] "%d comptes clients ont été identifiés comme utilisant encore un mot de passe qui figurait dans les données supprimées."
+
+#: includes/admin/class-wc-stripe-admin-notices.php:199
+#: includes/migrations/class-wc-stripe-express-checkout-password-cleanup.php:611
+msgid "WooCommerce Stripe removed account password data from order records."
+msgstr "WooCommerce Stripe a supprimé les données de mots de passe des comptes des enregistrements de commandes."
+
+#: includes/admin/class-wc-rest-stripe-agentic-commerce-controller.php:158
+msgid "Whether to automatically redirect shoppers to the store for products with add-ons / configurators."
+msgstr "Indique s’il faut rediriger automatiquement les clients vers la boutique pour les produits comportant des options supplémentaires ou des configurateurs."
+
+#: includes/admin/class-wc-rest-stripe-agentic-commerce-controller.php:153
+msgid "Whether to automatically exclude products with add-ons / configurators from the feed."
+msgstr "Indique s’il faut exclure automatiquement du flux les produits comportant des options supplémentaires ou des configurateurs."
 
 #: includes/compat/trait-wc-stripe-subscriptions.php:905
 msgid "Stripe: abandoned renewal payment retries because the payment lock has expired."
@@ -125,6 +213,11 @@ msgstr "Montant payé par le client dans sa devise locale après conversion par 
 #: includes/payment-methods/class-wc-stripe-express-checkout-element.php:730
 msgid "Payment method updated to %s."
 msgstr "Moyen de paiement remplacé par %s."
+
+#. translators: 1: opening checkout link, 2: closing checkout link
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:468
+msgid "Please go to the %1$scheckout page%2$s, fill in the required fields, and complete your order from there."
+msgstr "Veuillez accéder à la %1$spage de paiement%2$s, remplir les champs obligatoires et finaliser votre commande depuis cette page."
 
 #: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:609
 msgid "This product cannot be added to the cart."
@@ -3490,6 +3583,11 @@ msgstr "Stripe P24"
 #: includes/class-wc-stripe.php:736
 msgid "Stripe Bancontact"
 msgstr "Stripe Bancontact"
+
+#. translators: %1$s Payment method, %2$s List of supported currencies
+#: includes/admin/class-wc-stripe-admin-notices.php:604
+msgid "%1$s is enabled - it requires store currency to be %2$s<br>"
+msgstr "%1$s est activé - la devise de la boutique doit être %2$s<br>"
 
 #: includes/class-wc-stripe.php:741
 msgid "Stripe Alipay"

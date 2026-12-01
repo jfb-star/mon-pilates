@@ -10,13 +10,12 @@
  * Domain Path: /i18n/languages/
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Version: 3.7.5
+ * Version: 3.7.7
  * Requires Plugins: woocommerce
  * Requires PHP: 7.4
  * Requires at least: 7.0
- * Tested up to: 7.1
- * WC requires at least: 11.0
- * WC tested up to: 11.2
+ * WC requires at least: 11.1
+ * WC tested up to: 11.3
  *
  * Copyright (c) 2017-2023 Automattic
  *
@@ -786,6 +785,8 @@ if ( ! class_exists( 'WC_Connect_Loader' ) ) {
 			add_action( 'admin_init', array( $this, 'admin_enqueue_scripts' ) );
 			add_action( 'admin_init', array( $this->nux, 'set_up_nux_notices' ) );
 			add_filter( 'all_plugins', array( $this, 'maybe_rename_plugin' ) );
+			// Last, so a later filter that returns null cannot discard the refusal.
+			add_filter( 'rest_dispatch_request', array( 'WC_Connect_Nux', 'restrict_tos_change_through_core_options' ), PHP_INT_MAX, 4 );
 
 			if ( WC_Connect_Nux::JETPACK_NOT_CONNECTED === $this->nux->get_jetpack_install_status() ) {
 				return;

@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Complianz GDPR/CCPA Cookie Consent Banner - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-13 10:42:56+0000\n"
+"PO-Revision-Date: 2026-11-25 13:48:26+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -11,17 +11,31 @@ msgstr ""
 "Language: nl\n"
 "Project-Id-Version: Plugins - Complianz GDPR/CCPA Cookie Consent Banner - Stable (latest release)\n"
 
-#: DNSMPD/class-DNSMPD.php:284
-msgid "Please select at least one request type."
-msgstr "Ten minste één aanvraagtype selecteren."
+#. translators: %s: name of the active Meta plugin (Meta Pixel for WordPress or
+#. Meta for WooCommerce).
+#: settings/config/fields-notices.php:228
+msgid "Because you're using %s, Complianz does not block the Meta pixel scripts. Instead, it controls the consent engine of the plugin: the pixel starts on hold and nothing is sent to Meta until marketing consent is given. After consent the events on hold are released, and after a refusal or a revoke the pixel is put on hold again."
+msgstr "Omdat je %s gebruikt, blokkeert Complianz de Meta pixelscripts niet. In plaats daarvan gebruikt hij de besturingselementen van de toestemmingsengine van de plugin: de pixel start in wachtstand en er wordt niets naar Meta verzonden totdat er marketingtoestemming is gegeven. Na toestemming worden de gebeurtenissen in wachtstand vrijgegeven en na een weigering of intrekking wordt de pixel weer in wachtstand gezet."
 
-#: DNSMPD/class-DNSMPD.php:425
-msgid "Too many requests. Please try again later."
-msgstr "Te veel aanvragen. Probeer het later opnieuw."
+#: settings/config/fields-notices.php:226
+msgid "Meta pixel consent"
+msgstr "Meta pixeltoestemming"
+
+#: DNSMPD/class-DNSMPD.php:323
+msgid "Something went wrong, please try again later."
+msgstr "Er ging iets fout, probeer het later nog eens."
 
 #: cookiebanner/settings.php:252
 msgid "When dismiss on scroll is enabled, the consent banner will be dismissed once the user scrolls 400 pixels down the page, which keeps cookies enabled. Note: this only applies to opt-out regions (e.g. CCPA). In opt-in regions (e.g. GDPR), the banner will remain visible until the user takes an action, regardless of this setting."
 msgstr "Wanneer negeren bij scrollen is ingeschakeld, wordt de toestemmingsbanner genegeerd zodra de gebruiker 400 pixels omlaag over de pagina scrollt, waardoor cookies ingeschakeld blijven. Let op: dit geldt alleen voor opt-outregio's (bijv. CCPA). In opt-inregio's (bijv. AVG/GDPR) blijft de banner zichtbaar totdat de gebruiker een actie onderneemt, ongeacht deze instelling."
+
+#: DNSMPD/class-DNSMPD.php:314
+msgid "Please select at least one request type."
+msgstr "Ten minste één aanvraagtype selecteren."
+
+#: DNSMPD/class-DNSMPD.php:464
+msgid "Too many requests. Please try again later."
+msgstr "Te veel aanvragen. Probeer het later opnieuw."
 
 #. translators: 1: site name, 2: document title, 3: date the PDF was generated
 #: documents/class-document.php:2081
@@ -107,13 +121,13 @@ msgid "Use Interactivity API navigation (experimental)"
 msgstr "Interactivity API-navigatie gebruiken (experimenteel)"
 
 #. translators: 1: date, 2: time
-#: cookiebanner/class-banner-loader.php:1488
+#: cookiebanner/class-banner-loader.php:1660
 msgid "%1$s at %2$s"
 msgstr "%1$s om %2$s"
 
 #: cookie/class-scan.php:1140
-msgid "Your free plan covers only 50 posts. Upgrade to scan your full site and automatically keep your cookie policy up to date with live cookiedatabase.org sync, avoid manual configuration and lower compliance risks. Get 40% OFF with code SC4N1T4LL. Limited Offer, Get it Now!"
-msgstr "Je gratis abonnement dekt slechts 50 berichten. Upgraden om je volledige site te scannen en je cookiebeleid automatisch up-to-date te houden met live synchronisatie van cookiedatabase.org, handmatige configuratie te vermijden en compliance-risico's te verlagen. Verkrijg 40% KORTING met code SC4N1T4LL. Beperkt aanbod, pak het nu!"
+msgid "Your free plan covers only 50 posts. Upgrade to scan your full site and automatically keep your cookie policy up to date with live cookiedatabase.org sync, avoid manual configuration and lower compliance risks. Get 10% OFF with code SC4N1T4LL. Limited Offer, Get it Now!"
+msgstr "Je gratis abonnement dekt alleen 50 berichten. Je kunt upgraden om je volledige site te scannen en je cookiebeleid automatisch up-to-date te houden met live cookiedatabase.org-sync, handmatige configuratie te vermijden en compliance-risico's te verlagen. Verkrijg 10% KORTING met code SC4N1T4LL. Beperkte aanbieding, Verkrijg het nu!"
 
 #: websitescan/class-wsc-settings.php:43
 msgid "Activate the Website Scan first to use background scanning."
@@ -307,7 +321,7 @@ msgstr "Bekijk en beheer Verwerkersovereenkomsten met %1$sComplianz GDPR Premium
 msgid "we recommend using our <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"%2$s\">online support form</a> instead."
 msgstr "wij raden aan in plaats daarvan ons <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"%2$s\">online ondersteuningsformulier</a> te gebruiken."
 
-#: config/warnings.php:466
+#: config/warnings.php:602
 msgid "Clarity Consent Mode V2 is now available. Please enable it in the wizard."
 msgstr "Clarity Consent mode V2 is nu beschikbaar. Schakel deze functie in via de wizard."
 
@@ -330,16 +344,16 @@ msgstr "Van kracht vanaf 31 oktober 2025; bekijk hoe het werkt."
 #: settings/config/fields-notices.php:184
 msgid ""
 "You have enabled TCF. Please check the do's and don'ts regarding customizations:\n"
-"\t\t                     <a href='https://complianz.io/customizing-the-tcf-banner/?utm_source=tipstricks&utm_medium=plugin&utm_campaign=articles&utm_id=66&utm_content=tcf' target='_blank' aria-label='Read more about TCF customization guidelines'>Read more about TCF customization guidelines</a>"
+"\t\t                     <a href='https://complianz.io/help/wordpress/customization/customizing-the-tcf-banner/?utm_source=tipstricks&utm_medium=plugin&utm_campaign=articles&utm_id=66&utm_content=tcf' target='_blank' aria-label='Read more about TCF customization guidelines'>Read more about TCF customization guidelines</a>"
 msgstr ""
-"Je hebt TCF ingeschakeld. Bekijk de do's en don'ts met betrekking tot aanpassingen: \n"
-"\t\t <a href='https://complianz.io/customizing-the-tcf-banner/?utm_source=tipstricks&utm_medium=plugin&utm_campaign=articles&utm_id=66&utm_content=tcf' target='_blank' aria-label='Read more about TCF customization guidelines'>Lees meer over de richtlijnen voor TCF aanpassingen</a>"
+"Je hebt TCF ingeschakeld. Bekijk de do's en don'ts met betrekking tot aanpassingen:\n"
+"\t\t                     <a href='https://complianz.io/help/wordpress/customization/customizing-the-tcf-banner/?utm_source=tipstricks&utm_medium=plugin&utm_campaign=articles&utm_id=66&utm_content=tcf' target='_blank' aria-label='Lees meer over de TCF-aanpassingsrichtlijnen'>Lees meer over de TCF-aanpassingsrichtlijnen</a>"
 
-#: class-admin.php:352 class-admin.php:353 functions.php:2059
+#: class-admin.php:358 class-admin.php:359 functions.php:2265
 msgid "Read more about %s"
 msgstr "Lees meer over %s"
 
-#: class-admin.php:351
+#: class-admin.php:357
 msgid "this topic"
 msgstr "dit onderwerp"
 
@@ -347,7 +361,7 @@ msgstr "dit onderwerp"
 msgid "No date available"
 msgstr "Geen datum beschikbaar"
 
-#: functions.php:2060
+#: functions.php:2266
 msgid "Read more about %s service on Cookie Database"
 msgstr "Lees meer over de %s dienst op Cookie Database"
 
@@ -355,11 +369,11 @@ msgstr "Lees meer over de %s dienst op Cookie Database"
 msgid "Read more about TCF purposes on Cookie Database"
 msgstr "Lees meer over TCF-doelen op Cookie Database"
 
-#: settings/settings.php:671
+#: settings/settings.php:672
 msgid "A simple, but in-depth wizard will configure a Terms and Conditions page for your website or for those of your clients."
 msgstr "Een eenvoudige, maar diepgaande wizard configureert een algemene voorwaarden pagina voor je site of voor die van je klanten."
 
-#: settings/settings.php:670
+#: settings/settings.php:671
 msgid "Configure your own Terms and Conditions."
 msgstr "Configureer je eigen voorwaarden en condities."
 
@@ -379,7 +393,7 @@ msgstr "Het is mogelijk dat het forceren van dit script in de header configurati
 msgid "TCF enabled: Review customization guidelines"
 msgstr "TCF ingeschakeld: richtlijnen voor beoordeling customizer"
 
-#: cookie/class-scan.php:1053 settings/build/7489.8b66493b8afaa11ab12d.js:1
+#: cookie/class-scan.php:1053 settings/build/7489.2b740d21022678e77bdd.js:1
 msgid "Pending"
 msgstr "In afwachting"
 
@@ -454,8 +468,8 @@ msgid "Privacy laws"
 msgstr "Privacywetten"
 
 #: websitescan/class-wsc-notices.php:78 websitescan/class-wsc-notices.php:87
-#: settings/build/120.107809cc1de500717322.js:1
-#: settings/build/8447.b60d5f6a29e5004d6adc.js:1
+#: settings/build/120.35577e3013896dd59212.js:1
+#: settings/build/8447.09ab47116ad0fe2b74a7.js:1
 msgid "In the latest release of Complianz, we introduce our newest Website Scan. This scan will not only retrieve services and cookies but also help you configure our plugin and keep you up-to-date if changes are made that might need legal changes."
 msgstr "In de nieuwste versie van Complianz introduceren we onze nieuwste sitescan. Deze scan haalt niet alleen diensten en cookies op, maar helpt je ook bij het configureren van onze plugin en houdt je op de hoogte als er wijzigingen worden doorgevoerd die mogelijk wettelijke aanpassingen nodig hebben."
 
@@ -569,7 +583,7 @@ msgstr "Ben je niet langer de beheerder van de site? <a href=\"%1$s\" target=\"_
 msgid "Read more about %1$sthe soft cookie wall%2$s."
 msgstr "Lees verder over %1$sde zachte cookiewall%2$s."
 
-#: config/warnings.php:457
+#: config/warnings.php:593
 msgid "You might see a notice about Complianz when debugging your WordPress website. Although not a breaking issue, please know we're attending to this issue."
 msgstr "Je ziet misschien een bericht over Complianz tijdens het debuggen van je WordPress site. Hoewel het geen kritiek probleem is, weet dat we aan dit probleem werken."
 
@@ -637,7 +651,7 @@ msgstr "Bewerk video afspeellijst"
 msgid "Insert video playlist"
 msgstr "Voeg video afspeellijst in"
 
-#: upgrade/upgrade-to-pro.php:223 upgrade/upgrade-to-pro.php:255
+#: upgrade/upgrade-to-pro.php:214 upgrade/upgrade-to-pro.php:246
 msgid "SSL & Security"
 msgstr "SSL & beveiliging"
 
@@ -673,9 +687,9 @@ msgstr "Denk je dat je gegevens gecompromitteerd zijn? Is een beveiligingsincide
 msgid "Improve Security"
 msgstr "Beveiliging verbeteren"
 
-#: settings/config/menu.php:502 settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/6644.8d05858030ca2cd4752a.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/config/menu.php:502 settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/6644.1cb82f2245dd2bfc46cd.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Multisite"
 msgstr "Multisite"
 
@@ -965,7 +979,7 @@ msgstr ""
 "Je staat op het punt om deze items naar de prullenbak te verplaatsen.\n"
 "  'Annuleren' om te stoppen, 'OK' om te verwijderen."
 
-#: upgrade/upgrade-to-pro.php:227 upgrade/upgrade-to-pro.php:259
+#: upgrade/upgrade-to-pro.php:218 upgrade/upgrade-to-pro.php:250
 msgid "Really Simple Security - Lightweight plugin, heavyweight features."
 msgstr "Really Simple Security - Lichtgewicht plugin, zware functies."
 
@@ -1304,6 +1318,10 @@ msgstr "Ondersteuning formulier"
 msgid "About Data Breach Reports"
 msgstr "Over datalek rapporten"
 
+#: settings/config/fields/integrations/services.php:14
+msgid "Complianz is built to be easily configured, with automatic background processes, integrations and a wizard for specific questions. But this is WordPress, a million different configurations sometimes ask for custom implementations. We have collected many custom implementations from our contributors, and have written an article for anyone who wants to make their own integration."
+msgstr "Complianz is ontwikkeld om privacy configuratie zo makkelijk mogelijk te maken, door achtergrond scans, integraties en een wizard voor specifieke vragen. Maar uiteenlopende WordPress configuraties vragen soms om custom implementaties. We hebben veel custom implementaties van onze contributors verzameld en een artikel geschreven voor iedereen die zijn eigen integratie wil maken."
+
 #: settings/config/fields/tools/placeholders.php:102
 #: settings/config/fields/tools/placeholders.php:126
 msgid "Custom placeholders"
@@ -1325,15 +1343,11 @@ msgstr "Data verzoeken exporteren"
 msgid "Export Records of Consent"
 msgstr "Toestemmingsregister exporteren"
 
-#: settings/config/fields/integrations/services.php:14
-msgid "Complianz is built to be easily configured, with automatic background processes, integrations and a wizard for specific questions. But this is WordPress, a million different configurations sometimes ask for custom implementations. We have collected many custom implementations from our contributors, and have written an article for anyone who wants to make their own integration."
-msgstr "Complianz is ontwikkeld om privacy configuratie zo makkelijk mogelijk te maken, door achtergrond scans, integraties en een wizard voor specifieke vragen. Maar uiteenlopende WordPress configuraties vragen soms om custom implementaties. We hebben veel custom implementaties van onze contributors verzameld en een artikel geschreven voor iedereen die zijn eigen integratie wil maken."
-
-#: settings/config/fields/tools/security.php:14 settings/settings.php:682
+#: settings/config/fields/tools/security.php:14 settings/settings.php:683
 msgid "Leverage your SSL certificate to the fullest, with health checks, security headers, hardening, vulnerability detection and more."
 msgstr "Maak optimaal gebruik van je SSL-certificaat, met site health checks, beveiligingsheaders, hardening, detectie van kwetsbaarheden en meer."
 
-#: settings/config/fields/tools/security.php:12 settings/settings.php:681
+#: settings/config/fields/tools/security.php:12 settings/settings.php:682
 msgid "Lightweight plugin. Heavyweight security features."
 msgstr "Lichtgewicht plugin. Zwaargewicht beveiligingsfuncties."
 
@@ -1509,7 +1523,7 @@ msgstr "Persoonsgegevens verkopen"
 msgid "About notifications"
 msgstr "Over meldingen"
 
-#: integrations/admin/integrations.php:362 settings/config/menu.php:141
+#: integrations/admin/integrations.php:381 settings/config/menu.php:141
 #: websitescan/class-wsc-scanner.php:1372
 #: websitescan/class-wsc-scanner.php:1381
 #: websitescan/class-wsc-scanner.php:1390
@@ -1602,7 +1616,7 @@ msgstr "Deze e-mail is een bevestiging dat e-mail berichten waarschijnlijk je in
 msgid "Learn more about our features!"
 msgstr "Leer verder over onze functies!"
 
-#: functions.php:2977
+#: functions.php:3205
 msgid "In September 2023 the Quebec bill 64 will be enforced in Canada. In order to keep your site compliant, %sopt-in must be implemented for Canada%s. Please Navigate to the %sWizard%s and enable opt-in for Canada."
 msgstr "In september 2023 wordt Quebec bill 64 van kracht in Canada. Om ervoor te zorgen dat je site aan de regels voldoet, moet %sopt-in voor Canada%s worden geïmplementeerd. Navigeer naar de %sWizard%s en schakel opt-in voor Canada in."
 
@@ -1690,9 +1704,8 @@ msgstr "Banner B"
 #: cookiebanner/admin/cookiebanner.php:287
 #: cookiebanner/admin/cookiebanner.php:288 settings/config/menu.php:187
 #: settings/build/3971.f173d21aaaef9f14a0c2.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8525.bc15a016c86dcfac5e56.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Consent Banner"
 msgstr "Consent banner"
 
@@ -1700,19 +1713,19 @@ msgstr "Consent banner"
 msgid "New cookie"
 msgstr "Nieuwe cookie"
 
-#: config/warnings.php:233
+#: config/warnings.php:369
 msgid "Migrate.js, which allowed a smooth upgrade to 6.0, has been deprecated."
 msgstr "Migrate.js, dat een soepele upgrade naar 6.0 mogelijk maakte, is uitgefaseerd."
 
-#: config/warnings.php:253
+#: config/warnings.php:389
 msgid "Please check if your REST API is loading correctly. Your site currently is using the slower Ajax fallback method to load the settings."
 msgstr "Controleer of de REST API correct wordt geladen. Je site gebruikt momenteel de langzamere Ajax fallback methode om de instellingen te laden."
 
-#: config/warnings.php:280
+#: config/warnings.php:416
 msgid "Please review your cookies for changes."
 msgstr "Controleer wijzigingen in cookies."
 
-#: config/warnings.php:304
+#: config/warnings.php:440
 msgid "Harden your website and quickly detect vulnerabilities with Really Simple Security"
 msgstr "Beveilig je site en detecteer snel kwetsbaarheden met Really Simple Security"
 
@@ -1764,7 +1777,7 @@ msgstr "California (CPRA)"
 msgid "The WP Maps Pro integration has changed with the help of the authors of WP Maps, please check your implementation."
 msgstr "De integratie van WP Maps Pro is veranderd met de hulp van de auteurs van WP Maps, controleer je implementatie."
 
-#: functions.php:2978
+#: functions.php:3206
 msgid "Please be aware that this will activate opt-in for Canada, altering the banner and blocking non-functional scripts and cookies prior to consent. Please check the front-end of your site after activating opt-in."
 msgstr "Houd er rekening mee dat dit opt-in activeert voor Canada, waardoor de banner wordt gewijzigd en niet-functionele scripts en cookies worden geblokkeerd voordat er toestemming is gegeven. Controleer de front-end van je site na het activeren van opt-in."
 
@@ -1772,7 +1785,7 @@ msgstr "Houd er rekening mee dat dit opt-in activeert voor Canada, waardoor de b
 msgid "This will apply an opt-in mechanism for all visitors from Canada, as required by Quebec bill 64."
 msgstr "Dit zal een opt-in mechanisme toepassen voor alle bezoekers uit Canada, zoals vereist door Quebec bill 64."
 
-#: class-admin.php:186
+#: class-admin.php:192
 msgid "It is highly recommended that you back up your data before updating to the Beta version. Beta versions are not intended for production environments or critical systems. They are best suited for users who are willing to explore new features and provide feedback."
 msgstr "Het wordt sterk aanbevolen om een back-up van je gegevens te maken voordat je de Bèta versie gaat updaten. Bèta versies zijn niet bedoeld voor productieomgevingen of kritieke systemen. Ze zijn het meest geschikt voor gebruikers die bereid zijn nieuwe functies te verkennen en feedback te geven."
 
@@ -1780,7 +1793,7 @@ msgstr "Het wordt sterk aanbevolen om een back-up van je gegevens te maken voord
 msgid "Do you target visitors from Jersey or Guernsey?"
 msgstr "Richt je je op bezoekers uit Jersey of Guernsey?"
 
-#: cookiebanner/class-cookiebanner.php:1436
+#: cookiebanner/class-cookiebanner.php:1505
 msgid "Click button to enable {service}"
 msgstr "Klik op de knop om {service} in te schakelen."
 
@@ -1792,7 +1805,7 @@ msgstr "Ja, met Clarity"
 msgid "Enter your Clarity project ID"
 msgstr "Voer je Clarity project ID in"
 
-#: upgrade/upgrade-to-pro.php:547
+#: upgrade/upgrade-to-pro.php:575
 msgid "Could not rename folder!"
 msgstr "Kon de map niet hernoemen!"
 
@@ -1821,11 +1834,11 @@ msgid "Yes (recommended)"
 msgstr "Ja (aanbevolen)"
 
 #. translators: %s is a placeholder for the anchor link.
-#: config/warnings.php:271
+#: config/warnings.php:407
 msgid "Google Fonts requires your attention."
 msgstr "Google Fonts heeft je aandacht nodig."
 
-#: integrations/admin/integrations.php:428
+#: integrations/admin/integrations.php:447
 msgid "We have enabled integrations for plugins and services, please double-check your configuration."
 msgstr "We hebben integraties ingeschakeld voor plugins en diensten, controleer je configuratie nogmaals."
 
@@ -1838,7 +1851,7 @@ msgid "If you enable this setting, a consent banner will be enabled, if needed."
 msgstr "Wanneer je deze instelling inschakelt, wordt een consent banner vertoond indien vereist."
 
 #. translators: %s is a placeholder for the anchor link.
-#: config/warnings.php:271
+#: config/warnings.php:407
 msgid "We have added additional support and recommend reviewing your settings."
 msgstr "We hebben aanvullende ondersteuning toegevoegd en raden je aan je instellingen na te kijken."
 
@@ -1847,7 +1860,7 @@ msgid "You can always enable and disable the Consent Banner when styling the Con
 msgstr "Je kunt de Consent Banner altijd in-/uitschakelen wanneer je aan het instellen bent, via Consent Banner instellingen."
 
 #. translators: %s is a placeholder for the anchor link.
-#: config/warnings.php:271
+#: config/warnings.php:407
 msgid "Please read this %1$sarticle%2$s to read our position on self-hosting Google Fonts and Privacy by Design."
 msgstr "Lees dit %1$sartikel%2$s om onze positie over zelf gehoste Google Fonts en Privacy by Design te lezen."
 
@@ -1864,9 +1877,9 @@ msgid "If enabled, the plugin will visualize stored records of consent."
 msgstr "Indien ingeschakeld, zal de plugin toestemming statistieken visualiseren."
 
 #: settings/config/fields/wizard/general.php:417 settings/config/menu.php:431
-#: settings/config/menu.php:445 settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/6644.8d05858030ca2cd4752a.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/config/menu.php:445 settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/6644.1cb82f2245dd2bfc46cd.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Records of Consent"
 msgstr "Toestemmingsregister"
 
@@ -1891,22 +1904,22 @@ msgctxt "Legal document cookie policy"
 msgid "On our website, we have included content to promote web pages (e.g. “like”, “pin”) or share (e.g. “tweet”) on social networks. This content is embedded with code derived from third parties and places cookies. This content might store and process certain information for personalized advertising."
 msgstr "Op onze site hebben wij inhoud opgenomen om webpagina's te promoten (bijv. \"vind ik leuk\", \"pin\") of te delen (bijv. \"tweet\") op sociale netwerken. Deze inhoud is ingesloten met code die afkomstig is van derden en plaatst cookies. Deze inhoud kan bepaalde informatie opslaan en verwerken voor gepersonaliseerde reclame."
 
-#: config/warnings.php:429
+#: config/warnings.php:565
 msgid "Create a Privacy Statement and other Legal Documents with Complianz."
 msgstr "Maak een privacyverklaring en andere juridische documenten met Complianz."
 
-#: config/warnings.php:226
+#: config/warnings.php:362
 msgid "Your PHP version is lower than the recommended PHP version. Some features are not available. Support for this PHP version will be dropped soon."
 msgstr "Je PHP versie is lager dan de aanbevolen PHP versie. Sommige functies zijn niet beschikbaar. Ondersteuning voor deze PHP versie zal binnenkort worden stopgezet."
 
-#: cookie/class-scan.php:1076 functions.php:1481
-#: settings/build/11.0454e6190815ab97a863.js:1
-#: settings/build/4186.a959c1006ecf552af9d7.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/4644.60adfb6f2f928a90aaf9.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
-#: settings/build/9487.3475edc1a754829f7d9b.js:1
-#: settings/build/index.ffa16e3f0b63253769b4.js:1
+#: cookie/class-scan.php:1076 functions.php:1525
+#: settings/build/11.343658ecc01a5a5d2721.js:1
+#: settings/build/4186.631686d5ae79d8e73af9.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/4644.d225d5fe5b14988be16e.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
+#: settings/build/9487.94091d8c955c27f71f2c.js:1
+#: settings/build/index.c0f8ac284253d29c8079.js:1
 msgid "Upgrade"
 msgstr "Upgrade"
 
@@ -2000,10 +2013,10 @@ msgid "Global opt-out"
 msgstr "Wereldwijde opt-out"
 
 #: DNSMPD/class-admin-DNSMPD.php:407
-#: settings/build/1624.3c5fe3c74d3a18cb21f7.js:1
-#: settings/build/3068.362e83fba0d68c894d81.js:1
-#: settings/build/7234.7bd187219c2cbf23c357.js:1
-#: settings/build/8550.17834e1f38b524395ca8.js:1
+#: settings/build/1624.f8d3105430b9688ac04c.js:1
+#: settings/build/3068.03664bb2c808e086df04.js:1
+#: settings/build/7234.ed0834a3f8f6b887707b.js:1
+#: settings/build/8550.dc088c6786c593821b13.js:1
 msgid "Date"
 msgstr "Datum"
 
@@ -2020,9 +2033,9 @@ msgid "Do not sell my info"
 msgstr "Verkoop mijn info niet"
 
 #: settings/config/menu.php:312 settings/config/menu.php:317
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/6644.8d05858030ca2cd4752a.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/6644.1cb82f2245dd2bfc46cd.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Data Requests"
 msgstr "Gegevens verzoeken"
 
@@ -2068,12 +2081,12 @@ msgstr "Inhoud van e-mail gebruikt voor e-mailmeldingen van gegevens verzoeken."
 msgid "This will enable Data Requests Forms for your Privacy Statements."
 msgstr "Dit zal data verzoekformulieren voor je privacyverklaringen inschakelen."
 
-#: cookiebanner/class-cookiebanner.php:1426
+#: cookiebanner/class-cookiebanner.php:1495
 msgctxt "as in: click to accept marketing cookies"
 msgid "marketing"
 msgstr "marketing"
 
-#: cookiebanner/class-cookiebanner.php:1425
+#: cookiebanner/class-cookiebanner.php:1494
 msgctxt "as in: click to accept statistics cookies"
 msgid "statistics"
 msgstr "statistieken"
@@ -2188,7 +2201,7 @@ msgstr "Klik om marketingcookies te accepteren."
 msgid "Select the optimal placeholder ratio for your site."
 msgstr "Selecteer de optimale plaatshouder beeldverhouding voor je site."
 
-#: config/warnings.php:378
+#: config/warnings.php:514
 msgid "Your site is not configured to show a consent banner at the moment."
 msgstr "Je site is op dit moment niet geconfigureerd om een consent banner te tonen."
 
@@ -2221,143 +2234,143 @@ msgstr "Privacyverklaring (ZA)"
 msgid "View preferences"
 msgstr "Bekijk voorkeuren"
 
-#: config/warnings.php:398
+#: config/warnings.php:534
 msgid "Your uploads folder is not writable. Complianz needs this folder to save the consent banner CSS."
 msgstr "Je uploads map is niet schrijfbaar. Complianz vereist schrijfrechten naar deze map voor de consent banner CSS."
 
-#: upgrade/upgrade-to-pro.php:676
+#: upgrade/upgrade-to-pro.php:704
 msgid "Your license key has reached its activation limit."
 msgstr "Je licentiesleutel heeft de activatie limiet bereikt."
 
-#: upgrade/upgrade-to-pro.php:673
+#: upgrade/upgrade-to-pro.php:701
 msgid "This appears to be an invalid license key for this plugin."
 msgstr "Dit lijkt een ongeldige licentiesleutel te zijn voor deze plugin."
 
-#: upgrade/upgrade-to-pro.php:670
+#: upgrade/upgrade-to-pro.php:698
 msgid "Your license is not active for this URL."
 msgstr "Je licentie is niet actief voor deze URL."
 
-#: upgrade/upgrade-to-pro.php:667
+#: upgrade/upgrade-to-pro.php:695
 msgid "Invalid license."
 msgstr "Ongeldige licentie."
 
-#: upgrade/upgrade-to-pro.php:664
+#: upgrade/upgrade-to-pro.php:692
 msgid "Missing license."
 msgstr "Missende licentie."
 
-#: upgrade/upgrade-to-pro.php:661
+#: upgrade/upgrade-to-pro.php:689
 msgid "Your license key has been disabled."
 msgstr "Je licentiesleutel is gedeactiveerd."
 
 #. translators: %s: license expiry date.
-#: upgrade/upgrade-to-pro.php:655
+#: upgrade/upgrade-to-pro.php:683
 msgid "Your license key expired on %s."
 msgstr "Je licentiesleutel is verlopen op %s."
 
-#: upgrade/upgrade-to-pro.php:646 upgrade/upgrade-to-pro.php:679
+#: upgrade/upgrade-to-pro.php:674 upgrade/upgrade-to-pro.php:707
 msgid "An error occurred, please try again."
 msgstr "Er is een fout opgetreden, probeer het opnieuw."
 
 #. translators: %1$s: opening link tag, %2$s: closing link tag.
-#: mailer/class-mail.php:71 upgrade/upgrade-to-pro.php:471
-#: upgrade/upgrade-to-pro.php:472
+#: mailer/class-mail.php:71 upgrade/upgrade-to-pro.php:499
+#: upgrade/upgrade-to-pro.php:500
 msgid "An error occurred:"
 msgstr "Er is een fout opgetreden:"
 
 #: settings/media/wp_enqueue_media_override.php:165
-#: upgrade/upgrade-to-pro.php:469 settings/build/1027.fe60a53dd1859c304e1d.js:1
-#: settings/build/2980.e2a9d9a3e4172d41890f.js:1
-#: settings/build/6281.e3026b666bbd34daccdb.js:1
+#: upgrade/upgrade-to-pro.php:497 settings/build/1027.cc7c30ba8fe533dd21eb.js:1
+#: settings/build/2980.a821ae48d0901d34b25f.js:1
+#: settings/build/6281.82d0b1acf45f90f7d684.js:1
 msgid "Cancel"
 msgstr "Annuleren"
 
-#: upgrade/upgrade-to-pro.php:466
+#: upgrade/upgrade-to-pro.php:494
 msgid "Visit Dashboard"
 msgstr "Dashboard tonen"
 
-#: upgrade/upgrade-to-pro.php:455 settings/build/9487.3475edc1a754829f7d9b.js:1
+#: upgrade/upgrade-to-pro.php:483 settings/build/9487.94091d8c955c27f71f2c.js:1
 msgid "Installing"
 msgstr "Installeren"
 
-#: upgrade/upgrade-to-pro.php:427
+#: upgrade/upgrade-to-pro.php:455
 msgid "Recommended by Really Simple Plugins"
 msgstr "Aanbevolen door Really Simple Plugins"
 
-#: upgrade/upgrade-to-pro.php:317
+#: upgrade/upgrade-to-pro.php:345
 msgid "Installation finished"
 msgstr "Installatie afgerond"
 
 #. translators: %1$s: opening link tag, %2$s: closing link tag.
-#: upgrade/upgrade-to-pro.php:472
+#: upgrade/upgrade-to-pro.php:500
 msgid "Check your %1$slicense%2$s."
 msgstr "Controleer je %1$slicentie%2$s."
 
 #. translators: %1$s: opening link tag, %2$s: closing link tag.
-#: upgrade/upgrade-to-pro.php:471
+#: upgrade/upgrade-to-pro.php:499
 msgid "Install %1$sManually%2$s."
 msgstr "Installeer %1$shandmatig%2$s."
 
-#: upgrade/upgrade-to-pro.php:186
+#: upgrade/upgrade-to-pro.php:177
 msgid "Failed to activate plugin"
 msgstr "De plugin kan niet geactiveerd worden"
 
-#: upgrade/upgrade-to-pro.php:185
+#: upgrade/upgrade-to-pro.php:176
 msgid "Plugin activated"
 msgstr "Plugin geactiveerd"
 
-#: upgrade/upgrade-to-pro.php:184
+#: upgrade/upgrade-to-pro.php:175
 msgid "Activating plugin..."
 msgstr "Plugin activeren..."
 
-#: upgrade/upgrade-to-pro.php:179
+#: upgrade/upgrade-to-pro.php:170
 msgid "Failed to install plugin"
 msgstr "De plugin kan niet geïnstalleerd worden"
 
-#: upgrade/upgrade-to-pro.php:178
+#: upgrade/upgrade-to-pro.php:169
 msgid "Plugin installed"
 msgstr "Plugin geïnstalleerd"
 
-#: upgrade/upgrade-to-pro.php:177
+#: upgrade/upgrade-to-pro.php:168
 msgid "Installing plugin..."
 msgstr "Plugin installeren..."
 
-#: upgrade/upgrade-to-pro.php:172 upgrade/upgrade-to-pro.php:768
+#: upgrade/upgrade-to-pro.php:163 upgrade/upgrade-to-pro.php:796
 msgid "Failed to gather package information"
 msgstr "Het is niet gelukt om pakketinformatie te verzamelen"
 
-#: upgrade/upgrade-to-pro.php:171
+#: upgrade/upgrade-to-pro.php:162
 msgid "Package information retrieved"
 msgstr "Pakketinformatie opgehaald"
 
-#: upgrade/upgrade-to-pro.php:170
+#: upgrade/upgrade-to-pro.php:161
 msgid "Retrieving package information..."
 msgstr "Ophalen van pakket informatie..."
 
-#: upgrade/upgrade-to-pro.php:165
+#: upgrade/upgrade-to-pro.php:156
 msgid "License invalid"
 msgstr "Licentie ongeldig"
 
-#: upgrade/upgrade-to-pro.php:164
+#: upgrade/upgrade-to-pro.php:155
 msgid "License valid"
 msgstr "Licentie geldig"
 
-#: upgrade/upgrade-to-pro.php:163
+#: upgrade/upgrade-to-pro.php:154
 msgid "Validating license..."
 msgstr "Licentie valideren..."
 
-#: upgrade/upgrade-to-pro.php:157
+#: upgrade/upgrade-to-pro.php:148
 msgid "Able to create destination folder"
 msgstr "In staat om doelmap te maken"
 
-#: upgrade/upgrade-to-pro.php:156
+#: upgrade/upgrade-to-pro.php:147
 msgid "Checking if plugin folder exists..."
 msgstr "Controleren of de plugin map bestaat..."
 
-#: upgrade/upgrade-to-pro.php:158
+#: upgrade/upgrade-to-pro.php:149
 msgid "Destination folder already exists"
 msgstr "Bestemming map bestaat al"
 
-#: upgrade/upgrade-to-pro.php:242
+#: upgrade/upgrade-to-pro.php:233
 msgid "Configure your Cookie Notice, Cookie Consent and Cookie Policy with our Wizard and Site Scan. Supports GDPR, DSGVO, TTDSG, LGPD, POPIA, RGPD, CCPA and PIPEDA."
 msgstr "Configureer je cookie bericht, cookie toestemming en cookiebeleid met onze wizard en site scan. Ondersteunt AVG/GDPR, DSGVO, TTDSG, LGPD, POPIA, RGPD, CCPA en PIPEDA."
 
@@ -2369,11 +2382,11 @@ msgstr "Als je ervoor kiest om je Legal hub met Elementor Pro te maken zullen we
 msgid "Do you want to create a Legal Hub with Elementor Pro?"
 msgstr "Wil je een Legal Hub maken met Elementor Pro?"
 
-#: functions.php:392
+#: functions.php:436
 msgid "Based on your Analytics configuration you should fire Analytics on event cmplz_statistics."
 msgstr "Afhankelijk van je Analytics configuratie zou je Analytics op het cmplz_statistics event moeten afvuren."
 
-#: functions.php:390
+#: functions.php:434
 msgid "Based on your Analytics configuration you should fire Analytics on event cmplz_functional."
 msgstr "Afhankelijk van je Analytics configuratie zou je Analytics op het cmplz_functional event moeten afvuren."
 
@@ -2545,13 +2558,13 @@ msgstr "Ingeschakelde integraties"
 msgid "By design, IP anonymization is always enabled for GA4 properties."
 msgstr "In principe is IP-anonimisering altijd ingeschakeld voor GA4 eigendommen."
 
-#: config/warnings.php:450
+#: config/warnings.php:586
 msgid "Are you targeting multiple regions?"
 msgstr "Richt je je op meerdere regio's?"
 
-#: integrations/admin/integrations.php:235
-#: integrations/admin/integrations.php:248
-#: integrations/admin/integrations.php:263
+#: integrations/admin/integrations.php:243
+#: integrations/admin/integrations.php:256
+#: integrations/admin/integrations.php:271
 msgid "Example"
 msgstr "Voorbeeld"
 
@@ -2567,11 +2580,11 @@ msgstr "Je gebruikt Google Tag Manager. Dit betekent dat je Tag Manager dient te
 msgid "IP addresses are anonymized or let Complianz do this for me."
 msgstr "IP-adressen worden geanonimiseerd of laat Complianz dit voor mij doen."
 
-#: config/warnings.php:423
+#: config/warnings.php:559
 msgid "Are you showing ads on your site? Consider implementing TCF."
 msgstr "Toon je advertenties op je site? Overweeg TCF te implementeren."
 
-#: config/warnings.php:436
+#: config/warnings.php:572
 msgid "Legal compliance for webshops."
 msgstr "Juridische naleving voor webwinkels."
 
@@ -2579,7 +2592,7 @@ msgstr "Juridische naleving voor webwinkels."
 msgid "When checking all three checkboxes, we will set statistics to anonymous. Based on your region, statistics might be set before consent."
 msgstr "Als je alle drie de selectievakjes aanvinkt, worden statistieken op anoniem gezet. Afhankelijk van je regio kunnen statistieken worden ingesteld voordat toestemming is gegeven."
 
-#: config/warnings.php:443
+#: config/warnings.php:579
 msgid "Learn more about Google Consent Mode V2."
 msgstr "Leer verder over Google Consent Mode V2."
 
@@ -2587,7 +2600,7 @@ msgstr "Leer verder over Google Consent Mode V2."
 msgid "Learn more"
 msgstr "Lees verder"
 
-#: functions.php:466
+#: functions.php:510
 msgid "Not found"
 msgstr "Niet gevonden"
 
@@ -2763,7 +2776,7 @@ msgctxt "Legal document"
 msgid "confirmation of the existence of processing;"
 msgstr "bevestiging van het bestaan van de verwerking"
 
-#: config/warnings.php:248
+#: config/warnings.php:384
 msgid "Do Not Track and Global Privacy Control are respected."
 msgstr "Do Not Track en Global Privacy Control worden gerespecteerd."
 
@@ -2786,19 +2799,19 @@ msgid "This service does not process any personally identifiable information and
 msgstr "Deze dienst verwerkt geen persoonlijk identificeerbare informatie, en deelt geen gegevens met de dienstverlener."
 
 #: templates/cookiepolicy/cookies_row.php:6
-#: settings/build/5875.91c4e7bd6f21d7acee58.js:1
-#: settings/build/6729.cf9a5de16c95bb54265f.js:1
-#: settings/build/7102.849a814effa421d52ad7.js:1
+#: settings/build/5875.d8d6df95a00acacfae8a.js:1
+#: settings/build/6729.ff902095e037fda6fbda.js:1
+#: settings/build/7102.0e0a9eadd811120b16e8.js:1
 msgid "Expiration"
 msgstr "Expiratie"
 
 #. translators: %s is a placeholder for the compliance detected plugin name.
-#: config/warnings.php:417
+#: config/warnings.php:553
 msgid "As Complianz handles all the functionality this plugin provides, you should disable this plugin to prevent unexpected behaviour."
 msgstr "Aangezien Complianz alle functionaliteit afhandelt die deze plugin biedt, zou je deze plugin moeten uitschakelen om onverwacht gedrag te voorkomen."
 
 #. translators: %s is a placeholder for the compliance detected plugin name.
-#: config/warnings.php:417
+#: config/warnings.php:553
 msgid "We have detected the %s plugin on your website."
 msgstr "We hebben de %s plugin op je site gedetecteerd."
 
@@ -2835,7 +2848,7 @@ msgstr "POPIA"
 msgid "ZA"
 msgstr "ZA"
 
-#: config/warnings.php:409
+#: config/warnings.php:545
 msgid "We see you have enabled Google Maps as a service, but we can't find an integration. You can integrate manually if needed."
 msgstr "We zien dat je Google Maps als service hebt ingeschakeld, maar we kunnen geen integratie vinden. Je kunt handmatig integreren indien nodig."
 
@@ -2902,15 +2915,15 @@ msgstr "Voor meer informatie, %1$slees onze 5 tips%2$s over de locatie scan."
 msgid "The Complianz wizard will guide you through the necessary steps to configure your website for privacy legislation around the world. We designed the wizard to be comprehensible, without making concessions in legal compliance."
 msgstr "De Complianz wizard leidt je door de benodigde stappen om je site te configureren voor privacy wetgeving over de hele wereld. We hebben de wizard zo ontworpen dat hij begrijpelijk is, zonder concessies te doen aan wettelijke naleving."
 
-#: config/warnings.php:388
+#: config/warnings.php:524
 msgid "Pretty permalinks are not enabled on your site. This can cause issues with the REST API, used by Complianz."
 msgstr "Pretty permalinks zijn niet ingeschakeld voor je site. Dit kan problemen veroorzaken met de REST API, die gebruikt wordt door Complianz."
 
-#: config/warnings.php:355
+#: config/warnings.php:491
 msgid "After the issue has been resolved, please re-run a scan to clear this message."
 msgstr "Voer een nieuwe scan uit nadat het probleem is opgelost, om de melding te laten verdwijnen."
 
-#: config/warnings.php:298
+#: config/warnings.php:434
 msgid "All required pages have been generated."
 msgstr "Alle benodigde pagina's zijn gegenereerd."
 
@@ -2923,7 +2936,7 @@ msgstr "Reset"
 msgid "Enable GEO IP"
 msgstr "GeoIP inschakelen"
 
-#: config/warnings.php:299
+#: config/warnings.php:435
 msgid "Not all required pages have been generated."
 msgstr "Nog niet alle benodigde pagina's zijn gegenereerd."
 
@@ -2935,16 +2948,16 @@ msgstr "Wanneer inhoud wordt geladen met behulp van Ajax, zoals met een laad mee
 msgid "Restart plugin tour"
 msgstr "Herstart plugin rondleiding"
 
-#: config/warnings.php:261
+#: config/warnings.php:397
 msgid "You have currently selected an informal language, which will result in informal use of language on the legal documents. If you prefer the formal style, you can activate this in the general settings."
 msgstr "Je hebt op dit moment een informele taalvariant geselecteerd, wat resulteert in informeel taalgebruik in de juridische documenten. Indien je formeel taalgebruik prefereert dan kun je dit instellen in de algemene instellingen."
 
-#: config/warnings.php:289
+#: config/warnings.php:425
 msgid "No site scan has been completed yet."
 msgstr "Nog geen site scan afgerond."
 
 #. translators: %s is a placeholder for the last scan completed date.
-#: config/warnings.php:288
+#: config/warnings.php:424
 msgid "Last site scan completed on %s."
 msgstr "Laatste site scan afgerond op %s."
 
@@ -2956,7 +2969,7 @@ msgstr "Waar mogelijk wordt een plaatshouder geactiveerd. Je kunt het invoegen v
 msgid "In some countries, like Germany, Austria, Belgium or Spain, consent is required for statistics, even if the data is anonymized."
 msgstr "In bepaalde landen zoals Duitsland, Oostenrijk, België of Spanje is toestemming voor statistieken altijd vereist, ook als gegevens worden geanonimiseerd."
 
-#: functions.php:1109
+#: functions.php:1153
 msgid "the page source"
 msgstr "De pagina broncode"
 
@@ -2965,7 +2978,7 @@ msgid "Buttons"
 msgstr "Knoppen"
 
 #: cookiebanner/settings.php:603 cookiebanner/settings.php:633
-#: settings/build/7489.8b66493b8afaa11ab12d.js:1
+#: settings/build/7489.2b740d21022678e77bdd.js:1
 msgid "Inactive"
 msgstr "Inactief"
 
@@ -3031,7 +3044,7 @@ msgid "Appearance"
 msgstr "Weergave"
 
 #: settings/config/fields/tools/data.php:28
-#: settings/build/3785.2cb83f3ddada06ccdab1.js:1
+#: settings/build/3785.bfc6665bb49f01a43c82.js:1
 msgid "Import"
 msgstr "Import"
 
@@ -3063,18 +3076,18 @@ msgstr "Rondje"
 msgid "Border"
 msgstr "Rand"
 
-#: class-admin.php:360 settings/build/120.107809cc1de500717322.js:1
-#: settings/build/1677.cd28a4c734b45fece83b.js:1
-#: settings/build/2113.57df2719160fb0f464e5.js:1
-#: settings/build/2299.9af58071ae8d6d5b5d6e.js:1
-#: settings/build/2397.87d6045aebd437c44bca.js:1
-#: settings/build/3424.9de330ff57de650969a8.js:1
-#: settings/build/5664.1d409e2a32547b1f4606.js:1
-#: settings/build/6231.2b124dfbfdbc4a5ad2f6.js:1
-#: settings/build/8447.b60d5f6a29e5004d6adc.js:1
-#: settings/build/8772.ed1662840884cc58c7a9.js:1
-#: settings/build/9056.831f78e74698ff9b78f7.js:1
-#: settings/build/9877.ba52f31f34af348f6214.js:1
+#: class-admin.php:366 settings/build/120.35577e3013896dd59212.js:1
+#: settings/build/1677.bdcada2a96df51f6d883.js:1
+#: settings/build/2113.4cd9a04f209a076073ad.js:1
+#: settings/build/2299.c9e0801b120cd7700d6e.js:1
+#: settings/build/2397.f13ec0115c3d39d12689.js:1
+#: settings/build/3424.37107b0dc5b22063a48e.js:1
+#: settings/build/5664.4d4ef5fedc17a29fac0c.js:1
+#: settings/build/6231.771a704bc27f2b2238c3.js:1
+#: settings/build/8447.09ab47116ad0fe2b74a7.js:1
+#: settings/build/8772.2b9d28894cb6796a8611.js:1
+#: settings/build/9056.58f2427a6870824faea1.js:1
+#: settings/build/9877.3782333a3e6bb90f79c4.js:1
 msgid "Dismiss"
 msgstr "Negeren"
 
@@ -3101,8 +3114,8 @@ msgstr "Toggles"
 
 #: settings/config/fields/wizard/services.php:54 settings/config/menu.php:329
 #: settings/build/3971.f173d21aaaef9f14a0c2.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Placeholders"
 msgstr "Plaatshouders"
 
@@ -3111,9 +3124,9 @@ msgstr "Plaatshouders"
 msgid "Export"
 msgstr "Exporteren"
 
-#: settings/config/blocks.php:60 settings/build/4570.49791d692f1799696ac1.js:1
+#: settings/config/blocks.php:60 settings/build/4570.a8174dadab193f2fadaa.js:1
 #: settings/build/7907.5540d4fb29198c7b454e.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Other Plugins"
 msgstr "Andere plugins"
 
@@ -3121,14 +3134,14 @@ msgstr "Andere plugins"
 msgid "Tips & Tricks"
 msgstr "Tips & Trucs"
 
-#: upgrade/upgrade-to-pro.php:271 settings/build/4186.a959c1006ecf552af9d7.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
-#: settings/build/9487.3475edc1a754829f7d9b.js:1
+#: upgrade/upgrade-to-pro.php:262 settings/build/4186.631686d5ae79d8e73af9.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
+#: settings/build/9487.94091d8c955c27f71f2c.js:1
 msgid "Installed"
 msgstr "Geïnstalleerd"
 
-#: documents/admin-class-documents.php:317 settings/settings.php:669
+#: documents/admin-class-documents.php:317 settings/settings.php:670
 msgid "Terms & Conditions"
 msgstr "Voorwaarden & condities"
 
@@ -3171,7 +3184,7 @@ msgid "Enabling this option will extend our Proof of Consent method with user co
 msgstr "Indien je deze optie inschakelt zal de Bewijs van toestemming functie worden uitgebreid met het toestemmingregister."
 
 #: cookiebanner/class-cookiebanner.php:908
-#: settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "No Choice"
 msgstr "Geen keuze"
 
@@ -3180,7 +3193,7 @@ msgid "Do Not Track"
 msgstr "Do Not Track"
 
 #: cookiebanner/class-cookiebanner.php:911
-#: settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "No Warning"
 msgstr "Geen waarschuwing"
 
@@ -3240,11 +3253,11 @@ msgstr "Gebruik"
 msgid "For the Google Analytics tracking ID, log in and click Admin and copy the tracking ID."
 msgstr "Voor het Google Analytics tracking ID, login en klik op Beheer en kopieer het tracking ID."
 
-#: functions.php:1112
+#: functions.php:1156
 msgid "%s on line %s of %s"
 msgstr "%s op regel %s van %s"
 
-#: functions.php:2049
+#: functions.php:2255
 msgid "Sharing of data is pending investigation"
 msgstr "Het delen van gegevens is in afwachting van onderzoek"
 
@@ -3256,11 +3269,11 @@ msgctxt "Legal document cookie policy:paragraph title"
 msgid "Vendors"
 msgstr "Leveranciers"
 
-#: config/warnings.php:366
+#: config/warnings.php:502
 msgid "Last error in the console:"
 msgstr "Laatste fout in de console:"
 
-#: config/warnings.php:365
+#: config/warnings.php:501
 msgid "JavaScript errors are detected on the front-end of your site. This may break the consent banner functionality."
 msgstr "JavaScript fouten gedetecteerd op de front-end van je site. Dit kan het functioneren van de consent banner hinderen."
 
@@ -3355,11 +3368,11 @@ msgstr "Het is aan te raden een privacyverklaring te selecteren."
 
 #: cookiebanner/class-cookiebanner.php:892 cookiebanner/settings.php:1024
 #: cookiebanner/settings.php:1025 cookiebanner/settings.php:1026
-#: settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "Functional"
 msgstr "Functioneel"
 
-#: cookiebanner/settings.php:144 settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: cookiebanner/settings.php:144 settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "Categories"
 msgstr "Categorieën"
 
@@ -3495,28 +3508,28 @@ msgstr "Audio-, elektronische, visuele, thermische, olfactorische of soortgelijk
 
 #: cookiebanner/class-cookiebanner.php:895 cookiebanner/settings.php:1051
 #: cookiebanner/settings.php:1054 cookiebanner/settings.php:1055
-#: gutenberg/build/index.js:1 settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: gutenberg/build/index.js:1 settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "Preferences"
 msgstr "Voorkeuren"
 
-#: upgrade/upgrade-to-pro.php:225 upgrade/upgrade-to-pro.php:240
-#: upgrade/upgrade-to-pro.php:257 settings/build/120.107809cc1de500717322.js:1
-#: settings/build/1677.cd28a4c734b45fece83b.js:1
-#: settings/build/2113.57df2719160fb0f464e5.js:1
-#: settings/build/2299.9af58071ae8d6d5b5d6e.js:1
-#: settings/build/2397.87d6045aebd437c44bca.js:1
-#: settings/build/3424.9de330ff57de650969a8.js:1
-#: settings/build/4186.a959c1006ecf552af9d7.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/5664.1d409e2a32547b1f4606.js:1
-#: settings/build/6231.2b124dfbfdbc4a5ad2f6.js:1
-#: settings/build/7338.c089de93a72c9be7b66c.js:1
-#: settings/build/8447.b60d5f6a29e5004d6adc.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
-#: settings/build/8772.ed1662840884cc58c7a9.js:1
-#: settings/build/9056.831f78e74698ff9b78f7.js:1
-#: settings/build/9487.3475edc1a754829f7d9b.js:1
-#: settings/build/9877.ba52f31f34af348f6214.js:1
+#: upgrade/upgrade-to-pro.php:216 upgrade/upgrade-to-pro.php:231
+#: upgrade/upgrade-to-pro.php:248 settings/build/120.35577e3013896dd59212.js:1
+#: settings/build/1677.bdcada2a96df51f6d883.js:1
+#: settings/build/2113.4cd9a04f209a076073ad.js:1
+#: settings/build/2299.c9e0801b120cd7700d6e.js:1
+#: settings/build/2397.f13ec0115c3d39d12689.js:1
+#: settings/build/3424.37107b0dc5b22063a48e.js:1
+#: settings/build/4186.631686d5ae79d8e73af9.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/5664.4d4ef5fedc17a29fac0c.js:1
+#: settings/build/6231.771a704bc27f2b2238c3.js:1
+#: settings/build/7338.ef5e00c24ad4e15a3904.js:1
+#: settings/build/8447.09ab47116ad0fe2b74a7.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
+#: settings/build/8772.2b9d28894cb6796a8611.js:1
+#: settings/build/9056.58f2427a6870824faea1.js:1
+#: settings/build/9487.94091d8c955c27f71f2c.js:1
+#: settings/build/9877.3782333a3e6bb90f79c4.js:1
 msgid "Install"
 msgstr "Installeren"
 
@@ -3643,15 +3656,15 @@ msgstr "Je hebt geselecteerd dat je geen gegevens deelt met netwerken van derden
 msgid "You have selected you anonymize IP addresses. This setting is now enabled in %s."
 msgstr "Je hebt geselecteerd dat je IP-adressen anonimiseert. Deze instelling is nu ingeschakeld in %s."
 
-#: config/warnings.php:344
+#: config/warnings.php:480
 msgid "You have cookies with incomplete descriptions."
 msgstr "Je hebt cookies met incomplete beschrijvingen."
 
-#: config/warnings.php:345
+#: config/warnings.php:481
 msgid "Enable the cookiedatabase.org API for automatic descriptions, or add these manually."
 msgstr "Schakel de cookiedatabase.org API in voor automatische beschrijvingen, of voeg deze handmatig toe."
 
-#: config/warnings.php:354
+#: config/warnings.php:490
 msgid "You have a duplicate implementation of your statistics tool on your site."
 msgstr "Je hebt een dubbele implementatie van je statistieken gereedschap op je site."
 
@@ -3679,11 +3692,11 @@ msgstr "Complianz voorziet je Cookiebeleid van uitgebreide cookiebeschrijvingen,
 msgid "If you want to clear all cookies from the plugin, you can do so here. If you want to start with a clean slate, you might need to clear your browsercache, to make sure all cookies are removed from your browser as well."
 msgstr "Als je alle cookies van de plugin wilt verwijderen kun je dat hier doen. Als je met een schone lei wilt beginnen, moet je wellicht je browsercache wissen om ervoor te zorgen dat alle cookies ook uit je browser worden verwijderd."
 
-#: cookiebanner/class-banner-loader.php:1507
+#: cookiebanner/class-banner-loader.php:1679
 msgid "(not synced yet)"
 msgstr "(nog niet gesynchroniseerd)"
 
-#: cookiebanner/class-banner-loader.php:1143 functions.php:2066
+#: cookiebanner/class-banner-loader.php:1315 functions.php:2272
 msgid "Purpose pending investigation"
 msgstr "Doel wordt onderzocht"
 
@@ -3703,20 +3716,20 @@ msgstr "Kon niet verbinden met cookiedatabase.org"
 msgid "A request is already running. Please be patient until the current request finishes"
 msgstr "Er loopt al een verzoek. Even geduld tot de huidige aanvraag is afgerond"
 
-#: functions.php:2052
+#: functions.php:2258
 msgctxt "Legal document cookie policy"
 msgid "We use %s for %s."
 msgstr "We gebruiken %s voor %s."
 
-#: functions.php:2037 functions.php:2047
+#: functions.php:2243 functions.php:2253
 msgid "This data is not shared with third parties."
 msgstr "Deze data wordt niet gedeeld met derde partijen."
 
-#: functions.php:2030
+#: functions.php:2236
 msgid "Miscellaneous"
 msgstr "Diversen"
 
-#: functions.php:2039 functions.php:2044
+#: functions.php:2245 functions.php:2250
 msgid "For more information, please read the %s%s Privacy Statement%s."
 msgstr "Voor meer informatie, lees de %s%s Privacyverklaring%s."
 
@@ -3831,8 +3844,8 @@ msgstr "Statistieken configuratie"
 msgid "Checking services here will add the associated cookies to your Cookie Policy, and block the service until consent is given (opt-in), or after consent is revoked (opt-out)"
 msgstr "Diensten die je hier aanvinkt zal de bijbehorende cookies toevoegen aan je cookiebeleid en deze blokkeren tot bezoekers toestemming hebben gegeven (opt-in) of ingetrokken (opt-out)"
 
-#: settings/config/menu.php:231 settings/settings.php:352
-#: settings/settings.php:353 settings/build/8525.bc15a016c86dcfac5e56.js:1
+#: settings/config/menu.php:231 settings/settings.php:353
+#: settings/settings.php:354
 msgid "Integrations"
 msgstr "Integraties"
 
@@ -3857,11 +3870,10 @@ msgstr ""
 "                            ga naar %1$shttps://complianz.io/consent%2$s."
 
 #: proof-of-consent/class-proof-of-consent.php:296 settings/config/menu.php:413
-#: settings/config/menu.php:424 settings/build/3192.8ae23c8ed844d4efecf7.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8525.bc15a016c86dcfac5e56.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
-#: settings/build/9567.ca9a612c68ef41ff945b.js:1
+#: settings/config/menu.php:424 settings/build/3192.5c812359f0677d10eaa5.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
+#: settings/build/9567.276d6403978d06a745eb.js:1
 msgid "Proof of Consent"
 msgstr "Bewijs van toestemming"
 
@@ -3870,12 +3882,12 @@ msgid "Cookie consent settings"
 msgstr "Cookie toestemming instellingen"
 
 #: settings/media/wp_enqueue_media_override.php:163
-#: settings/build/93.eb13fdf2b8c0e2559683.js:1
-#: settings/build/1624.3c5fe3c74d3a18cb21f7.js:1
-#: settings/build/3068.362e83fba0d68c894d81.js:1
-#: settings/build/3078.c8a3f926f9ae42d7101f.js:1
-#: settings/build/5023.bf81dc961f13b81e292b.js:1
-#: settings/build/8550.17834e1f38b524395ca8.js:1
+#: settings/build/93.4774dde833ca438c9d51.js:1
+#: settings/build/1624.f8d3105430b9688ac04c.js:1
+#: settings/build/3068.03664bb2c808e086df04.js:1
+#: settings/build/3078.9d16dbae35f80432495b.js:1
+#: settings/build/5023.0a84af9197fa88be143d.js:1
+#: settings/build/8550.dc088c6786c593821b13.js:1
 msgid "Search"
 msgstr "Zoeken"
 
@@ -3977,15 +3989,15 @@ msgstr "Alleen voor intern gebruik"
 msgid "Does your website use WordPress comments?"
 msgstr "Maakt je site gebruik van de WordPress reacties functie?"
 
-#: functions.php:2595 settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: functions.php:2823 settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "Opt-out"
 msgstr "Opt-out"
 
-#: functions.php:2593 settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: functions.php:2821 settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "Opt-in"
 msgstr "Opt- in"
 
-#: functions.php:2597
+#: functions.php:2825
 msgid "All consent types"
 msgstr "Alle toestemmingstypen"
 
@@ -4075,11 +4087,11 @@ msgstr "Site informatie"
 msgid "If you add the ID for your statistics tool here, Complianz will configure your site for statistics tracking."
 msgstr "Als je het ID van je statistiekentool hier invult, zal Complianz je site configureren voor het bijhouden van statistieken."
 
-#: DNSMPD/class-DNSMPD.php:486
+#: DNSMPD/class-DNSMPD.php:525
 msgid "Your name"
 msgstr "Je naam"
 
-#: DNSMPD/class-DNSMPD.php:504 settings/build/2827.61597443c56ef551875e.js:1
+#: DNSMPD/class-DNSMPD.php:543 settings/build/2827.61597443c56ef551875e.js:1
 msgid "Send"
 msgstr "Verzenden"
 
@@ -4114,8 +4126,8 @@ msgstr "Plugins"
 #: settings/config/menu.php:491 settings/config/menu.php:495
 #: settings/config/menu.php:506 settings/build/2111.97ddbe127cf05a0e7091.js:1
 #: settings/build/3582.07b6b52442390b8d4419.js:1
-#: settings/build/5175.eb706b031c28c9197316.js:1
-#: settings/build/6946.7522490e6196b84bcaa5.js:1
+#: settings/build/5175.887e28bbaeacaf1529ad.js:1
+#: settings/build/6946.9eaf153a2bae6a2b9952.js:1
 msgid "Data"
 msgstr "Gegevens"
 
@@ -4159,7 +4171,7 @@ msgstr "Het is noodzakelijk voor mijn eigen gerechtvaardigd belang, en dat belan
 msgid "It is necessary to fulfill a task concerning public law"
 msgstr "Het is noodzakelijk om een taak met betrekking tot het publiekrecht te vervullen."
 
-#: DNSMPD/class-DNSMPD.php:227
+#: DNSMPD/class-DNSMPD.php:240
 msgid "That's a long name you got there. Please try to shorten the name."
 msgstr "Dat is een lange naam zeg! Probeer de naam te verkorten."
 
@@ -4171,7 +4183,7 @@ msgstr "Burgerlijke staat"
 msgid "Social Media accounts"
 msgstr "Social Media accounts"
 
-#: config/config-i18n.php:334 settings/build/3078.c8a3f926f9ae42d7101f.js:1
+#: config/config-i18n.php:334 settings/build/3078.9d16dbae35f80432495b.js:1
 msgid "IP Address"
 msgstr "IP-adres"
 
@@ -4180,21 +4192,21 @@ msgstr "IP-adres"
 msgid "To submit this form, you need to accept our %sPrivacy Statement%s"
 msgstr "Als u dit formulier wilt verzenden, moet u onze %sPrivacyverklaring%s accepteren"
 
-#: DNSMPD/class-DNSMPD.php:222
+#: DNSMPD/class-DNSMPD.php:235
 msgid "Please enter your name"
 msgstr "Voer je naam in"
 
-#: DNSMPD/class-DNSMPD.php:212
+#: DNSMPD/class-DNSMPD.php:225
 msgid "Sorry, it looks like you're a bot"
 msgstr "Het lijkt er op dat je een bot bent"
 
-#: DNSMPD/class-DNSMPD.php:217 settings/build/120.107809cc1de500717322.js:1
-#: settings/build/8447.b60d5f6a29e5004d6adc.js:1
-#: settings/build/9877.ba52f31f34af348f6214.js:1
+#: DNSMPD/class-DNSMPD.php:230 settings/build/120.35577e3013896dd59212.js:1
+#: settings/build/8447.09ab47116ad0fe2b74a7.js:1
+#: settings/build/9877.3782333a3e6bb90f79c4.js:1
 msgid "Please enter a valid email address."
 msgstr "Vul een geldig e-mailadres in."
 
-#: DNSMPD/class-DNSMPD.php:302
+#: DNSMPD/class-DNSMPD.php:341
 msgid "Your request has been processed successfully!"
 msgstr "Je aanvraag is succesvol verwerkt!"
 
@@ -4218,15 +4230,15 @@ msgstr "Als je dit formulier wilt verzenden, moet je onze privacyverklaring acce
 msgid "Hi, you have been using Complianz | GDPR cookie consent for a month now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
 msgstr "Hallo, je gebruikt Complianz | AVG/GDPR cookie toestemming nu een maand, geweldig! Als je een moment hebt, overweeg dan een beoordeling achter te laten op WordPress.org om het woord te verspreiden. We waarderen het enorm! Als je vragen of feedback hebt, laat ons een %1$sbericht%2$s achter."
 
-#: functions.php:564 functions.php:567
+#: functions.php:608 functions.php:611
 msgid "Current status: %s"
 msgstr "Huidige status: %s"
 
-#: functions.php:565
+#: functions.php:609
 msgid "Accepted"
 msgstr "Geaccepteerd"
 
-#: functions.php:568
+#: functions.php:612
 msgid "Denied"
 msgstr "Geweigerd"
 
@@ -4234,7 +4246,7 @@ msgstr "Geweigerd"
 msgid "Visitors"
 msgstr "Bezoekers"
 
-#: config/warnings.php:336
+#: config/warnings.php:472
 msgid "Your documents have not been updated in the past 12 months. Run the wizard to check your settings."
 msgstr "Je documenten zijn de laatste 12 maanden niet geüpdatet. Loop de wizard door om je instellingen na te kijken."
 
@@ -4660,9 +4672,9 @@ msgstr "een identifier die fysiek of online contact maken met een kind toestaat"
 
 #: settings/config/menu.php:36 settings/config/menu.php:161
 #: settings/config/menu.php:165 settings/config/menu.php:344
-#: settings/build/1249.daad648608e55dd9426b.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/1249.e3dad0ffa1057fbd37c3.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Documents"
 msgstr "Documenten"
 
@@ -4671,9 +4683,9 @@ msgid "The scan found forms on your site, which means answer should probably inc
 msgstr "De scan vond formulieren op je site, wat betekent dat het antwoord waarschijnlijk \"contact\" moet bevatten."
 
 #: settings/config/fields/general-settings/settings.php:112
-#: settings/build/626.be0075631e02dfb4777c.js:4
-#: settings/build/5875.91c4e7bd6f21d7acee58.js:1
-#: settings/build/8708.f4fd7fef4f834c684783.js:1
+#: settings/build/626.1adc9200ff4da00844ad.js:4
+#: settings/build/5875.d8d6df95a00acacfae8a.js:1
+#: settings/build/8708.1a25a7196cad8253d4c3.js:1
 msgid "Start"
 msgstr "Start"
 
@@ -4681,7 +4693,7 @@ msgstr "Start"
 msgid "System Status"
 msgstr "Systeem status"
 
-#: settings/settings.php:623
+#: settings/settings.php:624
 msgid "Data successfully cleared"
 msgstr "Gegevens succesvol gewist"
 
@@ -4707,14 +4719,14 @@ msgctxt "Legal document cookie policy"
 msgid "When you visit our website for the first time, we will show you a pop-up with an explanation about cookies. As soon as you click on \"%s\", you consent to us using the categories of cookies and plug-ins you selected in the pop-up, as described in this Cookie Policy. You can disable the use of cookies via your browser, but please note that our website may no longer work properly."
 msgstr "Wanneer je onze site voor het eerst bezoekt, tonen wij een pop-up met uitleg over cookies. Zodra je klikt op ‘%s’ geef je ons toestemming om de categorieën cookies en plugins te gebruiken die je hebt geselecteerd in de pop-up en welke zijn omschreven in het cookiebeleid. Je kunt via je browser het plaatsen van cookies uitschakelen, je moet er dan wel rekening mee houden dat onze site dan mogelijk niet meer optimaal werkt."
 
-#: DNSMPD/class-DNSMPD.php:489 settings/build/1624.3c5fe3c74d3a18cb21f7.js:1
+#: DNSMPD/class-DNSMPD.php:528 settings/build/1624.f8d3105430b9688ac04c.js:1
 msgid "Email"
 msgstr "E-mail"
 
 #: settings/config/fields/tools/support.php:40
-#: settings/build/2980.e2a9d9a3e4172d41890f.js:1
-#: settings/build/4575.1144855ef9d1538e37d8.js:1
-#: settings/build/7161.c16236cac7f98f2cc9d5.js:1
+#: settings/build/2980.a821ae48d0901d34b25f.js:1
+#: settings/build/4575.77bf195b4c11b0c488f1.js:1
+#: settings/build/7161.a1bd9007ec0427260739.js:1
 msgid "Download"
 msgstr "Download"
 
@@ -4726,22 +4738,22 @@ msgstr "Gebruik Custom CSS"
 #: cookiebanner/settings.php:1094 cookiebanner/settings.php:1095
 #: settings/config/menu.php:118 settings/config/menu.php:454
 #: settings/config/menu.php:465 gutenberg/build/index.js:1
-#: settings/build/1137.e338d9507f5af3155a75.js:1
-#: settings/build/1356.bdebf20faaa7a1803645.js:1
-#: settings/build/3078.c8a3f926f9ae42d7101f.js:1
-#: settings/build/3518.931286a3e707e4e1fe32.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
-#: settings/build/9736.3df5ff50e213df876fc7.js:1
+#: settings/build/1137.85d2c63a2a67ffabe363.js:1
+#: settings/build/1356.921f2165951a8a06b538.js:1
+#: settings/build/3078.9d16dbae35f80432495b.js:1
+#: settings/build/3518.a480d9d04781f18f9556.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
+#: settings/build/9736.21144e8d176bb58cc841.js:1
 msgid "Statistics"
 msgstr "Statistieken"
 
 #: cookiebanner/class-cookiebanner.php:903 cookiebanner/settings.php:1156
 #: cookiebanner/settings.php:1159 cookiebanner/settings.php:1160
-#: gutenberg/build/index.js:1 settings/build/1137.e338d9507f5af3155a75.js:1
-#: settings/build/1356.bdebf20faaa7a1803645.js:1
-#: settings/build/3078.c8a3f926f9ae42d7101f.js:1
-#: settings/build/9736.3df5ff50e213df876fc7.js:1
+#: gutenberg/build/index.js:1 settings/build/1137.85d2c63a2a67ffabe363.js:1
+#: settings/build/1356.921f2165951a8a06b538.js:1
+#: settings/build/3078.9d16dbae35f80432495b.js:1
+#: settings/build/9736.21144e8d176bb58cc841.js:1
 msgid "Marketing"
 msgstr "Marketing"
 
@@ -4786,9 +4798,9 @@ msgstr "Schakel in als je aangepaste CSS wilt toevoegen voor de documenten"
 msgid "For the Google Tag Manager code, log in and you will immediately see your container codes. The one next to your website name is the code you will need to fill in here, the container ID."
 msgstr "Voor de Google Tag Manager code, login en je ziet direct je containercodes. De code naast je sitenaam is de code die je hier moet invullen, de container ID."
 
-#: settings/config/menu.php:474 settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/6644.8d05858030ca2cd4752a.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/config/menu.php:474 settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/6644.1cb82f2245dd2bfc46cd.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Security"
 msgstr "Beveiliging"
 
@@ -4801,11 +4813,11 @@ msgstr "Vul je Matomo ID in"
 msgid "Enter the URL of Matomo"
 msgstr "Vul hier de URL van Matomo in"
 
-#: config/warnings.php:321
+#: config/warnings.php:457
 msgid "Google Tag Manager is being used, but is not configured in Complianz."
 msgstr "Google Tag Manager wordt gebruikt, maar is niet in Complianz geconfigureerd."
 
-#: config/warnings.php:329
+#: config/warnings.php:465
 msgid "Matomo is being used, but is not configured in Complianz."
 msgstr "Matomo wordt gebruikt, maar is niet geconfigureerd in Complianz."
 
@@ -4841,17 +4853,17 @@ msgstr "De scan vond diensten van derden op je site: %s, dit betekent dat het an
 msgid "e.g. services like Google Fonts, Maps or reCAPTCHA usually place cookies."
 msgstr "Bijvoorbeeld diensten zoals Google Fonts, Google Maps, of reCAPTCHA plaatsen meestal cookies."
 
-#: DNSMPD/class-DNSMPD.php:483 DNSMPD/class-DNSMPD.php:485
+#: DNSMPD/class-DNSMPD.php:522 DNSMPD/class-DNSMPD.php:524
 #: templates/cookiepolicy/cookies_row.php:2
-#: settings/build/1137.e338d9507f5af3155a75.js:1
+#: settings/build/1137.85d2c63a2a67ffabe363.js:1
 #: settings/build/2111.97ddbe127cf05a0e7091.js:1
 #: settings/build/3582.07b6b52442390b8d4419.js:1
-#: settings/build/5175.eb706b031c28c9197316.js:1
-#: settings/build/5875.91c4e7bd6f21d7acee58.js:1
-#: settings/build/6729.cf9a5de16c95bb54265f.js:1
-#: settings/build/6946.7522490e6196b84bcaa5.js:1
-#: settings/build/7102.849a814effa421d52ad7.js:1
-#: settings/build/9736.3df5ff50e213df876fc7.js:1
+#: settings/build/5175.887e28bbaeacaf1529ad.js:1
+#: settings/build/5875.d8d6df95a00acacfae8a.js:1
+#: settings/build/6729.ff902095e037fda6fbda.js:1
+#: settings/build/6946.9eaf153a2bae6a2b9952.js:1
+#: settings/build/7102.0e0a9eadd811120b16e8.js:1
+#: settings/build/9736.21144e8d176bb58cc841.js:1
 msgid "Name"
 msgstr "Naam"
 
@@ -4867,7 +4879,7 @@ msgstr "Exporteer persoonsgegevens"
 msgid "Erase personal data"
 msgstr "Verwijder persoonsgegevens"
 
-#: class-admin.php:247 settings/settings.php:382
+#: class-admin.php:253 settings/settings.php:383
 msgid "Upgrade to premium"
 msgstr "Upgrade naar premium"
 
@@ -4875,21 +4887,21 @@ msgstr "Upgrade naar premium"
 msgid "Create Processing Agreements"
 msgstr "Maak een verwerkersovereenkomst"
 
-#: settings/config/menu.php:281 settings/settings.php:368
-#: settings/settings.php:369 settings/build/3518.931286a3e707e4e1fe32.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/config/menu.php:281 settings/settings.php:369
+#: settings/settings.php:370 settings/build/3518.a480d9d04781f18f9556.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Tools"
 msgstr "Tools"
 
-#: cookiebanner/settings.php:513 functions.php:767 settings/config/menu.php:27
+#: cookiebanner/settings.php:513 functions.php:811 settings/config/menu.php:27
 #: settings/config/menu.php:191 settings/config/menu.php:204
 #: settings/config/menu.php:257 settings/config/menu.php:261
 #: settings/config/menu.php:348 settings/config/menu.php:419
 #: settings/config/menu.php:437 settings/config/menu.php:458
-#: settings/build/1249.daad648608e55dd9426b.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/1249.e3dad0ffa1057fbd37c3.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "General"
 msgstr "Algemeen"
 
@@ -5515,7 +5527,7 @@ msgstr "Standaard"
 msgid "Classic"
 msgstr "Klassiek"
 
-#: functions.php:532 settings/build/5016.f5ed95a24c8b328a0b27.js:1
+#: functions.php:576 settings/build/5016.f5ed95a24c8b328a0b27.js:1
 msgid "Revoke"
 msgstr "Intrekken"
 
@@ -5535,7 +5547,7 @@ msgstr "Accepteren"
 msgid "Cookie message"
 msgstr "Cookie bericht"
 
-#: config/warnings.php:313
+#: config/warnings.php:449
 msgid "Google Analytics is being used, but is not configured in Complianz."
 msgstr "Google Analytics wordt gebruikt, maar is niet geconfigureerd in Complianz."
 
@@ -5565,20 +5577,20 @@ msgstr "Nee"
 msgid "Yes"
 msgstr "Ja"
 
-#: settings/config/menu.php:180 settings/build/11.0454e6190815ab97a863.js:1
-#: settings/build/2058.4c7783293497d3d4292c.js:1
-#: settings/build/2980.e2a9d9a3e4172d41890f.js:1
-#: settings/build/6281.e3026b666bbd34daccdb.js:1
+#: settings/config/menu.php:180 settings/build/11.343658ecc01a5a5d2721.js:1
+#: settings/build/2058.3a75dae0098dc67bfe0a.js:1
+#: settings/build/2980.a821ae48d0901d34b25f.js:1
+#: settings/build/6281.82d0b1acf45f90f7d684.js:1
 msgid "Finish"
 msgstr "Afronden"
 
 #: settings/config/menu.php:84 settings/build/2111.97ddbe127cf05a0e7091.js:1
 #: settings/build/3582.07b6b52442390b8d4419.js:1
-#: settings/build/5175.eb706b031c28c9197316.js:1
-#: settings/build/5875.91c4e7bd6f21d7acee58.js:1
-#: settings/build/6729.cf9a5de16c95bb54265f.js:1
-#: settings/build/6946.7522490e6196b84bcaa5.js:1
-#: settings/build/7102.849a814effa421d52ad7.js:1
+#: settings/build/5175.887e28bbaeacaf1529ad.js:1
+#: settings/build/5875.d8d6df95a00acacfae8a.js:1
+#: settings/build/6729.ff902095e037fda6fbda.js:1
+#: settings/build/6946.9eaf153a2bae6a2b9952.js:1
+#: settings/build/7102.0e0a9eadd811120b16e8.js:1
 msgid "Purpose"
 msgstr "Doel"
 
@@ -5603,10 +5615,10 @@ msgstr "Bijlage"
 msgid "Complianz"
 msgstr "Complianz"
 
-#: class-admin.php:234 cookiebanner/settings.php:707
+#: class-admin.php:240 cookiebanner/settings.php:707
 #: settings/config/menu.php:252 settings/config/menu.php:322
-#: settings/config/menu.php:338 settings/settings.php:360
-#: settings/settings.php:361
+#: settings/config/menu.php:338 settings/settings.php:361
+#: settings/settings.php:362
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -5759,13 +5771,12 @@ msgid "Ecuador"
 msgstr "Ecuador"
 
 #: settings/config/menu.php:17 settings/settings.php:57
-#: settings/settings.php:334 settings/settings.php:335
-#: settings/build/8525.bc15a016c86dcfac5e56.js:1
+#: settings/settings.php:335 settings/settings.php:336
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: settings/config/menu.php:22 settings/settings.php:343
-#: settings/settings.php:344
+#: settings/config/menu.php:22 settings/settings.php:344
+#: settings/settings.php:345
 msgid "Wizard"
 msgstr "Wizard"
 
@@ -5933,8 +5944,8 @@ msgstr "Mauritius"
 msgid "Martinique"
 msgstr "Martinique"
 
-#: class-admin.php:241 settings/config/menu.php:285
-#: settings/config/menu.php:289 settings/build/index.ffa16e3f0b63253769b4.js:1
+#: class-admin.php:247 settings/config/menu.php:285
+#: settings/config/menu.php:289 settings/build/index.c0f8ac284253d29c8079.js:1
 msgid "Support"
 msgstr "Support"
 
@@ -5962,11 +5973,11 @@ msgstr "Deze instelling wordt automatisch geselecteerd op basis van je WordPress
 msgid "(See paragraph %s)"
 msgstr "(Zie lid %s)"
 
-#: config/warnings.php:279
+#: config/warnings.php:415
 msgid "No cookie changes have been detected."
 msgstr "Er zijn geen wijzigingen in cookies gedetecteerd."
 
-#: config/warnings.php:280
+#: config/warnings.php:416
 msgid "Cookie changes have been detected."
 msgstr "Er zijn wijzigingen in cookies gedetecteerd."
 
@@ -5976,9 +5987,9 @@ msgid "Cookie Policy"
 msgstr "Cookiebeleid"
 
 #: settings/config/menu.php:364 settings/config/menu.php:379
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/6644.8d05858030ca2cd4752a.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/6644.1cb82f2245dd2bfc46cd.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
 msgid "Processing Agreements"
 msgstr "Verwerkersovereenkomsten"
 
@@ -6001,7 +6012,7 @@ msgstr "Weigeren"
 msgid "What is the email address your visitors can use to contact you about privacy issues?"
 msgstr "Wat is het e-mailadres dat je bezoekers kunnen gebruiken om contact op te nemen over privacy gerelateerde vragen?"
 
-#: settings/config/menu.php:107 settings/build/7234.7bd187219c2cbf23c357.js:1
+#: settings/config/menu.php:107 settings/build/7234.ed0834a3f8f6b887707b.js:1
 msgid "Consent"
 msgstr "Toestemming"
 
@@ -6090,7 +6101,7 @@ msgstr "Je kunt je internetbrowser gebruiken om cookies automatisch of handmatig
 msgid "Consent banner expiration in days"
 msgstr "Consent banner expiratie in dagen"
 
-#: config/warnings.php:377
+#: config/warnings.php:513
 msgid "Your site requires a consent banner, which has been enabled."
 msgstr "Je site vereist een consent banner, welke is ingeschakeld."
 
@@ -6099,12 +6110,12 @@ msgid "Email address not valid"
 msgstr "E-mailadres is niet geldig"
 
 #: websitescan/class-wsc-scanner.php:1294
-#: settings/build/1699.95ea7488a45e192fc275.js:1
-#: settings/build/4570.49791d692f1799696ac1.js:1
-#: settings/build/6644.8d05858030ca2cd4752a.js:1
-#: settings/build/8596.2b798b5de52b4ed92918.js:1
-#: settings/build/9406.5f191d7783881dc06751.js:1
-#: settings/build/9567.ca9a612c68ef41ff945b.js:1
+#: settings/build/1699.fa4bf0fd8d1dca83ccd3.js:1
+#: settings/build/4570.a8174dadab193f2fadaa.js:1
+#: settings/build/6644.1cb82f2245dd2bfc46cd.js:1
+#: settings/build/8596.52bdd106e8a2631bfe19.js:1
+#: settings/build/9406.caa6b7d4f53af443a171.js:1
+#: settings/build/9567.276d6403978d06a745eb.js:1
 msgid "Read more"
 msgstr "Lees verder"
 

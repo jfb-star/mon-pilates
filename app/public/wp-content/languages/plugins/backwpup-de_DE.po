@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - BackWPup – WordPress Backup &amp; Restore Plugin - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-09-09 00:20:43+0000\n"
+"PO-Revision-Date: 2026-11-14 18:28:20+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -382,6 +382,10 @@ msgstr "Dein Backup wird mit den Daten und dem Speicherort erstellt, die du für
 msgid "Backup now: "
 msgstr "Jetzt sichern: "
 
+#: components/job-item.php:156
+msgid "Backup now"
+msgstr "Jetzt sichern"
+
 #. Translators: %1$s = opening tag, %2$s = closing tag.
 #: views/notice/notice_5_2.php:12
 msgid ""
@@ -390,10 +394,6 @@ msgid ""
 msgstr ""
 "Wir haben auf dein Feedback gehört und freuen uns, dir mitteilen zu können, dass diese neue Version die Möglichkeit zurückbringt, den genauen Tag für monatliche Backups auszuwählen. \n"
 "Außerdem gibt es jetzt eine „Jetzt sichern“-Schaltfläche für jeden geplanten Auftrag – neben weiteren Verbesserungen. Schau dir unseren %1$sBlogbeitrag%2$s an, um mehr zu erfahren."
-
-#: components/job-item.php:156
-msgid "Backup now"
-msgstr "Jetzt sichern"
 
 #: inc/class-page-jobs.php:1314
 msgid "Disabled"
@@ -599,10 +599,6 @@ msgstr "Version"
 #: parts/sidebar/storage-FTP.php:130
 msgid "Port"
 msgstr "Port"
-
-#: parts/sidebar/settings-network.php:24
-msgid "Network Settings"
-msgstr "Netzwerk-Einstellungen"
 
 #: parts/sidebar/storage-DROPBOX.php:11
 msgid "Dropbox Settings"
@@ -1125,6 +1121,10 @@ msgstr "Suchen …"
 #: parts/sidebar/parts/files-content-selector-pro.php:20
 msgid "WordPress Core"
 msgstr "WordPress-Core"
+
+#: parts/sidebar/settings-network.php:24
+msgid "Network Settings"
+msgstr "Netzwerkeinstellungen"
 
 #: components/app/steps.php:29
 msgid "Where?"

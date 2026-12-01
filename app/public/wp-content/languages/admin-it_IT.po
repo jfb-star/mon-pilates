@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x - Development - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-13 16:12:56+0000\n"
+"PO-Revision-Date: 2026-11-08 17:55:33+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10177,7 +10177,7 @@ msgstr "Non c'è abbastanza spazio disco per completare l'aggiornamento."
 #. translators: %s: Plugin name.
 #: wp-admin/includes/class-wp-automatic-updater.php:433
 msgid "Updating plugin: %s"
-msgstr "Aggiornamento del plugin: %s"
+msgstr "Aggiornamento del plugin in corso: %s"
 
 #. translators: %s: Theme name.
 #: wp-admin/includes/class-wp-automatic-updater.php:421
@@ -13990,7 +13990,7 @@ msgstr "Carica plugin"
 #. translators: %s: Plugin name and version.
 #: wp-admin/update.php:135
 msgid "Installing Plugin: %s"
-msgstr "Installazione plugin: %s"
+msgstr "Installazione del plugin in corso: %s"
 
 #: wp-admin/update.php:96
 msgid "Plugin failed to reactivate due to a fatal error."

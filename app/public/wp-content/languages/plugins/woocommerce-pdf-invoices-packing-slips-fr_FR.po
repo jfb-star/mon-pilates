@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - PDF Invoices &amp; Packing Slips for WooCommerce - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-08 14:10:24+0000\n"
+"PO-Revision-Date: 2026-11-08 09:53:22+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -5167,10 +5167,6 @@ msgstr "Désactiver pour :"
 msgid "Action buttons"
 msgstr "Boutons d’action"
 
-#: includes/Settings/SettingsGeneral.php:166
-msgid "Test mode"
-msgstr "Mode Test"
-
 #: includes/Settings/SettingsGeneral.php:174
 msgid "With test mode enabled, any document generated will always use the latest settings, rather than using the settings as configured at the time the document was first created."
 msgstr "Lorsque le mode test est activé, tout document généré utilisera toujours les derniers réglages, plutôt que les réglages tels que configurés au moment de la création du document."
@@ -5182,6 +5178,10 @@ msgstr "Sortie déboguage activée"
 #: includes/Settings/SettingsGeneral.php:175
 msgid "Note: Invoice numbers and dates are not affected by this setting and will still be generated."
 msgstr "Remarque : les numéros de facture et les dates ne sont pas affectés par ce réglage et seront toujours générés."
+
+#: includes/Settings/SettingsGeneral.php:166
+msgid "Test mode"
+msgstr "Mode test"
 
 #: includes/Documents/Invoice.php:592
 msgid "Caution: Enabling this will also mean that if you change your company name or address in the future, previously generated documents will also be affected."

@@ -1070,6 +1070,41 @@ function cmplz_check_upgrade() {
 		update_option( 'cmplz_migrate_banner_translation_names', true, false );
 	}
 
+	// normalise cmplz_disabled_placeholders on the canonical dash form. Done marker rather than a
+	// version_compare, same reason as the block above. The marker is only set once the migration
+	// reports success; a failed write therefore retries, but note that cmplz-current-version is
+	// advanced unconditionally below, so the retry lands on the next release, not the next request.
+	if ( $prev_version && ! get_option( 'cmplz_disabled_placeholders_migrated' )
+		&& cmplz_migrate_disabled_placeholders()
+	) {
+		update_option( 'cmplz_disabled_placeholders_migrated', true, false );
+	}
+
+	// Remove the placeholders downloaded before cmplz_download_to_site() started checking the host and
+	// the content of what it fetched, and the cached URLs pointing at them. The monthly cron would get
+	// there eventually; this does it on the upgrade itself. Free shipped the check in 7.5.8; Premium
+	// runs the same cleanup from its own version in pro/upgrade.php.
+	if ( ! defined( 'cmplz_premium' ) && $prev_version && version_compare( $prev_version, '7.5.8', '<' ) ) {
+		cmplz_cron_clean_placeholders();
+		foreach ( array( 'cmplz_googlemaps_image_', 'cmplz_youtube_image_', 'cmplz_vimeo_image_', 'cmplz_dailymotion_image_' ) as $prefix ) {
+			cmplz_delete_transients_by_prefix( $prefix );
+		}
+	}
+
+	// Drop the cached dynamic notifications fetched before cmplz_dn_map_notifications() started
+	// allowlisting the remote fields, and the fetch throttle, so the next admin request fetches
+	// them again through the new mapper. The notifications are core transients, one per language;
+	// the languages fetched so far are the keys of the attempts option. Done marker rather than a
+	// version_compare, same reason as the blocks above.
+	if ( $prev_version && ! get_option( 'cmplz_dn_notifications_purged' ) ) {
+		$attempts = get_option( COMPLIANZ_DYNAMIC_NOTIFICATIONS_ATTEMPTS_OPTION, array() );
+		foreach ( array_keys( is_array( $attempts ) ? $attempts : array() ) as $language ) {
+			delete_transient( cmplz_dn_transient_key( (string) $language ) );
+		}
+		delete_option( COMPLIANZ_DYNAMIC_NOTIFICATIONS_ATTEMPTS_OPTION );
+		update_option( 'cmplz_dn_notifications_purged', true, false );
+	}
+
 	// regenerate cookie policy snapshot.
 	update_option( 'cmplz_generate_new_cookiepolicy_snapshot', true, false );
 
@@ -1083,6 +1118,57 @@ function cmplz_check_upgrade() {
 	cmplz_maybe_migrate_banner_translation_names();
 
 	update_option( 'cmplz-current-version', $new_version );
+}
+
+if ( ! function_exists( 'cmplz_migrate_disabled_placeholders' ) ) {
+	/**
+	 * Normalise the disabled placeholders option on the canonical dash form
+	 *
+	 * Nothing is dropped. Pre 7.0 the Integrations page stored the underscore form - its renderer
+	 * built the field name with str_replace( '-', '_', ... ) and the save handler stored that suffix
+	 * verbatim - and it read and cleared that same form correctly. So an underscore entry is a
+	 * choice the site owner made and left standing, and it is normalised here, not discarded.
+	 *
+	 * On its own this changes no enforcement verdict: cmplz_placeholder_id_in_list() already treats
+	 * both spellings as the same id. What it does is converge the stored data on the single form the
+	 * settings UI now writes, so one setting stops being recorded under two names.
+	 *
+	 * @return bool True when there is nothing left to do, false when the write failed and the
+	 *              migration should be retried on the next upgrade.
+	 */
+	function cmplz_migrate_disabled_placeholders(): bool {
+		$disabled_placeholders = get_option( 'cmplz_disabled_placeholders' );
+		if ( ! is_array( $disabled_placeholders ) || empty( $disabled_placeholders ) ) {
+			return true;
+		}
+
+		// de-duplicated with a strict in_array rather than array_unique(): the option is read
+		// straight from the database, and array_unique() casts every element to string, which
+		// collapses distinct values and throws outright on an object.
+		$keep = array();
+		foreach ( $disabled_placeholders as $disabled_placeholder ) {
+			$id = is_string( $disabled_placeholder )
+				? cmplz_canonical_placeholder_id( $disabled_placeholder )
+				: $disabled_placeholder;
+			if ( ! in_array( $id, $keep, true ) ) {
+				$keep[] = $id;
+			}
+		}
+
+		if ( $keep === $disabled_placeholders ) {
+			return true;
+		}
+
+		if ( ! update_option( 'cmplz_disabled_placeholders', $keep ) ) {
+			return false;
+		}
+
+		// the blocked scripts cache is derived from this option, so drop it rather than reason about
+		// whether any individual verdict moved.
+		cmplz_delete_transient( 'cmplz_blocked_scripts' );
+
+		return true;
+	}
 }
 
 add_action( 'admin_init', 'cmplz_maybe_migrate_banner_translation_names', 20 );

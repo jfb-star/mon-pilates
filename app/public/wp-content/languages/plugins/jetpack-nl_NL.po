@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Jetpack &#8211; AI Agents &amp; MCP, Security, Backup &amp; Analytics - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-03 19:35:57+0000\n"
+"PO-Revision-Date: 2026-11-14 18:26:53+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,10 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: nl\n"
 "Project-Id-Version: Plugins - Jetpack &#8211; AI Agents &amp; MCP, Security, Backup &amp; Analytics - Stable (latest release)\n"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:297
+msgid "14-day money-back guarantee"
+msgstr "14 dagen geld-teruggarantie"
 
 #: jetpack_vendor/automattic/jetpack-videopress/build/block-editor/blocks/video-details/block.json
 msgctxt "block keyword"
@@ -87,6 +91,49 @@ msgctxt "block title"
 msgid "Channel Details"
 msgstr "Kanaalgegevens"
 
+#. translators: URL to a Jetpack support page.
+#: _inc/lib/debugger/class-jetpack-debugger.php:225
+msgid "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to troubleshoot connection errors</a>."
+msgstr "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Leer hoe je verbindingsfouten kunt oplossen</a>."
+
+#. translators: %1$s is the URL to disconnect and reconnect Jetpack, %2$s is
+#. the URL to a Jetpack support page.
+#: _inc/lib/debugger/class-jetpack-debugger.php:202
+msgid "If the connection is broken, disconnecting and reconnecting often gets things working again. <a href=\"%1$s\">Disconnect from WordPress.com</a> or <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">learn how to troubleshoot connection errors</a>."
+msgstr "Als de verbinding is verbroken, helpt het vaak om de verbinding te verbreken en opnieuw te maken, zodat alles weer werkt. <a href=\"%1$s\">Maak de verbinding met WordPress.com los</a> of <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">en ontdek hoe je verbindingsfouten kunt oplossen</a>."
+
+#: _inc/lib/debugger/class-jetpack-debugger.php:193
+msgid "Jetpack connects to WordPress.com for many of its features."
+msgstr "Jetpack maakt voor veel van zijn uitgelichte functies verbinding met WordPress.com."
+
+#. translators: URL to a Jetpack support page.
+#: _inc/lib/debugger/class-jetpack-debugger.php:182
+msgid "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to fix XML-RPC errors</a>."
+msgstr "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Leer hoe je XML RPC-fouten kunt oplossen</a>."
+
+#: _inc/lib/debugger/class-jetpack-debugger.php:150
+msgid "If this solves the problem, something in your theme is causing the issue. Contact your theme's developer."
+msgstr "Als dit het probleem oplost, zit de oorzaak ergens in je thema. Neem dan contact op met de ontwikkelaar van je thema."
+
+#. translators: %s is the name of a theme
+#: _inc/lib/debugger/class-jetpack-debugger.php:145
+msgid "If your problem isn't caused by a plugin, it may be a theme conflict. Try activating %s (the default WordPress theme)."
+msgstr "Als je probleem niet door een plugin wordt veroorzaakt, kan het een conflict met het thema zijn. Probeer eens %s (het standaard WordPress thema) te activeeren."
+
+#. translators: URL to a Jetpack support page.
+#: _inc/lib/debugger/class-jetpack-debugger.php:131
+#: _inc/lib/debugger/class-jetpack-debugger.php:155
+msgid "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn how to troubleshoot plugin and theme conflicts</a>."
+msgstr "<a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">Leer hoe je conflicten tussen plugins en thema’s kunt oplossen</a>."
+
+#: _inc/lib/debugger/class-jetpack-debugger.php:126
+msgid "Test by disabling all plugins except Jetpack. If the problem persists, it's not a plugin issue. If the problem is solved, enable your plugins one by one until the problem pops up again. Contact the plugin developer to see if they can fix the issue."
+msgstr "Test dit door alle plugins uit te schakelen, behalve Jetpack. Als het probleem blijft bestaan, ligt het niet aan een plugin. Als het probleem is opgelost, schakel dan je plugins één voor één weer in totdat het probleem weer opduikt. Neem contact op met de ontwikkelaar van de plugin om te kijken of zij het probleem kunnen oplossen."
+
+#: _inc/lib/debugger/class-jetpack-debugger.php:125
+msgid "A plugin conflict."
+msgstr "Een conflict tussen plugins."
+
 #: _inc/lib/core-api/wpcom-endpoints/class-wpcom-rest-api-v2-endpoint-subscribers-list.php:830
 msgid "Provide either a user ID or an email address for the subscriber."
 msgstr "Geef een gebruikers-ID of een e-mailadres op voor de abonnee."
@@ -102,6 +149,50 @@ msgstr "Bericht om te bekijken in het editorcanvas. Wordt standaard ingesteld op
 #: _inc/lib/admin-pages/class-jetpack-settings-react-page.php:265
 msgid "Jetpack Settings could not load. Try running: "
 msgstr "Jetpack-instellingen konden niet geladen worden. Probeer het volgende uit te voeren: "
+
+#: src/reprint-export/class-rest-controller.php:215
+msgid "Failed to persist the public key."
+msgstr "De openbare sleutel kon niet worden gehandhaafd."
+
+#: src/reprint-export/class-rest-controller.php:197
+msgid "This site cannot verify public keys. Rotate the export secret instead."
+msgstr "Deze site kan geen openbare sleutels verifiëren. Draai in plaats daarvan het exportgeheim."
+
+#: src/reprint-export/class-rest-controller.php:166
+msgid "Failed to persist the new secret."
+msgstr "Het nieuwe geheim kon niet worden gehandhaafd."
+
+#: src/reprint-export/class-rest-controller.php:156
+msgid "This site verifies exports with public keys. Install a public key instead."
+msgstr "Deze site verifieert export met openbare sleutels. Installeer in plaats daarvan een openbare sleutel."
+
+#: src/reprint-export/class-rest-controller.php:127
+msgid "Failed to open the export window."
+msgstr "Kon het exportvenster niet openen."
+
+#: src/reprint-export/class-rest-controller.php:117
+msgid "Rotate the export secret first."
+msgstr "Draai eerst het exportgeheim."
+
+#: src/reprint-export/class-rest-controller.php:116
+msgid "Install a public key first."
+msgstr "Installeer eerst een openbare sleutel."
+
+#: src/reprint-export/class-rest-controller.php:71
+msgid "RSA public key, as PEM or one line of base64."
+msgstr "RSA openbare sleutel, als PEM of één regel base64."
+
+#: src/abilities/class-modules-abilities.php:161
+msgid "What the change leaves unaffected, when that is not obvious."
+msgstr "Wat de verandering niet beïnvloedt, wanneer dat niet duidelijk is."
+
+#: src/abilities/class-modules-abilities.php:87
+msgid "Return zero or more Jetpack modules as an array. Each element has { slug, name, description, active, sort, feature, plan_classes, requires_connection, requires_user_connection, auto_activate, override }. An override of \"active\" or \"inactive\" means a filter or the host forces that state, so jetpack/set-module-status cannot change it. Combine slug / active / feature / search filters to narrow the list. When slug is provided and unknown, the result is an empty array (not an error). Use this before calling jetpack/set-module-status to enumerate legal slugs."
+msgstr "Retourneer nul of meer Jetpack-modules als een array. Elk element heeft { slug, name, description, active, sort, feature, plan_classes, requires_connection, requires_user_connection, auto_activate, override }. Een overschrijving van 'actief' of 'inactief' betekent een filter of de host forceert die status, dus kan de jetpack-/set-module-status deze niet wijzigen. Combineer slug / actief / functie / zoekfilters om de lijst te verfijnen. Wanneer slug wordt verstrekt en onbekend is, is het resultaat een lege array (geen fout). Gebruik dit voordat je de status jetpack/set-module aanroept om legale slugs op te sommen."
+
+#: modules/shortcodes/youtube.php:362
+msgid "YouTube video player"
+msgstr "YouTube videospeler"
 
 #: modules/module-headings.php:384
 msgctxt "Module Tag"
@@ -123,6 +214,11 @@ msgctxt "Module Description"
 msgid "Show featured images and a copy link action in your WP Admin post and page lists."
 msgstr "Uitgelichte afbeeldingen en een actie voor kopieerlinks weergeven in je WP Admin bericht- en paginalijsten."
 
+#: modules/module-headings.php:21
+msgctxt "Module Description"
+msgid "Detect compromised passwords at login and flag weak ones when users set a new password."
+msgstr "Detecteer gecompromitteerde wachtwoorden bij het inloggen en signaleer zwakke wachtwoorden wanneer gebruikers een nieuw wachtwoord instellen."
+
 #: modules/comments/admin.php:159
 msgid "Adjust your Comments form with a clever greeting."
 msgstr "Pas het reactieformulier aan met een leuke groet."
@@ -138,6 +234,441 @@ msgstr "WordPress.com heeft een onleesbare reactie gegeven."
 #: jetpack_vendor/automattic/jetpack-woocommerce-stats/src/class-analytics-dashboard.php:211
 msgid "Your store has no orders yet. Your sales, orders and customers will show here after your first order."
 msgstr "Je winkel heeft nog geen bestellingen. Je verkopen, bestellingen en klanten worden hier weergegeven na je eerste bestelling."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:97
+msgctxt "widget help content"
+msgid "Store visitors recorded through WooCommerce sessions. Jetpack Stats measures visitors separately, so totals may differ."
+msgstr "Bezoekers van je winkel geregistreerd via WooCommerce-sessies. Jetpack Stats meet bezoekers afzonderlijk, dus de totalen kunnen verschillen."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:96
+msgctxt "widget description"
+msgid "Track how many people visit your store over time."
+msgstr "Houd bij hoeveel mensen je winkel in de loop van de tijd bezoeken."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:95
+msgctxt "widget title"
+msgid "Store visitors over time"
+msgstr "Winkelbezoekers in de loop van de tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:94
+msgctxt "widget help content"
+msgid "See where your store visitors are located geographically."
+msgstr "Bekijk waar je winkelbezoekers zich geografisch bevinden."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:93
+msgctxt "widget description"
+msgid "See where your store visitors are located geographically."
+msgstr "Bekijk waar je winkelbezoekers zich geografisch bevinden."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:92
+msgctxt "widget title"
+msgid "Store visitors by location"
+msgstr "Bezoekers opslaan op locatie"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:91
+msgctxt "widget help content"
+msgid "Track total sales including all orders and transactions."
+msgstr "Volg de totale verkoop inclusief alle bestellingen en transacties."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:90
+msgctxt "widget description"
+msgid "Track total sales including all orders and transactions."
+msgstr "Volg de totale verkoop inclusief alle bestellingen en transacties."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:89
+msgctxt "widget title"
+msgid "Total sales over time"
+msgstr "Totale verkoop in de loop der tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:88
+msgctxt "widget help content"
+msgid "Total value of returns issued for physical products over the selected time period."
+msgstr "Totale waarde van de retourzendingen voor fysieke producten gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:87
+msgctxt "widget description"
+msgid "Shows refunds and net sales over the selected time period."
+msgstr "Toont terugbetalingen en netto verkopen over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:86
+msgctxt "widget title"
+msgid "Total returns"
+msgstr "Totaal aantal retourzendingen"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:85
+msgctxt "widget help content"
+msgid "Your best-selling products by revenue over the selected time period."
+msgstr "Je best verkochte producten op basis van omzet over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:84
+msgctxt "widget description"
+msgid "Shows the top products by net revenue over the selected time period."
+msgstr "Toont de topproducten op basis van de netto-omzet over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:83
+msgctxt "widget title"
+msgid "Top performing products"
+msgstr "Best presterende producten"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:82
+msgctxt "widget help content"
+msgid "Your best-selling bookings by revenue over the selected time period."
+msgstr "Je bestverkochte boekingen op basis van omzet over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:81
+msgctxt "widget description"
+msgid "Shows the top booking products by net revenue over the selected time period."
+msgstr "Toont de beste reserveringsproducten op basis van de netto-omzet over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:80
+msgctxt "widget title"
+msgid "Top performing bookings"
+msgstr "Best presterende boekingen"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:79
+msgctxt "widget help content"
+msgid "Shows key store performance metrics at a glance."
+msgstr "Toont de belangrijkste prestatiestatistieken van je winkel in één oogopslag."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:78
+msgctxt "widget description"
+msgid "Shows key store performance metrics at a glance."
+msgstr "Toont de belangrijkste prestatiestatistieken van je winkel in één oogopslag."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:77
+msgctxt "widget title"
+msgid "Store performance"
+msgstr "Winkelprestaties"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:76
+msgctxt "widget help content"
+msgid "Track your booking conversion funnel from sessions to completed bookings over the selected time period."
+msgstr "Houd je conversietrechter bij van sessies tot voltooide boekingen gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:75
+msgctxt "widget description"
+msgid "Store conversion rate for booking products over the selected time period."
+msgstr "Winkelconversiescore voor het boeken van producten gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:74
+msgctxt "widget title"
+msgid "Store conversion rate - Bookings"
+msgstr "Winkelconversiescore - Boekingen"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:73
+msgctxt "widget help content"
+msgid "See how store sessions are split by device type."
+msgstr "Bekijk hoe winkelsessies worden gesplitst op apparaattype."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:72
+msgctxt "widget description"
+msgid "Shows the sessions breakdown by device type over the selected time period."
+msgstr "Geeft de uitsplitsing van de sessies per apparaattype over de geselecteerde tijdsperiode weer."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:71
+msgctxt "widget title"
+msgid "Sessions by device"
+msgstr "Sessies per apparaat"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:70
+msgctxt "widget help content"
+msgid "See which referral sources are driving sales in your store."
+msgstr "Bekijk welke doorverwijzingsbronnen de verkoop in je winkel stimuleren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:69
+msgctxt "widget description"
+msgid "Shows the top UTM sources by order revenue over the selected time period."
+msgstr "Toont de top UTM-bronnen op basis van bestelomzet over de geselecteerde tijdsperiode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:68
+msgctxt "widget title"
+msgid "Sales by UTM source"
+msgstr "Verkoop per bronnen"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:67
+msgctxt "widget help content"
+msgid "See which marketing channels are driving sales in your store."
+msgstr "Bekijk welke marketingkanalen de verkoop in je winkel stimuleren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:66
+msgctxt "widget description"
+msgid "Shows the top UTM channels by order revenue over the selected time period."
+msgstr "Toont de top UTM-kanalen op basis van bestelomzet over de geselecteerde tijdsperiode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:65
+msgctxt "widget title"
+msgid "Sales by UTM channel"
+msgstr "Verkoop per kanaal"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:64
+msgctxt "widget help content"
+msgid "See which marketing campaigns are driving sales in your store."
+msgstr "Bekijk welke marketingcampagnes de verkoop in je winkel stimuleren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:63
+msgctxt "widget description"
+msgid "Shows the top UTM campaigns by order revenue over the selected time period."
+msgstr "Toont de beste UTM-campagnes per orderomzet over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:62
+msgctxt "widget title"
+msgid "Sales by UTM campaign"
+msgstr "Verkoop per UTM-campagne"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:61
+msgctxt "widget help content"
+msgid "See which devices your customers are using to make purchases in your store."
+msgstr "Bekijk welke apparaten je klanten gebruiken om aankopen te doen in je winkel."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:60
+msgctxt "widget description"
+msgid "Shows the sales breakdown by device type over the selected time period."
+msgstr "Geeft de uitsplitsing van de verkopen per apparaattype over de geselecteerde periode weer."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:59
+msgctxt "widget title"
+msgid "Sales by device"
+msgstr "Verkoop per apparaat"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:58
+msgctxt "widget help content"
+msgid "Revenue from physical product sales using coupons over the selected time period."
+msgstr "Inkomsten uit fysieke productverkoop met behulp van coupons gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:57
+msgctxt "widget description"
+msgid "Shows the top coupon codes by order revenue over the selected time period."
+msgstr "Toont de bovenste couponcodes op basis van bestelomzet over de geselecteerde tijdsperiode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:56
+msgctxt "widget title"
+msgid "Sales by coupon"
+msgstr "Verkoop per kortingsbon"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:55
+msgctxt "widget help content"
+msgid "Revenue breakdown from new customers vs returning customers over the selected time period."
+msgstr "Uitsplitsing omzet van nieuwe klanten versus terugkerende klanten over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:54
+msgctxt "widget description"
+msgid "Shows the breakdown of order revenue from new and returning customers over the selected time period."
+msgstr "Toont de uitsplitsing van de orderomzet van nieuwe en terugkerende klanten over de geselecteerde tijdsperiode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:53
+msgctxt "widget title"
+msgid "Revenue by customer type"
+msgstr "Inkomsten per klanttype"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:52
+msgctxt "widget help content"
+msgid "Shows the breakdown of paid vs unpaid order revenue over the selected time period."
+msgstr "Toont de uitsplitsing van betaalde versus onbetaalde orderomzet over de geselecteerde tijdsperiode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:51
+msgctxt "widget description"
+msgid "Shows the breakdown of paid vs unpaid order revenue over the selected time period."
+msgstr "Toont de uitsplitsing van betaalde versus onbetaalde orderomzet over de geselecteerde tijdsperiode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:50
+msgctxt "widget title"
+msgid "Payment status"
+msgstr "Betaalstatus"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:49
+msgctxt "widget help content"
+msgid "See a breakdown of when orders are placed to identify peak selling periods."
+msgstr "Bekijk een overzicht van wanneer bestellingen worden geplaatst om piekverkoopperiodes te identificeren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:48
+msgctxt "widget description"
+msgid "See a breakdown of when orders are placed to identify peak selling periods."
+msgstr "Bekijk een overzicht van wanneer bestellingen worden geplaatst om piekverkoopperiodes te identificeren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:47
+msgctxt "widget title"
+msgid "Orders over time"
+msgstr "Bestellingen in de loop van de tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:46
+msgctxt "widget help content"
+msgid "Shows the breakdown of fulfilled vs unfulfilled order counts over the selected time period."
+msgstr "Geeft de uitsplitsing weer van het aantal voltooide en het aantal niet-voltooide bestellingen gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:45
+msgctxt "widget description"
+msgid "Shows the breakdown of fulfilled vs unfulfilled order counts over the selected time period."
+msgstr "Geeft de uitsplitsing weer van het aantal voltooide en het aantal niet-voltooide bestellingen gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:44
+msgctxt "widget title"
+msgid "Orders fulfillment"
+msgstr "Bestellingsafhandelingen"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:43
+msgctxt "widget help content"
+msgid "Unique customer counts broken down by new vs returning customers over the selected time period."
+msgstr "Aantal unieke klanten uitgesplitst naar nieuwe versus terugkerende klanten over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:42
+msgctxt "widget description"
+msgid "Unique customer counts broken down by new vs returning customers over the selected time period."
+msgstr "Aantal unieke klanten uitgesplitst naar nieuwe versus terugkerende klanten over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:41
+msgctxt "widget title"
+msgid "New vs returning customer"
+msgstr "Nieuwe vs terugkerende klant"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:40
+msgctxt "widget help content"
+msgid "Monitor your total revenue — after any discounts, returns, or adjustments — over a set period of time."
+msgstr "Houd je totale omzet in de gaten - na kortingen, retouren of aanpassingen - over een bepaalde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:39
+msgctxt "widget description"
+msgid "Monitor your total revenue after discounts, returns, or adjustments over a set period of time."
+msgstr "Houd je totale omzet in de gaten - na kortingen, retouren of aanpassingen - over een bepaalde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:38
+msgctxt "widget title"
+msgid "Net sales over time"
+msgstr "Netto verkoop in de loop van de tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:37
+msgctxt "widget help content"
+msgid "Monitor your total revenue — before any discounts, returns, or adjustments — over a set period of time."
+msgstr "Houd je totale omzet in de gaten - vóór kortingen, retouren of aanpassingen - over een bepaalde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:36
+msgctxt "widget description"
+msgid "Gross sales over the selected time period."
+msgstr "Bruto verkoop over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:35
+msgctxt "widget title"
+msgid "Gross sales over time"
+msgstr "Bruto verkoop in de loop van de tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:34
+msgctxt "widget help content"
+msgid "Track how effective your discounts and promotions have been over a set period of time."
+msgstr "Houd bij hoe effectief je kortingen en promoties gedurende een bepaalde periode zijn geweest."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:33
+msgctxt "widget description"
+msgid "Coupon usage over the selected time period."
+msgstr "Coupongebruik gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:32
+msgctxt "widget title"
+msgid "Coupon usage over time"
+msgstr "Coupongebruik in de loop van de tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:31
+msgctxt "widget help content"
+msgid "The percentage of store sessions that completed a purchase over the selected time period."
+msgstr "Het percentage winkelsessies dat een aankoop in de geselecteerde periode heeft voltooid."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:30
+msgctxt "widget description"
+msgid "Store conversion rate over the selected time period."
+msgstr "Winkelconversiescore over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:29
+msgctxt "widget title"
+msgid "Store conversion rate"
+msgstr "Winkelconversiescore"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:28
+msgctxt "widget help content"
+msgid "Revenue breakdown from new customers vs returning customers for bookings over the selected time period."
+msgstr "Uitsplitsing van inkomsten van nieuwe klanten versus terugkerende klanten voor reserveringen over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:27
+msgctxt "widget description"
+msgid "Revenue breakdown from new customers vs returning customers for bookings over the selected time period."
+msgstr "Uitsplitsing van inkomsten van nieuwe klanten versus terugkerende klanten voor reserveringen over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:26
+msgctxt "widget title"
+msgid "Bookings revenue by customer type"
+msgstr "Inkomsten uit reserveringen per klanttype"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:25
+msgctxt "widget help content"
+msgid "See a breakdown of when bookings are placed to identify peak selling periods."
+msgstr "Bekijk een overzicht van wanneer bestellingen worden geplaatst om piekverkoopperiodes te identificeren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:24
+msgctxt "widget description"
+msgid "See a breakdown of when bookings are placed to identify peak selling periods."
+msgstr "Bekijk een overzicht van wanneer bestellingen worden geplaatst om piekverkoopperiodes te identificeren."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:23
+msgctxt "widget title"
+msgid "Bookings over time"
+msgstr "Boekingen na verloop van tijd"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:22
+msgctxt "widget help content"
+msgid "Number of bookings by status over the selected time period."
+msgstr "Aantal boekingen per status over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:21
+msgctxt "widget description"
+msgid "Number of bookings by status over the selected time period."
+msgstr "Aantal boekingen per status over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:20
+msgctxt "widget title"
+msgid "Bookings by status"
+msgstr "Boekingen per status"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:19
+msgctxt "widget help content"
+msgid "See which devices your customers are using to make bookings in your store."
+msgstr "Bekijk welke apparaten je klanten gebruiken om boekingen in je winkel te doen."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:18
+msgctxt "widget description"
+msgid "See which devices your customers are using to make bookings in your store."
+msgstr "Bekijk welke apparaten je klanten gebruiken om boekingen in je winkel te doen."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:17
+msgctxt "widget title"
+msgid "Bookings by device"
+msgstr "Boekingen per apparaat"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:16
+msgctxt "widget help content"
+msgid "Track the average value of each order over a set period of time."
+msgstr "Volg de gemiddelde waarde van elke bestelling over een bepaalde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:15
+msgctxt "widget description"
+msgid "Track the average value of each order over a set period of time."
+msgstr "Volg de gemiddelde waarde van elke bestelling over een bepaalde periode."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:14
+msgctxt "widget title"
+msgid "Average order value"
+msgstr "Gemiddelde bestelwaarde"
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:10
+msgctxt "widget help content"
+msgid "Show the average number of products per order over a set period of time."
+msgstr "Geef het gemiddelde aantal producten per bestelling over een bepaalde periode weer."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:9
+msgctxt "widget description"
+msgid "Show the average number of products per order over a set period of time."
+msgstr "Geef het gemiddelde aantal producten per bestelling over een bepaalde periode weer."
+
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:8
+msgctxt "widget title"
+msgid "Average items per order"
+msgstr "Gemiddeld aantal artikelen per bestelling"
 
 #: jetpack_vendor/automattic/jetpack-waf/src/brute-force-protection/class-math-fallback.php:203
 msgid "Thanks for solving the math problem. Enter your password to log in."
@@ -160,6 +691,13 @@ msgstr "Dit account heeft nog geen wachtwoord. Gebruik de link in uw registratie
 #: jetpack_vendor/automattic/jetpack-videopress/src/utility-functions.php:329
 msgid "Unable to allocate a video attachment ID."
 msgstr "Kan geen video-bijlage-ID toewijzen."
+
+#. translators: %d: number of playlist videos not shown in the email.
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-playlist-block-email-renderer.php:86
+msgid "+ %d more video"
+msgid_plural "+ %d more videos"
+msgstr[0] "+ %d meer video"
+msgstr[1] "+ %d meer video's"
 
 #: jetpack_vendor/automattic/jetpack-videopress/src/class-initializer.php:924
 msgid "Videos pagination"
@@ -260,6 +798,30 @@ msgstr[1] "%s abonnees"
 msgid "Handle"
 msgstr "Gebruikersnaam"
 
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php:171
+msgid "Playlists will appear here."
+msgstr "Afspeellijsten verschijnen hier."
+
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php:170
+msgid "New videos will appear here."
+msgstr "Nieuwe video's zullen hier verschijnen."
+
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php:170
+msgid "No videos yet"
+msgstr "Nog geen video's"
+
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php:161
+msgid "Add a Video Playlist block to a post or page and give it a title: it is listed here and gets its own page."
+msgstr "Voeg een Video Playlist-blok toe aan een bericht of pagina en geef het een titel: het wordt hier vermeld en krijgt een eigen pagina."
+
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php:160
+msgid "Create your first playlist"
+msgstr "Maak je eerste afspeellijst"
+
+#: jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php:157
+msgid "Videos you upload to the media library appear here, with their own page on your channel."
+msgstr "Video's die je uploadt naar de mediabibliotheek verschijnen hier, met een eigen pagina op je kanaal."
+
 #. translators: %s: how long ago, e.g. "2 weeks ago".
 #: jetpack_vendor/automattic/jetpack-videopress/src/class-all-playlists-block.php:549
 msgid "Updated %s"
@@ -271,6 +833,69 @@ msgstr "%s bijgewerkt"
 #: jetpack_vendor/automattic/jetpack-videopress/build/widgets/video-player/render.js:9
 msgid "Conversion failed. Delete this video and upload it again."
 msgstr "Conversie mislukt. Verwijder deze video en upload hem opnieuw."
+
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:15
+msgctxt "widget help content"
+msgid "Plays the video this report is about."
+msgstr "Speelt de video af waar dit rapport over gaat."
+
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:14
+msgctxt "widget description"
+msgid "Play a VideoPress video."
+msgstr "Speel een VideoPress video af."
+
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:13
+msgctxt "widget title"
+msgid "Video"
+msgstr "Video"
+
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:10
+msgctxt "widget help content"
+msgid "The published videos your visitors watched most often, sorted by views."
+msgstr "De gepubliceerde video's die je bezoekers het vaakst hebben bekeken, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:9
+msgctxt "widget description"
+msgid "Your most played VideoPress videos, sourced from Jetpack Stats."
+msgstr "Je meest afgespeelde VideoPress-video's, afkomstig van Jetpack Stats."
+
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:8
+msgctxt "widget title"
+msgid "Top videos"
+msgstr "Populairste video's"
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:1474
+msgid "The `date` must be a real day in YYYY-MM-DD format, such as 2026-04-23."
+msgstr "De `date` moet een daadwerkelijke datum zijn in de indeling JJJJ-MM-DD, bijvoorbeeld 2026-04-23."
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:779
+msgid "No post exists with that post_id."
+msgstr "Er bestaat geen bericht met die bericht-ID."
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:421
+msgid "Return a breakdown of follower counts across email, WordPress.com, comment, and publicize (per-service) — answers \"how is my audience growing?\" in one call. Shape: { site: { id, url }, total, email, wpcom, comment, publicize: { <service>: count }, partial: bool, errors?: [string] }. `email` and `wpcom` are the site's email subscribers and WordPress.com followers; `comment` counts people following the comments on every post (following one post's comments is not counted), and is reported as unknown through `errors` when WordPress.com does not list that count on its first page; `publicize` is an object, empty when no social connection reports followers. Composes three WPCOM endpoints — if any sub-call fails, `partial` is true and `errors` lists the failed sub-calls: `followers` (`email` and `wpcom`), `comment_followers`, and `publicize_followers`. Counts fed by a failed sub-call are null, `publicize` included, and `total` is null whenever any count is, so a 0 is a value WordPress.com reported. `site` is the WordPress.com blog ID and home URL of the site whose Stats were read. Precondition: site must be connected to WordPress.com."
+msgstr "Geeft een overzicht van het aantal volgers via e-mail, WordPress.com, reacties en Publicize (per dienst) - Beantwoordt de vraag \"hoe groeit mijn publiek?\" in één aanroep. Lay-out: { site: { ID, URL }, total, e-mail, WPCOM, comment, publicize: { <service>: count }, partial: bool, fouten?: [string] }. `email` en `WPCOM` zijn de e-mailabonnees en WordPress.com-volgers van de site; `comment` telt mensen die de reacties op elk bericht volgen (het volgen van de reacties op één bericht wordt niet meegeteld), en wordt via `errors` als onbekend gerapporteerd wanneer WordPress.com dat aantal niet op de voorpagina vermeldt; `publicize` is een object, leeg wanneer geen enkele sociale verbinding volgers rapporteert. Bestaat uit drie WPCOM endpoints - Als een subaanroep mislukt, is `partial` waar en geeft `errors` de mislukte subaanroepen weer: `followers` (`e-mail` en `WPCOM`), `comment_followers` en `publicize_followers`. Aantallen die afkomstig zijn van een mislukte subaanroep zijn null, inclusief `publicize`, en `total` is null zodra een van de aantallen null is, dus een 0 is een waarde die WordPress.com heeft gerapporteerd. `site` is de WordPress.com-blog ID en de voorpagina URL van de site waarvan de statistieken zijn gelezen. Voorwaarde: de site moet gekoppeld zijn aan WordPress.com."
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:349
+msgid "Return a site-level views/visitors/likes/comments timeseries — answers \"is traffic trending up?\". Shape: { site: { id, url }, period, num, date, fields, series: [ { date, views, visitors, likes, comments } ] }. Every series row always includes every field listed in the request (no per-row omission); a value WordPress.com did not report, or reported as negative, is null rather than 0. `site` is the WordPress.com blog ID and home URL of the site whose Stats were read. Precondition: site must be connected to WordPress.com."
+msgstr "Geeft een tijdreeks op niveau van de site weer voor weergaven/bezoekers/likes/reacties - Beantwoordt de vraag \"neemt het verkeer toe?\". Vorm: { site: { ID, URL }, periode, aantal, datum, velden, reeks: [ { datum, weergaven, bezoekers, likes, reacties } ] }. Elke rij in de reeks bevat altijd alle velden die in de aanvraag staan vermeld (er wordt per rij niets weggelaten); een waarde die WordPress.com niet heeft gerapporteerd, of als negatief heeft gerapporteerd, is null in plaats van 0. `site` is de WordPress.com-blog ID en de voorpagina URL van de site waarvan de statistieken zijn opgehaald. Voorwaarde: de site moet gekoppeld zijn aan WordPress.com."
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:281
+msgid "Return views history for a single post: total views, timeseries of per-period views, and the period metadata. Shape: { site: { id, url }, post_id, total_views, period, num, date, series: [ { date, views } ] }. `total_views` is the post's all-time view count; when WordPress.com does not report it, it and every `series` value are null. `series` always has `num` rows, oldest first, ending with the period that contains `date`; each row's `date` is the first day of its period (weeks start on Monday) and periods with no views are 0. Returns `jetpack_stats_post_not_found` when no post has that ID. Accepts post_id as integer or numeric string (the literal \"0\" is rejected only because WordPress has no post 0 — any positive numeric value is legal). `site` is the WordPress.com blog ID and home URL of the site whose Stats were read. Precondition: site must be connected to WordPress.com. Related: call jetpack-stats/get-top-content with type=posts first and pass an item's `id` as `post_id`."
+msgstr "Geef de weergavestatistieken voor één bericht weer: totaal aantal weergaven, tijdreeks van weergaven per periode en de metadata van de periode. Vorm: { site/locatie: { ID, URL }, post_id, total_views, period, num, date, series: [ { date, views } ] }. `total_views` is het totale aantal weergaven van het bericht; als WordPress.com dit niet rapporteert, zijn deze waarde en alle `series`-waarden null. `series` heeft altijd `num` rijen, met de oudste eerst, eindigend met de periode waarin `date` valt; de `date` van elke rij is de eerste dag van die periode (weken beginnen op maandag) en periodes zonder weergaven krijgen de waarde 0. Geeft `jetpack_stats_post_not_found` terug als er geen bericht met die ID bestaat. Accepteert `post_id` als geheel getal of numerieke string (het letterlijke \"0\" wordt alleen geweigerd omdat WordPress geen bericht 0 heeft - Elke positieve numerieke waarde is toegestaan). `site` is de WordPress.com-blog ID en de voorpagina URL van de site waarvan de statistieken zijn opgehaald. Voorwaarde: de site moet gekoppeld zijn aan WordPress.com. Gerelateerd: roep eerst jetpack-statistieken/get-top-content aan met type=berichten en geef de `ID` van een item door als `post_id`."
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:205
+msgid "Return the top items for a chosen content type — posts, referrers, search terms, outbound clicks, tags/categories, authors, countries, downloads, or video plays — in one filtered call. Replaces nine atomic WPCOM endpoints with a single ability. Uniform shape: { site: { id, url }, type, period, date, num, max, items: [ { rank, label, value, href?, id? } ] } — agents MUST NOT see a different shape per type. `label` is human-readable (post title, referrer host, search term, country name, etc.); a tags item names every tag and category it groups, and countries WordPress.com cannot place share one item. `value` is the view/hit count for that item. `href` is present only when the item has a canonical URL. `id` is the post ID on posts items other than the home page / archives row — pass it to jetpack-stats/get-post-views. With `num` above 1, items are totals across the `num` periods ending with the one containing `date` (e.g. period=day, num=7 is the last seven days). `tags` ignores `period`, `date` and `num` and covers the seven days ending yesterday. `site` is the WordPress.com blog ID and home URL of the site whose Stats were read. Precondition: site must be connected to WordPress.com."
+msgstr "Geef de topitems weer voor een gekozen contenttype - Berichten, verwijzers, zoektermen, uitgaande klikken, tags/categorieën, auteurs, landen, downloads of videoweergaven - In één gefilterde aanroep. Vervangt negen afzonderlijke WPCOM endpoints door één enkele ability. Uniforme structuur: { site/locatie: { ID, URL }, type, periode, datum, aantal, maximale waarde, items: [ { rang, label, waarde, href?, ID? } ] } - Agents mogen GEEN verschillende structuur per type zien. `label` is voor mensen leesbaar (berichttitel, referrer host, zoekterm, landnaam, enz.); een tag-item noemt alle tags en categorieën die het groepeert, en landen die WordPress.com niet kan plaatsen, delen één item. `value` is het aantal weergaven/hits voor dat item. `href` is alleen aanwezig als het item een canonieke URL heeft. `ID` is de bericht ID bij berichtenitems, behalve bij de rij met de homepage / archieven - Geef deze door aan jetpack-statistieken/get-post-views. Als `num` groter is dan 1, zijn de items totalen over de `num` periodes die eindigen met de periode die `date` bevat (bijv. Periode=dag, num=7 is de afgelopen zeven dagen). `tags` negeert `period`, `date` en `num` en heeft betrekking op de zeven dagen die gisteren eindigden. `site` is de WordPress.com-blog ID en de voorpagina URL van de site waarvan de statistieken zijn opgehaald. Voorwaarde: de site moet gekoppeld zijn aan WordPress.com."
+
+#: jetpack_vendor/automattic/jetpack-stats/src/abilities/class-stats-abilities.php:156
+msgid "Return a single zero-argument snapshot answering \"how is my site doing right now?\" — today's views/visitors, views over the last 7 and 30 days, the current posting streak, today's top post, and today's top referrer. Shape: { site: { id, url }, date, views_today, visitors_today, views_week, views_month, streak: { current_length, longest_length, longest_start, longest_end }, top_post: { id, title, views }, top_referrer: { name, views }, partial: bool, errors?: [string] }. `views_week` and `views_month` are rolling totals for the last 7 and 30 days, today included (not calendar weeks or months). `streak.current_length` is 0 unless the latest posting streak reaches today or yesterday. `top_post` is today's most-viewed post or page (the home page / archives row is skipped, so `id` is always a real post ID); `top_post` and `top_referrer` are null when there is none today. Composes the WPCOM stats/visits, stats/streak, stats/top-posts, and stats/referrers endpoints — if any sub-call fails, `partial` is true and `errors` lists the failed sub-calls: `visits` (every views and visitors field), `streak`, `top_posts` (`top_post`), and `referrers` (`top_referrer`). Fields fed by a failed sub-call are null, `streak` included, as is a total covering a day WordPress.com did not report, so a 0 is a value WordPress.com reported. If every sub-call fails, returns `jetpack_stats_data_unavailable`. `site` is the WordPress.com blog ID and home URL of the site whose Stats were read. Precondition: the site must be connected to WordPress.com. Results cached for ~5 minutes by WPCOM_Stats — safe to poll."
+msgstr "Geef één snapshot zonder argumenten terug die antwoord geeft op de vraag \"hoe doet mijn site het op dit moment?\" - Het aantal weergaven/bezoekers van vandaag, het aantal weergaven van de afgelopen 7 en 30 dagen, de huidige reeks van berichten, de populairste bericht van vandaag en de populairste referrer van vandaag. Lay-out: { site/locatie: { ID, URL }, date, weergaven_today, bezoekers_today, weergaven_week, weergaven_maand, streak: { current_length, longest_length, longest_start, longest_end }, top_post: { ID, titel, weergaven }, top_referrer: { naam, weergaven }, partial: bool, fouten?: [string] }. `views_week` en `views_month` zijn voortschrijdende totalen over de afgelopen 7 en 30 dagen, inclusief vandaag (geen kalenderweken of -maanden). `streak.current_length` is 0, tenzij de laatste reeks van berichten vandaag of gisteren eindigt. `top_post` is het meest bekeken bericht of de meest bekeken pagina van vandaag (de rij met de homepage/archieven wordt overgeslagen, dus `ID` is altijd een echte bericht ID); `top_post` en `top_referrer` zijn null als er vandaag geen zijn. Stelt de eindpunten WPCOM statistieken/visits, statistieken/streak, statistieken/top-berichten en statistieken/referrers samen - Als een subaanroep mislukt, is `partial` waar en geeft `errors` een lijst van de mislukte subaanroepen: `visits` (alle velden voor weergaven en bezoekers), `streak`, `top_posts` (`top_post`) en `referrers` (`top_referrer`). Velden die door een mislukte subaanroep worden gevuld, zijn null, inclusief `streak`, net als een totaal over een dag waarvoor WordPress.com geen gegevens heeft gerapporteerd; een 0 betekent dus dat WordPress.com die waarde wel heeft gerapporteerd. Als alle subaanroepen mislukken, wordt `jetpack_stats_data_unavailable` geretourneerd. `site` is de WordPress.com-blog ID en de voorpagina URL van de site waarvan de statistieken zijn opgehaald. Voorwaarde: de site/locatie moet gekoppeld zijn aan WordPress.com. Resultaten worden ongeveer 5 minuten in de cache opgeslagen door WPCOM_Stats - Je kunt ze dus gerust opvragen."
+
+#: jetpack_vendor/automattic/jetpack-sharing-likes/src/settings/class-services-config.php:65
+#: jetpack_vendor/automattic/jetpack-sharing-likes/build/routes/settings/content.js:294
+msgid "Some sharing services aren’t available while your site is private."
+msgstr "Sommige diensten om dingen te delen zijn niet beschikbaar zolang je site privé is."
 
 #: jetpack_vendor/automattic/jetpack-sharing-likes/src/rest/class-status-controller.php:209
 #: jetpack_vendor/automattic/jetpack-sharing-likes/build/routes/settings/content.js:15
@@ -366,6 +991,10 @@ msgstr "Instellingen voor delen zijn niet beschikbaar op deze site totdat deze i
 msgid "Sorry, you are not allowed to manage sharing settings on this site."
 msgstr "U hebt geen toestemming om instellingen voor delen op deze site te beheren."
 
+#: jetpack_vendor/automattic/jetpack-seo/src/class-schema-settings-controller.php:122
+msgid "Jetpack SEO is disabled on this site. Your changes were not saved. Reload this page to see the current settings."
+msgstr "Jetpack SEO is uitgeschakeld op deze site. Je wijzigingen zijn niet opgeslagen. Laad deze pagina opnieuw om de huidige instellingen te zien."
+
 #. translators: %s: name of a Jetpack module, e.g. "sitemaps".
 #: jetpack_vendor/automattic/jetpack-seo/src/class-dashboard-data.php:974
 msgid "The %s module could not be switched."
@@ -380,6 +1009,12 @@ msgstr "Deze site heeft geen %s module om over te schakelen."
 msgid "The scan couldn’t be started. Try again in a few minutes."
 msgstr "De scan kon niet worden gestart. Probeer het over een paar minuten opnieuw."
 
+#. translators: %s is the reason WordPress.com gave, such as "Unable to find a
+#. valid site."
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:754
+msgid "The scan couldn’t be started: %s"
+msgstr "De scan kon niet worden gestart: %s"
+
 #: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:637
 msgid "We couldn’t check on the fix."
 msgstr "We konden de oplossing niet controleren."
@@ -387,6 +1022,22 @@ msgstr "We konden de oplossing niet controleren."
 #: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:616
 msgid "The fix couldn’t be started. Try again in a few minutes."
 msgstr "De oplossing kon niet worden gestart. Probeer het over een paar minuten opnieuw."
+
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:554
+msgid "This row is no longer in the database. Run a scan to update the list."
+msgstr "Deze rij staat niet meer in de database. Scan om de lijst bij te werken."
+
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:546
+msgid "This threat isn’t in a database row Jetpack can read."
+msgstr "Deze bedreiging staat niet in een databaserijtje dat Jetpack kan lezen."
+
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:516
+msgid "WordPress couldn’t delete the option. Try again, or contact Jetpack support for help."
+msgstr "WordPress kon de optie niet verwijderen. Probeer het opnieuw of neem contact op met de ondersteuning van Jetpack voor hulp."
+
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:513
+msgid "This row can’t be deleted here. Remove it with a database tool, or contact Jetpack support for help."
+msgstr "Deze rij kan hier niet worden verwijderd. Verwijder het met een databasetool of neem contact op met de ondersteuning van Jetpack voor hulp."
 
 #: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:466
 msgid "WordPress couldn’t delete the files. Try deleting it from the Plugins or Themes screen."
@@ -417,6 +1068,10 @@ msgstr "De dreiging kon niet worden genegeerd. Probeer het over een paar minuten
 msgid "Fixing and ignoring threats needs Jetpack Scan."
 msgstr "Voor het oplossen en negeren van bedreigingen is Jetpack Scan nodig."
 
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-scan.php:313
+msgid "Threats can’t be ignored on this site."
+msgstr "Bedreigingen kunnen niet worden genegeerd op deze site."
+
 #: jetpack_vendor/automattic/jetpack-protect/src/sections/class-monitor.php:248
 #: jetpack_vendor/automattic/jetpack-protect/build/routes/dashboard/content.js:565
 msgid "Uptime history is unavailable right now."
@@ -437,6 +1092,16 @@ msgstr "Vraag het opnieuw aan WordPress.com, zelfs als het op het laatste moment
 #: jetpack_vendor/automattic/jetpack-protect/src/sections/class-history.php:68
 msgid "Scan history needs a Jetpack Scan plan."
 msgstr "Voor de scangeschiedenis is een Jetpack Scan-abonnement vereist."
+
+#. translators: %s is the visitor's IP address.
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-firewall.php:233
+msgid "Your IP address (%s) is on the block list, so saving it would block you from your own site. Remove it, or the range that includes it, and try again."
+msgstr "Je IP-adres (%s) staat op de bloklijst, dus als je het opslaat, wordt je van je eigen site geblokkeerd. Verwijder het of het bereik waar het onder valt en probeer het opnieuw."
+
+#. translators: %s is the visitor's IP address.
+#: jetpack_vendor/automattic/jetpack-protect/src/sections/class-firewall.php:223
+msgid "Your IP address (%s) is on your allow list, so it can't be added to the block list. Remove it, or the range that includes it, from the block list and try again."
+msgstr "Je IP-adres (%s) staat op je lijst met toegestane adressen, dus kan het niet worden toegevoegd aan de bloklijst. Verwijder het, of het bereik dat het bevat, uit de bloklijst en probeer het opnieuw."
 
 #: jetpack_vendor/automattic/jetpack-protect/src/sections/class-firewall.php:123
 msgid "The firewall test couldn’t start."
@@ -462,6 +1127,10 @@ msgstr "Een gedeelte van het Protect dashboard met de sleutel '%s' is al geregis
 #: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:463
 msgid "Upgrade your plan to unlock Jetpack Stats."
 msgstr "Upgrade je abonnement om Jetpack-statistieken te ontgrendelen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:458
+msgid "Group your charts by week, month or year."
+msgstr "Groepeer je grafieken per week, maand of jaar."
 
 #: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:453
 msgid "See periods beyond the last 30 days in one click."
@@ -519,6 +1188,80 @@ msgstr "Ontdek waar je <link>bezoekers vandaan komen</link> om je contentstrateg
 msgid "Discover your <link>post and pages</link> traffic in detail and learn what content resonates the most."
 msgstr "Ontdek de bezoekersaantallen van je <link>berichten en pagina's</link> en ontdek welke content het meest aanspreekt."
 
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:328
+msgid "Show all Personal features"
+msgstr "Alle functies van Personal weergeven"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:327
+msgid "Upgrade to Personal"
+msgstr "Upgrade naar Personal"
+
+#. translators: %s: The Personal plan's monthly price, such as $4. Keep the
+#. <strong> tags around the price.
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:325
+msgid "Get detailed insights into your site’s performance for <strong>%s/month</strong> with a Personal plan."
+msgstr "Krijg gedetailleerde inzichten in de prestaties van je site voor <strong>%s/maand</strong> met een Personal abonnement."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:323
+msgid "Get detailed insights into your site’s performance with a Personal plan."
+msgstr "Krijg gedetailleerde inzichten in de prestaties van je site met een Personal abonnement."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:317
+msgid "Detailed stats about posts, referrers, clicks and more"
+msgstr "Gedetailleerde statistieken over berichten, referrers, klikken en meer"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:316
+msgid "View trends and data from any time period"
+msgstr "Bekijk trends en gegevens uit elke tijdsperiode"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:314
+msgid "Unlock site growth analytics"
+msgstr "Ontgrendel analyses voor sitegroei"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:311
+msgid "Track your all-time highlights and insights"
+msgstr "Houd je hoogtepunten aller tijden en inzichten bij"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:310
+msgid "Monitor your posting activity"
+msgstr "Houd je berichtactiviteit bij"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:308
+msgid "Unlock site insights"
+msgstr "Ontgrendel site-inzichten"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:304
+msgid "Customize fonts and colors sitewide"
+msgstr "Pas lettertypes en kleuren aan voor je hele site"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:303
+msgid "Fast support from our expert team"
+msgstr "Snelle ondersteuning van ons deskundige team"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:302
+msgid "All premium themes"
+msgstr "Alle premiumthema's"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:301
+msgid "Ad-free browsing experience for your visitors"
+msgstr "Laat je bezoekers advertentievrij browsen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:300
+msgid "Free domain for one year"
+msgstr "Gratis domein voor een jaar"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:299
+msgid "Unlimited pages, posts, users, and visitors"
+msgstr "Onbeperkt aantal pagina's, berichten, gebruikers en bezoekers"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:298
+msgid "6 GB storage"
+msgstr "6GB opslagruimte"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:296
+msgid "Keep your data private and GDPR-compliant"
+msgstr "Houd je gegevens privé en AVG-conform"
+
 #. translators: %s: Filter name.
 #: jetpack_vendor/automattic/jetpack-premium-analytics/src/stats-plan-gates.php:80
 msgid "The %s filter must return one of the STATS_TIER_* values."
@@ -566,10 +1309,854 @@ msgstr "Of de WordPress.com Reader berichtweergaven voor deze site toont."
 msgid "Jetpack Stats settings."
 msgstr "Jetpack Stats-instellingen"
 
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/class-single-report-page-registry.php:184
+msgid "Single-report pages are read after init. A read before it does not hydrate the registry and answers only what was registered directly."
+msgstr "Pagina's met één rapport worden na de initialisatie gelezen. Als je ze daarvoor leest, wordt het register niet geüpdatet en krijg je alleen antwoord op wat er direct is geregistreerd."
+
+#. translators: 1: Dashboard name. 2: Page path. 3: ID of the page already
+#. using the path.
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/class-single-report-page-registry.php:77
+msgid "Single-report page path \"%2$s\" is already used on dashboard \"%1$s\" by \"%3$s\"."
+msgstr "Het pad naar de pagina met één rapport \"%2$s\" wordt al gebruikt op het dashboard \"%1$s\" door \"%3$s\"."
+
+#. translators: 1: Dashboard name. 2: Page ID.
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/class-single-report-page-registry.php:66
+msgid "Single-report page \"%2$s\" is already registered for dashboard \"%1$s\"."
+msgstr "De pagina met één rapport \"%2$s\" is al geregistreerd voor het dashboard \"%1$s\"."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/src/class-single-report-page-registry.php:60
+msgid "Single-report page IDs must contain a namespace prefix. Example: my-plugin/my-entity"
+msgstr "Pagina ID’s voor afzonderlijke rapporten moeten een namespace-voorvoegsel bevatten. Voorbeeld: my-plugin/my-entity"
+
 #. translators: %s: Section slug.
 #: jetpack_vendor/automattic/jetpack-premium-analytics/src/class-dashboard-section-registry.php:117
 msgid "Dashboard section slug \"%s\" is reserved for the dashboard."
 msgstr "Dashboard sectie slug \"%s\" is gereserveerd voor het dashboard."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:177
+msgctxt "widget help content"
+msgid "Every month of your site's views, shaded by how it compares to the rest, with each year's total beside it. Always the full history: the year above doesn't narrow it. Pick a month to read the Traffic tab over it. Daily average divides a month's views by its days: the first month starts on its first day with views, and the current month stops at today."
+msgstr "Elke maand van de weergaven van je site, overschaduwd door hoe deze zich verhoudt tot de rest, met het totaal van elk jaar ernaast. Altijd de volledige geschiedenis: het bovenstaande jaar beperkt het niet. Kies een maand om het tabblad Verkeer erover te lezen. Daggemiddelde deelt de weergaven van een maand door de dagen: de eerste maand begint op de eerste dag met weergaven en de huidige maand stopt bij vandaag."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:176
+msgctxt "widget description"
+msgid "Every month of views across the whole site, one row per year."
+msgstr "Elke maand weergaven op de hele site, één rij per jaar."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:175
+msgctxt "widget title"
+msgid "Views over years"
+msgstr "Bezichtigingen over jaren"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:174
+msgctxt "widget help content"
+msgid "Views, impressions, hours watched, and retention rate for the video being viewed over the selected period."
+msgstr "Weergaven, impressies, bekeken uren en retentiepercentage voor de video die wordt bekeken gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:173
+msgctxt "widget description"
+msgid "Views, impressions, hours watched, and retention rate for the video being viewed over the selected period."
+msgstr "Weergaven, impressies, bekeken uren en retentiepercentage voor de video die wordt bekeken gedurende de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:172
+msgctxt "widget title"
+msgid "Video performance"
+msgstr "Videoprestaties"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:171
+msgctxt "widget help content"
+msgid "Lists every page on your site where the selected video is embedded, so you can see where it is being watched."
+msgstr "Toont elke pagina op je site waar de geselecteerde video is ingesloten, zodat je kunt zien waar deze wordt bekeken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:170
+msgctxt "widget description"
+msgid "Pages where the selected video is embedded, sourced from Jetpack Stats."
+msgstr "Pagina's waarop de geselecteerde video is ingesloten, afkomstig van Jetpack Stats."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:169
+msgctxt "widget title"
+msgid "Used on posts & pages"
+msgstr "Gebruikt op berichten en pagina's"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:168
+msgctxt "widget attribute option label"
+msgid "Campaign"
+msgstr "Campagne"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:167
+msgctxt "widget attribute option label"
+msgid "Medium"
+msgstr "Medium"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:166
+msgctxt "widget attribute option label"
+msgid "Source"
+msgstr "Bron"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:165
+msgctxt "widget attribute option label"
+msgid "Campaign / Source / Medium"
+msgstr "Campagne / Bron / Medium"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:164
+msgctxt "widget attribute option label"
+msgid "Source / Medium"
+msgstr "Bron / Medium"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:163
+msgctxt "widget attribute label"
+msgid "UTM parameter"
+msgstr "UTM-parameter"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:162
+msgctxt "widget help content"
+msgid "Your top UTM campaigns, sorted by views."
+msgstr "Je beste UTM-campagnes, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:161
+msgctxt "widget description"
+msgid "Traffic breakdown by UTM parameters — source, medium, campaign, and combinations."
+msgstr "Verkeersuitsplitsing naar UTM-parameters — bron, medium, campagne en combinaties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:160
+msgctxt "widget title"
+msgid "Top UTM"
+msgstr "Beste UTM"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:159
+msgctxt "widget help content"
+msgid "A summary of your site's views, visitors, likes, and comments. The Visitors total is a per-period sum, not a unique count."
+msgstr "Een overzicht van de weergaven, bezoekers, likes en reacties op je site. Het bezoekerstotaal is een bedrag per periode, geen uniek aantal."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:158
+msgctxt "widget description"
+msgid "Compare views, visitors, likes, and comments over the selected period, with the previous period overlaid for comparison."
+msgstr "Vergelijk weergaven, bezoekers, likes en reacties gedurende de geselecteerde periode met de vorige periode die ter vergelijking is overschreven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:157
+msgctxt "widget title"
+msgid "Traffic summary"
+msgstr "Verkeersoverzicht"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:156
+msgctxt "widget help content"
+msgid "The number of visitors to your site. A returning visitor is counted once per day."
+msgstr "Het aantal bezoekers van je site. Een terugkerende bezoeker wordt één keer per dag geteld."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:155
+msgctxt "widget description"
+msgid "Total visitors for the selected period, with the trend over time."
+msgstr "Totaal aantal bezoekers voor de geselecteerde periode, met de trend in de tijd."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:154
+msgctxt "widget title"
+msgid "Total visitors"
+msgstr "Totaal aantal bezoekers"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:153
+msgctxt "widget help content"
+msgid "The total number of times your content was viewed."
+msgstr "Het totale aantal keer dat je content is bekeken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:152
+msgctxt "widget description"
+msgid "Total views for the selected period, with the trend over time."
+msgstr "Totale weergaven voor de geselecteerde periode, met de trend in de tijd."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:151
+msgctxt "widget title"
+msgid "Total views"
+msgstr "Totaal aantal bezichtigingen"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:150
+msgctxt "widget attribute option label"
+msgid "Archives"
+msgstr "Archieven"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:149
+msgctxt "widget attribute option label"
+msgid "Posts & pages"
+msgstr "Berichten & pagina's"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:148
+msgctxt "widget attribute label"
+msgid "View"
+msgstr "Weergeven"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:147
+msgctxt "widget help content"
+msgid "Your most popular posts and pages, sorted by views."
+msgstr "Je populairste berichten en pagina's, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:146
+msgctxt "widget description"
+msgid "Your most viewed posts, pages, and archives."
+msgstr "Je meest bekeken berichten, pagina's en archieven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:145
+msgctxt "widget title"
+msgid "Top pages"
+msgstr "Meest populaire pagina's"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:144
+msgctxt "widget attribute option label"
+msgid "OS"
+msgstr "OS"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:143
+msgctxt "widget attribute option label"
+msgid "Browser"
+msgstr "Browser"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:142
+msgctxt "widget help content"
+msgid "A breakdown of the operating systems and browsers your visitors used, sorted by views."
+msgstr "Een overzicht van de besturingssystemen en browsers die je bezoekers hebben gebruikt, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:141
+msgctxt "widget description"
+msgid "Top browsers and operating systems your visitors use."
+msgstr "Meest populaire browsers en besturingssystemen die je bezoekers gebruiken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:140
+msgctxt "widget title"
+msgid "Top platforms"
+msgstr "Meest populaire platformen"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:139
+msgctxt "widget help content"
+msgid "The tags and categories of your most viewed posts in the selected period, ranked by views. A post counts toward each of its current tags and categories, so this is a breakdown of popular posts by topic rather than a filter over all traffic."
+msgstr "De tags en categorieën van je meest bekeken berichten in de geselecteerde periode, gerangschikt op weergaven. Een bericht telt mee voor elk van de huidige tags en categorieën, dus dit is een overzicht van populaire berichten per onderwerp in plaats van een filter voor al het verkeer."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:138
+msgctxt "widget description"
+msgid "The tags and categories of your most viewed posts in the selected period, ranked by views."
+msgstr "De tags en categorieën van je meest bekeken berichten in de geselecteerde periode, gerangschikt op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:137
+msgctxt "widget title"
+msgid "Top tags & categories"
+msgstr "Tags & categorieën"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:136
+msgctxt "widget help content"
+msgid "Your most recent subscribers."
+msgstr "Recente abonnees"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:135
+msgctxt "widget description"
+msgid "Your most recent subscribers."
+msgstr "Recente abonnees"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:134
+msgctxt "widget title"
+msgid "Latest subscribers"
+msgstr "Nieuwste abonnees"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:133
+msgctxt "widget help content"
+msgid "A summary of your subscriber growth over time."
+msgstr "Een overzicht van de groei van je abonnees in de loop van de tijd."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:132
+msgctxt "widget description"
+msgid "Track subscriber growth over the selected period."
+msgstr "Houd de groei van abonnees in de geselecteerde periode bij."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:131
+msgctxt "widget title"
+msgid "Subscriber summary"
+msgstr "Overzicht abonnee"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:130
+msgctxt "widget help content"
+msgid "Your all-time subscribers, plus social followers if you have them. Sites with paid subscribers also see paid and free subscribers; other sites see their count 30, 60, and 90 days ago."
+msgstr "Je abonnees aller tijden, plus volgers op social media als je ze hebt. Sites met betaalde abonnees zien ook betaalde en gratis abonnees; andere sites zien hun aantal 30, 60 en 90 dagen geleden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:129
+msgctxt "widget description"
+msgid "Your all-time subscribers and social followers, plus a paid and free breakdown or how many you had 30, 60, and 90 days ago."
+msgstr "Je abonnees en volgers, plus een betaald en gratis overzicht of hoeveel je er 30, 60 en 90 dagen geleden had."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:128
+msgctxt "widget title"
+msgid "Subscriber highlights"
+msgstr "Hoogtepunten abonnee"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:127
+msgctxt "widget attribute option label"
+msgid "Likes"
+msgstr "Likes"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:126
+msgctxt "widget attribute option label"
+msgid "Comments"
+msgstr "Reacties"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:125
+msgctxt "widget attribute option label"
+msgid "Visitors"
+msgstr "Bezoekers"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:124
+msgctxt "widget attribute option label"
+msgid "Views"
+msgstr "Weergaven"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:123
+msgctxt "widget attribute label"
+msgid "Metrics"
+msgstr "Meetwaarden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:122
+msgctxt "widget help content"
+msgid "A summary of your site's views, visitors, likes, and comments, with period-over-period change."
+msgstr "Een overzicht van de weergaven, bezoekers, likes en reacties van je site, met verandering over een periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:121
+msgctxt "widget description"
+msgid "Views, visitors, likes, and comments for the selected period, with period-over-period change."
+msgstr "Weergaven, bezoekers, likes en reacties voor de geselecteerde periode, met verandering per periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:120
+msgctxt "widget title"
+msgid "Site overview"
+msgstr "Site-overzicht"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:119
+msgctxt "widget help content"
+msgid "The platforms where your content was shared most often, sorted by number of shares."
+msgstr "De platforms waarop je content het vaakst is gedeeld, gesorteerd op aantal shares."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:118
+msgctxt "widget description"
+msgid "The number of times your content was shared to social networks."
+msgstr "Het aantal keer dat je content is gedeeld op sociale netwerken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:117
+msgctxt "widget title"
+msgid "All-time top social media shares"
+msgstr "Top social media shares aller tijden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:116
+msgctxt "widget help content"
+msgid "The most popular search terms visitors used to find your site."
+msgstr "De populairste zoektermen die bezoekers hebben gebruikt om je site te vinden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:115
+msgctxt "widget description"
+msgid "The search terms visitors use to find your site."
+msgstr "De zoektermen die bezoekers gebruiken om je site te vinden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:114
+msgctxt "widget title"
+msgid "Top searched terms"
+msgstr "Meest gezochte termen"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:113
+msgctxt "widget help content"
+msgid "The sources that sent the most visitors to your site, sorted by views."
+msgstr "De bronnen die de meeste bezoekers naar je site hebben gestuurd, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:112
+msgctxt "widget description"
+msgid "Websites and search engines referring visitors to your site."
+msgstr "Websites en zoekmachines die bezoekers naar je site verwijzen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:111
+msgctxt "widget title"
+msgid "Top referrers"
+msgstr "Beste referrers"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:110
+msgctxt "widget description"
+msgid "Inspect the dashboard's React Query cache. Available outside production only."
+msgstr "Inspecteer de React Query cache van het dashboard. Alleen beschikbaar buiten de productie."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:109
+msgctxt "widget title"
+msgid "React Query Devtools"
+msgstr "React Query Devtools"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:108
+msgctxt "widget help content"
+msgid "The last 12 months only, one square per day — the darker the square, the more you published that day. Earlier months are not shown."
+msgstr "Alleen de laatste 12 maanden, één vierkant per dag - hoe donkerder het vierkant, hoe meer je die dag publiceerde. Eerdere maanden worden niet weergegeven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:107
+msgctxt "widget description"
+msgid "How often you publish — a calendar heatmap of posts per day."
+msgstr "Hoe vaak je publiceert - een kalender-heatmap met berichten per dag."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:106
+msgctxt "widget title"
+msgid "Monthly posting activity"
+msgstr "Maandelijkse berichtenactiviteit"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:105
+msgctxt "widget help content"
+msgid "The view trend of the post or page being viewed over the selected period."
+msgstr "De weergavetrend van het bericht of de pagina die in de geselecteerde periode wordt bekeken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:104
+msgctxt "widget description"
+msgid "The view trend of the post or page being viewed over the selected period."
+msgstr "De weergavetrend van het bericht of de pagina die in de geselecteerde periode wordt bekeken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:103
+msgctxt "widget title"
+msgid "Post views"
+msgstr "Berichtweergaven"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:102
+msgctxt "widget help content"
+msgid "Daily views for the post or page being viewed, as a calendar heatmap."
+msgstr "Dagelijkse weergaven van het bericht of de pagina die wordt bekeken, als een agenda-heatmap."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:101
+msgctxt "widget description"
+msgid "Daily views for the post or page being viewed, as a calendar heatmap."
+msgstr "Dagelijkse weergaven van het bericht of de pagina die wordt bekeken, als een agenda-heatmap."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:100
+msgctxt "widget title"
+msgid "Traffic activity"
+msgstr "Verkeersactiviteit"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:99
+msgctxt "widget help content"
+msgid "The people who liked the post or page being viewed."
+msgstr "De mensen die het bericht of de pagina die bekeken wordt leuk vonden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:98
+msgctxt "widget description"
+msgid "The people who liked the post or page being viewed."
+msgstr "De mensen die het bericht of de pagina die bekeken wordt leuk vonden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:97
+msgctxt "widget title"
+msgid "Latest likes"
+msgstr "Nieuwste likes"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:96
+msgctxt "widget help content"
+msgid "Views, comments, and likes for the post or page being viewed."
+msgstr "Weergaven, reacties en likes voor het bericht of de pagina die wordt bekeken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:95
+msgctxt "widget description"
+msgid "Views, comments, and likes for the post or page being viewed."
+msgstr "Weergaven, reacties en likes voor het bericht of de pagina die wordt bekeken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:94
+msgctxt "widget title"
+msgid "Post highlights"
+msgstr "Hoogtepunten"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:93
+msgctxt "widget help content"
+msgid "The latest comments on the post or page being viewed."
+msgstr "De laatste reacties op het bericht of de pagina die bekeken wordt."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:92
+msgctxt "widget description"
+msgid "The latest comments on the post or page being viewed."
+msgstr "De laatste reacties op het bericht of de pagina die bekeken wordt."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:91
+msgctxt "widget title"
+msgid "Latest comments"
+msgstr "Nieuwste reacties"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:90
+msgctxt "widget attribute option label"
+msgid "Daily average"
+msgstr "Daggemiddelde"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:89
+msgctxt "widget attribute option label"
+msgid "Total views"
+msgstr "Totaal aantal bezichtigingen"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:88
+msgctxt "widget attribute label"
+msgid "Metric"
+msgstr "Statistiek"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:87
+msgctxt "widget help content"
+msgid "Every month of views for the post or page being viewed, shaded by how it compares to the rest. Always the full history: the period above doesn't narrow it. Pick a month to read the rest of the page over it. Daily average leaves the current day out, as the classic Stats table does."
+msgstr "Elke maand van weergaven van het bericht of de pagina die wordt bekeken, in de schaduw van hoe het zich verhoudt tot de rest. Altijd de volledige geschiedenis: de bovenstaande periode beperkt het niet. Kies een maand om de rest van de pagina erover te lezen. Daggemiddelde laat de huidige dag buiten, zoals de klassieke Stats-tabel doet."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:86
+msgctxt "widget description"
+msgid "Every month of views for the post or page being viewed, across its whole life."
+msgstr "Elke maand van weergaven van het bericht of de pagina die wordt bekeken, gedurende de hele levensduur."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:85
+msgctxt "widget title"
+msgid "All-time traffic"
+msgstr "Verkeer aller tijden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:84
+msgctxt "widget help content"
+msgid "Your most-viewed post of the last 12 months, with its all-time views, likes, and comments."
+msgstr "Je meest bekeken bericht van de afgelopen 12 maanden, met alle weergaven, likes en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:83
+msgctxt "widget description"
+msgid "Your most-viewed post of the last 12 months, with its all-time stats."
+msgstr "Je meest bekeken bericht van de afgelopen 12 maanden, met de statistieken aller tijden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:82
+msgctxt "widget title"
+msgid "Most popular in the last year"
+msgstr "Populairst in het afgelopen jaar"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:81
+msgctxt "widget help content"
+msgid "The hours of the day when your site received the most views on average. Ranges longer than a year show the most recent 12 months."
+msgstr "De uren van de dag waarop je site gemiddeld de meeste weergaven kreeg. Bereiken langer dan een jaar tonen de meest recente 12 maanden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:80
+msgctxt "widget description"
+msgid "The hour of the day that draws the most views, with the distribution across the day."
+msgstr "Het uur van de dag dat de meeste weergaven trekt, met de verdeling over de dag."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:79
+msgctxt "widget title"
+msgid "Popular hours"
+msgstr "Populaire uren"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:78
+msgctxt "widget help content"
+msgid "The days of the week when your site received the most views on average."
+msgstr "De dagen van de week waarop je site gemiddeld de meeste weergaven heeft gekregen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:77
+msgctxt "widget description"
+msgid "The day of the week that draws the most views, with the distribution across the week."
+msgstr "De dag van de week die de meeste weergaven trekt, met de verdeling over de week."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:76
+msgctxt "widget title"
+msgid "Popular days"
+msgstr "Populaire dagen"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:75
+msgctxt "widget help content"
+msgid "The day of the week and the hour of the day when your site is viewed most, with each one's share of your views."
+msgstr "De dag van de week en het uur van de dag waarop je site het meest wordt bekeken, met ieders aandeel van je weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:74
+msgctxt "widget description"
+msgid "The day of week and hour of day when your site gets the most views."
+msgstr "De dag van de week en het uur van de dag waarop je site de meeste weergaven krijgt."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:73
+msgctxt "widget title"
+msgid "Most popular time"
+msgstr "Populairste tijd"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:72
+msgctxt "widget help content"
+msgid "The single day your site drew the most views since you started tracking, and how much of your all-time views it accounts for."
+msgstr "Op de dag dat je site de meeste weergaven kreeg sinds je met tracking bent begonnen, en hoeveel van je weergaven het al heeft verwerkt."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:71
+msgctxt "widget description"
+msgid "The day your site received the most views."
+msgstr "De dag waarop je site de meeste weergaven heeft gekregen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:70
+msgctxt "widget title"
+msgid "Most popular day"
+msgstr "Populairste dag"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:69
+msgctxt "widget help content"
+msgid "The posts and pages that received the most comments."
+msgstr "De berichten en pagina's die de meeste reacties hebben ontvangen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:68
+msgctxt "widget description"
+msgid "The posts and pages that receive the most comments."
+msgstr "De berichten en pagina's die de meeste reacties ontvangen."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:67
+msgctxt "widget title"
+msgid "All-time most commented posts"
+msgstr "Berichten met de meeste reacties aller tijden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:66
+msgctxt "widget help content"
+msgid "The people who left the most comments on your site."
+msgstr "De mensen die de meeste reacties op je site hebben geplaatst."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:65
+msgctxt "widget description"
+msgid "The people who comment the most on your site."
+msgstr "De mensen die het meest reageren op je site."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:64
+msgctxt "widget title"
+msgid "All-time most commented authors"
+msgstr "Auteurs met de meeste reacties aller tijden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:63
+msgctxt "widget attribute option label"
+msgid "Cities"
+msgstr "Steden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:62
+msgctxt "widget attribute option label"
+msgid "Regions"
+msgstr "Regio's"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:61
+msgctxt "widget attribute option label"
+msgid "Countries"
+msgstr "Landen"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:60
+msgctxt "widget help content"
+msgid "The countries, regions, and cities where your visitors came from, sorted by views."
+msgstr "De landen, regio's en steden waar je bezoekers vandaan komen, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:59
+msgctxt "widget description"
+msgid "Where your visitors are viewing from — by country, region, or city."
+msgstr "Waar je bezoekers naar kijken: per land, regio of stad."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:58
+msgctxt "widget title"
+msgid "Top locations"
+msgstr "Toplocaties"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:57
+msgctxt "widget help content"
+msgid "Your most recently published post, with its headline views, likes, and comments."
+msgstr "Je meest recent gepubliceerde bericht, met de kopteksten, likes en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:56
+msgctxt "widget description"
+msgid "Your most recently published post with its views, likes, and comments."
+msgstr "Je meest recent gepubliceerde bericht met de weergaven, likes en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:55
+msgctxt "widget title"
+msgid "Latest post"
+msgstr "Laatste bericht"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:54
+msgctxt "widget attribute label"
+msgid "Message"
+msgstr "Bericht"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:53
+msgctxt "widget description"
+msgid "A minimal example widget."
+msgstr "Een minimale voorbeeld-widget."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:52
+msgctxt "widget title"
+msgid "Hello World"
+msgstr "Hallo wereld!"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:51
+msgctxt "widget help content"
+msgid "The files your visitors downloaded most often, sorted by number of downloads."
+msgstr "De bestanden die je bezoekers het vaakst hebben gedownload, gesorteerd op aantal downloads."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:50
+msgctxt "widget description"
+msgid "Most downloaded files on your site."
+msgstr "Meest gedownloade bestanden op je site."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:49
+msgctxt "widget title"
+msgid "Top downloaded"
+msgstr "Meeste gedownload"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:48
+msgctxt "widget attribute option label"
+msgid "Clicked"
+msgstr "Geklikt"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:47
+msgctxt "widget attribute option label"
+msgid "Opened"
+msgstr "Geopend"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:46
+msgctxt "widget attribute label"
+msgid "View by"
+msgstr "Bekijken op"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:45
+msgctxt "widget help content"
+msgid "Your most recently sent emails, with their opens and open rate, or clicks and click rate."
+msgstr "Je meest recent verzonden e-mails, met hun openingen en openingspercentage, of kliks en klikfrequentie."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:44
+msgctxt "widget description"
+msgid "Opens or clicks, with their rates, for your latest emails."
+msgstr "Opent of klikt, met de bijbehorende tarieven, voor je nieuwste e-mails."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:43
+msgctxt "widget title"
+msgid "Latest emails sent"
+msgstr "Meest recente e-mails verzonden"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:42
+msgctxt "widget help content"
+msgid "Headline stats for a single email. The Opens view shows total sends, unique opens, total opens, and open rate; the Clicks view shows total opens, total clicks, and click rate. Rates are measured against total sends, and show a dash when those went unrecorded. Figures are all-time and are not affected by the dashboard date range."
+msgstr "Kopstatistieken voor één e-mail. De weergave Openen toont het totaal aantal verzendingen, unieke openingen, totaal aantal openingen en openingspercentage; de weergave Klikken toont het totaal aantal openingen, totaal aantal klikken en klikfrequentie. Percentages worden gemeten aan de hand van totale verzendingen en geven een streepje weer wanneer deze niet zijn geregistreerd. Cijfers zijn voor alle tijden en worden niet beïnvloed door het datumbereik van het dashboard."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:41
+msgctxt "widget description"
+msgid "Headline open and click totals for a single email, split into Opens and Clicks views."
+msgstr "Totaal aantal keer dat de koptekst is geopend en het totaal aantal klikken voor één e-mail, uitgesplitst naar Openen en Klikken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:40
+msgctxt "widget title"
+msgid "Email highlights"
+msgstr "Hoogtepunten e-mail"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:39
+msgctxt "widget help content"
+msgid "How a single email performed over time: opens or clicks per day over the window the page reports — on the post detail page, the first 30 days after the send."
+msgstr "Hoe een enkele e-mail in de loop van de tijd heeft gepresteerd: aantal keren Openen of kliks per dag over het venster dat de pagina rapporteert - op de berichtdetailpagina, de eerste 30 dagen na de verzending."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:38
+msgctxt "widget description"
+msgid "A single email's opens or clicks over time since it was sent."
+msgstr "Een enkele e-mail opent of klikt in de loop van de tijd sinds deze is verzonden."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:37
+msgctxt "widget title"
+msgid "Email performance"
+msgstr "E-mailprestaties"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:36
+msgctxt "widget help content"
+msgid "Breaks a sent email down by countries, devices, email clients, or clicked links."
+msgstr "Geeft een verzonden e-mail weer op basis van landen, apparaten, e-mailclients of geklikte links."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:35
+msgctxt "widget description"
+msgid "Breaks a sent email down by countries, devices, email clients, or clicked links."
+msgstr "Geeft een verzonden e-mail weer op basis van landen, apparaten, e-mailclients of geklikte links."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:34
+msgctxt "widget title"
+msgid "Email breakdown"
+msgstr "E-maildetails"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:33
+msgctxt "widget help content"
+msgid "A breakdown of the device types your visitors used, sorted by views."
+msgstr "Een overzicht van de apparaattypen die je bezoekers hebben gebruikt, gesorteerd op weergaven."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:32
+msgctxt "widget description"
+msgid "Top device types and screen sizes for your visitors."
+msgstr "Top apparaattypen en schermformaten voor je bezoekers."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:31
+msgctxt "widget title"
+msgid "Devices"
+msgstr "Apparaten"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:30
+msgctxt "widget help content"
+msgid "The external links your visitors clicked most often, sorted by clicks."
+msgstr "De externe links waarop je bezoekers het vaakst hebben geklikt, gesorteerd op klikken."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:29
+msgctxt "widget description"
+msgid "Most clicked external links on your site."
+msgstr "Meest geklikte externe links op je site."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:28
+msgctxt "widget title"
+msgid "Top links clicked"
+msgstr "Meest geklikte links"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:26
+msgctxt "widget help content"
+msgid "The authors whose content received the most views."
+msgstr "De auteurs van wie de inhoud de meeste weergaven kreeg."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:25
+msgctxt "widget description"
+msgid "Top authors by views, with their most viewed posts."
+msgstr "Populairste auteurs op basis van weergaven, met hun meest bekeken berichten."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:24
+msgctxt "widget title"
+msgid "Popular authors"
+msgstr "Populaire auteurs"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:23
+msgctxt "widget help content"
+msgid "This author’s posts, ranked by views for the selected period."
+msgstr "De berichten van deze auteur, gerangschikt op weergaven voor de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:22
+msgctxt "widget description"
+msgid "The most viewed posts of the author being viewed over the selected period."
+msgstr "De meest bekeken berichten van de auteur in de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:21
+msgctxt "widget title"
+msgid "Top viewed posts"
+msgstr "Meest bekeken berichten"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:17
+msgctxt "widget help content"
+msgid "This author’s views over the selected period, with the likes and comments their posts received in it. Views include the author’s pages and other content, as in the Authors report."
+msgstr "De weergaven van deze auteur over de geselecteerde periode, met de likes en reacties die hun berichten daarin hebben ontvangen. Weergaven bevatten de pagina's van de auteur en andere inhoud, zoals in het rapport Auteurs."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:16
+msgctxt "widget description"
+msgid "Views, likes and comments for the author being viewed over the selected period."
+msgstr "Weergaven, likes en reacties voor de auteur die wordt bekeken in de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:15
+msgctxt "widget title"
+msgid "Author performance"
+msgstr "Auteursprestaties"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:13
+msgctxt "widget help content"
+msgid "Your totals for the selected year — posts, words, likes, and comments."
+msgstr "Je totalen voor het geselecteerde jaar: berichten, woorden, likes en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:12
+msgctxt "widget description"
+msgid "Your totals for the year at a glance — posts, words, likes, and comments."
+msgstr "Je totalen voor het jaar in één oogopslag: berichten, woorden, likes en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:11
+msgctxt "widget title"
+msgid "Year in review"
+msgstr "Jaaroverzicht"
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:10
+msgctxt "widget help content"
+msgid "Your totals since you started tracking — views, visitors, posts, and comments."
+msgstr "Je totalen sinds je bent begonnen met bijhouden — weergaven, bezoekers, berichten en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:9
+msgctxt "widget description"
+msgid "Lifetime totals for your site — views, visitors, posts, and comments."
+msgstr "Levensduurtotalen voor je site — weergaven, bezoekers, berichten en reacties."
+
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:8
+msgctxt "widget title"
+msgid "All-time stats"
+msgstr "Statistieken aller tijden"
 
 #: jetpack_vendor/automattic/jetpack-paypal-payments/src/paypal-payment-buttons/class-paypal-payment-links-list-table.php:336
 msgid "No payment buttons found."
@@ -609,6 +2196,48 @@ msgstr "Ongeldige betalingsknop."
 msgid "You do not have permission to view payment buttons."
 msgstr "Je hebt onvoldoende rechten om deze betalingsknoppen te bekijken."
 
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:84
+msgctxt "Pro Product Feature"
+msgid "Newsletter and monetization tools"
+msgstr "Nieuwsbrief en tools om geld te verdienen"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:83
+msgctxt "Pro Product Feature"
+msgid "CRM Entrepreneur"
+msgstr "CRM Entrepreneur"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:79
+msgid "VideoPress (1TB storage)"
+msgstr "VideoPress (1TB opslagruimte)"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:78
+msgid "Search (10K records and 10K requests per month)"
+msgstr "Zoeken (10K records en 10K verzoeken per maand)"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:77
+msgid "Stats (50K site views per month)"
+msgstr "Statistieken (50.000 siteweergaven per maand)"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:76
+msgid "Akismet Anti-spam (10K calls per month)"
+msgstr "Akismet Anti-spam (10.000 oproepen per maand)"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:74
+msgid "Activity Log (30 days of history)"
+msgstr "Activiteitenlog (30 dagen geschiedenis)"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:73
+msgid "VaultPress Backup (50GB, 30 days of history)"
+msgstr "VaultPress Backup (50 GB, 30 dagen geschiedenis)"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php:54
+msgid "Security, performance, and growth tools for your website."
+msgstr "Gratis beveiligings-, prestatie- en groeitools voor je site."
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-wpcom-products.php:154
+msgid "Unable to read the products list from WordPress.com"
+msgstr "Kan de productenlijst niet ophalen van WordPress.com"
+
 #: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-onboarding.php:75
 msgid "Connect this site before leaving setup."
 msgstr "Koppel deze site voordat je de configuratie verlaat."
@@ -620,6 +2249,22 @@ msgstr "Hoe de gebruiker de configuratie heeft verlaten."
 #: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-main-features.php:334
 msgid "Could not be switched on: unavailable in Offline Mode."
 msgstr "Kan niet worden ingeschakeld: niet beschikbaar in offline modus."
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-main-features.php:281
+msgid "Managed in Protect. Change these settings on the Protect page."
+msgstr "Beheerd in Protect. Pas deze instellingen aan op de Protect-pagina."
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-main-features.php:239
+msgid "Your account can’t activate or deactivate plugins on this site."
+msgstr "Je account kan geen plugins op deze site activeren of deactiveren."
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-main-features.php:1109
+msgid "30 days of history with VaultPress Backup, a full year with Jetpack Complete"
+msgstr "30 dagen geschiedenis met VaultPress Backup, een volledig jaar met Jetpack Complete"
+
+#: jetpack_vendor/automattic/jetpack-my-jetpack/src/class-main-features.php:1107
+msgid "30 days of history with VaultPress Backup or Jetpack Pro, a full year with Jetpack Complete"
+msgstr "30 dagen ervaring met VaultPress Backup of Jetpack Pro, een volledig jaar met Jetpack Complete"
 
 #: jetpack_vendor/automattic/jetpack-knowledge/src/knowledge.php:109
 msgid "Add additional guidelines."
@@ -833,6 +2478,14 @@ msgctxt "post type general name"
 msgid "Guidelines"
 msgstr "Richtlijnen"
 
+#: jetpack_vendor/automattic/jetpack-connection/src/traits/trait-wpcom-rest-api-proxy-request.php:102
+msgid "This endpoint only accepts a JSON request body."
+msgstr "Dit endpoint accepteert alleen een JSON aanvraag."
+
+#: jetpack_vendor/automattic/jetpack-connection/src/traits/trait-wpcom-rest-api-proxy-request.php:59
+msgid "Invalid request path."
+msgstr "Ongeldige aanvraag."
+
 #: jetpack_vendor/automattic/jetpack-connection/src/sso/class-sso.php:700
 msgid "Then"
 msgstr "Daarna"
@@ -914,9 +2567,126 @@ msgstr "Kan niet wijzigen hoe lang back-ups worden bewaard."
 msgid "Days of backups to keep."
 msgstr "Dagen aan back-ups om te bewaren."
 
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php:357
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php:490
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php:498
+msgid "Could not fetch the known threats for this backup."
+msgstr "Kon de bekende bedreigingen voor deze back-up niet ophalen."
+
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php:290
+#: jetpack_vendor/automattic/jetpack-backup/build/routes/dashboard/content.js:322
+#: jetpack_vendor/automattic/jetpack-backup/build/routes/restore/content.js:102
+msgid "This backup is known to contain security threats. Acknowledge them to restore it."
+msgstr "Van deze back-up is bekend dat deze beveiligingsbedreigingen bevat. Erken ze om het te herstellen."
+
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-download-bridge.php:231
+msgid "Another download is being prepared for this site. Try again once it finishes."
+msgstr "Er wordt een nieuwe download voorbereid voor deze site. Probeer het opnieuw zodra het klaar is."
+
 #: jetpack_vendor/automattic/jetpack-backup/src/rest/class-backup-sizes-bridge.php:87
 msgid "Could not fetch the size of each backup."
 msgstr "Kon de grootte van elke back-up niet ophalen."
+
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-activity-log-bridge.php:77
+msgid "Only activity before this ISO 8601 date-time."
+msgstr "Alleen activiteit vóór deze ISO 8601 datum-tijd."
+
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-activity-log-bridge.php:72
+msgid "Only activity after this ISO 8601 date-time."
+msgstr "Alleen activiteit na deze ISO 8601 datum-tijd."
+
+#: jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup.php:581
+msgid "Backup is unavailable in Offline Mode."
+msgstr "Backup is niet beschikbaar in offlinemodus"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:21
+msgctxt "widget help content"
+msgid "What your ads have earned since you started, what has been paid out, and what is still owed. Lifetime totals — these don’t follow the date selection. Payments go out once the outstanding amount reaches $100."
+msgstr "Wat je advertenties hebben verdiend sinds je bent begonnen, wat is uitbetaald en wat is nog verschuldigd. Levensduurtotalen — deze volgen niet de datumselectie. Betalingen gaan uit zodra het openstaande bedrag $ 100 bereikt."
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:20
+msgctxt "widget description"
+msgid "Your WordAds earnings at a glance — total earnings, amount paid, and outstanding balance."
+msgstr "Je WordAds-inkomsten in één oogopslag — totale inkomsten, betaald bedrag en openstaand saldo."
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:19
+msgctxt "widget title"
+msgid "All-time balance"
+msgstr "Balans aller tijden"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:18
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:14
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:12
+msgctxt "widget action label"
+msgid "View all"
+msgstr "Alles weergeven"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:17
+msgctxt "widget help content"
+msgid "What each billing month earned from programmatic ads, and whether it has been paid. Whole months only, so the month in progress isn’t listed."
+msgstr "Wat elke factuurmaand heeft verdiend met programmatische advertenties en of deze is betaald. Alleen hele maanden, dus de maand die bezig is wordt niet weergegeven."
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:16
+msgctxt "widget description"
+msgid "Your WordAds earnings by period, with amounts and payment status."
+msgstr "Je WordAds inkomsten per periode, met bedragen en betaalstatus."
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:15
+msgctxt "widget title"
+msgid "WordAds earnings"
+msgstr "WordAds inkomsten"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:14
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:20
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:13
+msgctxt "widget attribute option label"
+msgid "Bar chart"
+msgstr "Staafgrafiek"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:13
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:19
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:12
+msgctxt "widget attribute option label"
+msgid "Line chart"
+msgstr "Lijngrafiek"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:12
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:18
+#: jetpack_vendor/automattic/jetpack-woocommerce-stats/build/widgets/widget-strings.php:11
+msgctxt "widget attribute label"
+msgid "Chart type"
+msgstr "Soort grafiek"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:11
+#: jetpack_vendor/automattic/jetpack-premium-analytics/build/widgets/widget-strings.php:27
+#: jetpack_vendor/automattic/jetpack-videopress/build/widgets/widget-strings.php:11
+msgctxt "widget help link label"
+msgid "Learn more"
+msgstr "Meer informatie"
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:10
+msgctxt "widget help content"
+msgid "Impressions, average CPM, and the revenue they earned over the selected period."
+msgstr "Impressies, gemiddelde CPM en de inkomsten die ze in de geselecteerde periode hebben verdiend."
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:9
+msgctxt "widget description"
+msgid "Track ads served, average CPM, and revenue over the selected period."
+msgstr "Volg advertenties, gemiddelde CPM en omzet over de geselecteerde periode."
+
+#: jetpack_vendor/automattic/jetpack-ads/build/widgets/widget-strings.php:8
+msgctxt "widget title"
+msgid "Ads summary"
+msgstr "Advertentieoverzicht"
+
+#: jetpack_vendor/automattic/jetpack-activity-log/src/class-rest-controller.php:474
+msgid "Unable to fetch the known threats."
+msgstr "Kan de bekende bedreigingen niet ophalen."
+
+#: jetpack_vendor/automattic/jetpack-activity-log/src/class-rest-controller.php:444
+#: jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php:312
+msgid "Known threats are not available for this site."
+msgstr "Bekende bedreigingen zijn niet beschikbaar voor deze site."
 
 #: jetpack_vendor/automattic/jetpack-account-protection/src/class-password-detection.php:360
 msgid "This security feature is enabled on this site to help keep your account safe."
@@ -929,6 +2699,79 @@ msgstr "ID van uitgelichte afbeelding waarvan dubbele melding is genegeerd."
 #: extensions/plugins/featured-image-duplicate/featured-image-duplicate.php:58
 msgid "Whether to hide the featured image on this post’s own page."
 msgstr "Of de uitgelichte afbeelding op de eigen pagina van dit bericht moet worden verborgen."
+
+#. translators: 1: meta key, 2: comma-separated list of allowed values. Both
+#. are displayed in English.
+#: extensions/blocks/subscriptions/subscriptions.php:276
+msgid "%1$s must be one of %2$s."
+msgstr "%1$s moet een van %2$s zijn."
+
+#. translators: Keep the quoted values, block names and meta keys in English.
+#: extensions/blocks/subscriptions/subscriptions.php:144
+msgid "Computed on every save: true when the post has a Paywall block or its _jetpack_newsletter_access is \"subscribers\" or \"paid_subscribers\". Any value sent here is overwritten; change _jetpack_newsletter_access or the content instead."
+msgstr "Wordt bij elke opslag berekend: waar als het bericht een Paywall-blok bevat of als de waarde van _jetpack_newsletter_access “subscribers” of “paid_subscribers” is. Elke waarde die hier wordt verzonden, wordt overschreven; wijzig in plaats daarvan _jetpack_newsletter_access of de inhoud."
+
+#. translators: Keep the quoted values, block names and meta keys in English.
+#: extensions/blocks/subscriptions/subscriptions.php:129
+msgid "Only applies when _jetpack_newsletter_access is \"paid_subscribers\": the ID of the monthly paid newsletter tier a reader needs. Subscribers on that tier, its yearly plan or a plan priced the same or higher in the same currency can read the post and get the email. Unset or 0 lets every paid subscriber in, which is the right value unless the site owner names a specific tier. An ID that matches no tier is ignored."
+msgstr "Alleen van toepassing wanneer _jetpack_newsletter_access 'paid_subscribers' is: het ID van het maandelijks betaalde nieuwsbriefniveau dat een lezer nodig heeft. Abonnees op dat niveau, het jaarabonnement of een abonnement met dezelfde of een hogere prijs in dezelfde valuta kunnen het bericht lezen en de e-mail ontvangen. Niet ingesteld of 0 laat elke betaalde abonnee binnen, wat de juiste waarde is, tenzij de site-eigenaar een specifiek niveau noemt. Een ID dat overeenkomt met geen niveau wordt genegeerd."
+
+#. translators: Keep the quoted values, block names and meta keys in English.
+#: extensions/blocks/subscriptions/subscriptions.php:114
+msgid "Set to true to publish without emailing the post to subscribers. The email is sent once, when the post goes live, so this has to be set in the request that publishes it, or any time before the date of a scheduled post. Once the post is published, changing it neither sends nor recalls the email. The default comes from the site's newsletter settings and can be either value, so send it explicitly when the email matters."
+msgstr "Stel in op true om te publiceren zonder het bericht naar abonnees te mailen. De e-mail wordt één keer verzonden, wanneer het bericht live gaat, dus dit moet worden ingesteld in het verzoek dat het publiceert, of op elk moment vóór de datum van een gepland bericht. Zodra het bericht is gepubliceerd, wordt de e-mail niet verzonden of teruggeroepen als je het wijzigt. De standaard komt uit de nieuwsbriefinstellingen van de site en kan een waarde zijn, dus stuur het expliciet wanneer de e-mail ertoe doet."
+
+#. translators: Keep the quoted values, block names and meta keys in English.
+#: extensions/blocks/subscriptions/subscriptions.php:87
+msgid "Who can read the post on the site: \"everybody\" (the default, also when empty), \"subscribers\" (free and paid) or \"paid_subscribers\" (paid only). Anyone without access sees a subscribe prompt instead. \"everybody\" and \"subscribers\" posts are emailed to all subscribers, \"paid_subscribers\" posts only to paid ones; with newsletter categories on, only to those subscribed to one of its categories or to all content. To show a free preview, add a Paywall block (jetpack/paywall) where it should end: everything above it stays public, the post is emailed to all subscribers and cut off at the paywall for anyone without access, and an \"everybody\" post becomes subscribers-only below the block. \"paid_subscribers\" works only on sites that already have a paid newsletter tier. Without one, the owner first connects Stripe and adds a tier under Monetize > Payment Settings in the WordPress.com dashboard (Jetpack Cloud on self-hosted sites). If unsure a tier exists, check with the site owner first."
+msgstr "Wie kan het bericht op de site lezen: 'iedereen' (de standaard, ook wanneer leeg), 'abonnees' (gratis en betaald) of 'betaalde_abonnees' (alleen betaald). Iedereen zonder toegang ziet in plaats daarvan een abonneerprompt. Berichten over 'iedereen' en 'abonnees' worden per e-mail verzonden naar alle abonnees, berichten over 'betaalde abonnees' alleen naar betaalde berichten; met nieuwsbriefcategorieën aan, alleen naar degenen die zijn geabonneerd op een van de categorieën of op alle inhoud. Voeg een Paywall-blok (jetpack/paywall) toe waar het moet eindigen om een gratis voorbeeld weer te geven: alles erboven blijft openbaar, het bericht wordt naar alle abonnees gemaild en bij de paywall afgesloten voor iedereen zonder toegang, en een bericht 'iedereen' wordt alleen-abonnees onder het blok. \"paid_subscribers\" werkt alleen op sites die al een betaald nieuwsbriefniveau hebben. Zonder deze koppelt de eigenaar eerst Stripe en voegt hij een niveau toe onder Geld verdienen > Betalingsinstellingen in het dashboard van WordPress.com (Jetpack Cloud op zelf-gehoste sites). Als je niet zeker weet of er een niveau bestaat, neem dan eerst contact op met de site-eigenaar."
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:223
+msgid "If WordPress is installed in its own folder, include it, like example.com/wordpress."
+msgstr "Als WordPress in een eigen map is geïnstalleerd, voeg die dan toe, bijvoorbeeld example.com/wordpress."
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:221
+msgid "That doesn’t look like a site address. Check it and try again."
+msgstr "Dat’lijkt niet op een siteadres. Controleer het even en probeer het nog eens."
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:218
+msgid "Go"
+msgstr "Ga"
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:203
+msgid "Or enter your site address"
+msgstr "Je site adres invoeren"
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:198
+msgid "Continue to WordPress.com"
+msgstr "Doorgaan naar WordPress.com"
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:194
+msgid "Start a new post on your site with this one embedded."
+msgstr "Maak een nieuw bericht op je site aan waarin dit bericht is ingesloten."
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:193
+msgid "Repost this on your WordPress site"
+msgstr "Deel dit opnieuw op je WordPress site"
+
+#: extensions/blocks/sharing-button/components/class-jetpack-wordpress-modal.php:65
+msgid "Repost on WordPress"
+msgstr "Opnieuw posten op WordPress"
+
+#. translators: Keep the quoted values, block names and meta keys in English.
+#: extensions/blocks/premium-content/premium-content.php:52
+msgid "Computed on every save: true when the content has a Paid Content block (premium-content/container). Any value sent here is overwritten; add or remove the block instead."
+msgstr "Berekend bij elke opslag: waar wanneer de inhoud een betaald contentblok heeft (premium-content/container). Elke waarde die hier wordt verzonden, wordt overschreven; voeg in plaats daarvan het blok toe of verwijder het."
+
+#: class.jetpack.php:863
+msgid "Backups are controlled by your site’s plan."
+msgstr "Back-ups worden beheerd door het abonnement van je site."
+
+#: class.jetpack-modules-list-table.php:283
+#: class.jetpack-modules-list-table.php:560 modules/plugin-search.php:602
+msgctxt "\"Protect\" is a product name."
+msgid "Manage in Protect"
+msgstr "Beheren in Protect"
 
 #: jetpack_vendor/automattic/jetpack-connection/src/class-site-health.php:136
 msgid "WordPress.com Connection"

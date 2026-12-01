@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooPayments: Integrated WooCommerce Payments - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-22 10:58:30+0000\n"
+"PO-Revision-Date: 2026-11-12 14:21:11+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,130 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: nl\n"
 "Project-Id-Version: Plugins - WooPayments: Integrated WooCommerce Payments - Stable (latest release)\n"
+
+#: src/Internal/Service/Level3Service.php:173
+msgid "Item"
+msgstr "Item"
+
+#: includes/woopay/class-woopay-session.php:1029
+msgid "Could not find the shopper session."
+msgstr "De shopper sessie kon niet worden gevonden."
+
+#. translators: %1$s: the amount the invoice collected, %2$s: the order total,
+#. %3$s: the WooPayments invoice ID
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:166
+msgid "The renewal invoice %3$s collected %1$s, but the order total is %2$s. The order was put <strong>on hold</strong>; review it before fulfilling."
+msgstr "De vernieuwingsfactuur %3$s is geïnd op %1$s, maar het bestelbedrag is %2$s. De bestelling is <strong>opgeschort</strong>; beoordelen deze voordat Je deze verwerkt."
+
+#: includes/payment-methods/Configs/Definitions/KlarnaDefinition.php:99
+msgid "Offer flexible ways to pay with Klarna: in full, later, or over time."
+msgstr "Bied flexibele manieren aan om te betalen met Klarna: in één keer, later of in termijnen."
+
+#. translators: %1: the ID of the authorized WooPayments payment, %2: the ID of
+#. the payment the order is waiting on.
+#: includes/class-wc-payments-webhook-processing-service.php:488
+msgid "A WooPayments payment <code>%1$s</code> was authorized, but this order is waiting on payment <code>%2$s</code>, so the order was not updated. Unless the order is later updated with payment <code>%1$s</code>, its authorization is not captured and expires on its own."
+msgstr "Een WooPayments betaling <code>%1$s</code> is geautoriseerd, maar deze bestelling wacht op betaling <code>%2$s</code>, dus de bestelling is niet geüpdatet. Tenzij de bestelling later wordt geüpdatet met betaling <code>%1$s</code>, wordt de autorisatie niet geïnd en verloopt deze vanzelf."
+
+#. translators: %1: the ID of a WooPayments payment, %2: the ID of its charge.
+#: includes/class-wc-payments-webhook-processing-service.php:636
+msgid "A WooPayments payment <code>%1$s</code> (charge <code>%2$s</code>) succeeded after this order was paid with another payment method, so the order was not updated. Check whether the payment needs a refund."
+msgstr "Een WooPayments betaling <code>%1$s</code> (charge <code>%2$s</code>) is geslaagd nadat deze bestelling was betaald met een andere betaalmethode, dus de bestelling is niet geüpdatet. Controleer of de betaling een terugbetaling nodig heeft."
+
+#: includes/class-wc-payments-utils.php:91
+msgid "This site is set up as a staging site."
+msgstr "Deze site is ingesteld als een staging site."
+
+#: includes/class-wc-payments-utils.php:94
+msgid "This site is set up as a development site."
+msgstr "Deze site is ingesteld als een ontwikkelingssite."
+
+#: includes/class-wc-payments-utils.php:97
+msgid "The WP_DEVELOPMENT_MODE constant is set."
+msgstr "De constante WP_DEVELOPMENT_MODE is ingesteld."
+
+#: includes/class-wc-payments-utils.php:88
+msgid "The WCPAY_DEV_MODE constant is set."
+msgstr "De constante WCPAY_DEV_MODE is ingesteld."
+
+#: includes/class-wc-payments-utils.php:100
+msgid "A plugin or custom code turned it on using the wcpay_dev_mode filter."
+msgstr "Een plugin of aangepaste code heeft het ingeschakeld met het filter wcpay_dev_mode."
+
+#. translators: %s: Link brand name (Link or Onelink).
+#: includes/class-wc-payments-token-service.php:493
+msgid "%s email"
+msgstr "%s e-mail"
+
+#. translators: %1: the ID of a WooPayments payment.
+#: includes/class-wc-payments-order-service.php:1448
+msgid "The earlier WooPayments payment <code>%1$s</code> was cancelled because this order was paid with another payment method."
+msgstr "De eerdere WooPayments betaling <code>%1$s</code> is geannuleerd, omdat deze bestelling is betaald met een andere betaalmethode."
+
+#. translators: %1: the ID of a WooPayments payment.
+#: includes/class-wc-payments-order-service.php:1452
+msgid "The earlier WooPayments payment <code>%1$s</code> could not be cancelled when this order was paid with another payment method. Check that it was not charged."
+msgstr "De eerdere WooPayments betaling <code>%1$s</code> kon niet worden geannuleerd toen deze bestelling werd betaald met een andere betaalmethode. Controleer of er geen kosten zijn in rekening gebracht."
+
+#. translators: %1: the ID of a WooPayments payment.
+#: includes/class-wc-payments-webhook-processing-service.php:468
+msgid "A WooPayments payment <code>%1$s</code> was authorized after this order was paid with another payment method, so the order was not updated. The authorization was not captured and expires on its own."
+msgstr "Een WooPayments betaling <code>%1$s</code> is geautoriseerd nadat deze bestelling was betaald met een andere betaalmethode, dus de bestelling is niet geüpdatet. De autorisatie is niet geïnd en verloopt vanzelf."
+
+#. translators: %1: the charged amount, %2: WooPayments, %3: transaction ID of
+#. the payment, %4: the order total, %5: transaction details URL
+#: includes/class-wc-payments-order-service.php:2105
+msgid "A payment of %1$s was charged using %2$s (<a>%3$s</a>), but the order total is %4$s. The order was put <strong>on hold</strong>; review it before fulfilling."
+msgstr "Een betaling van %1$s werd in rekening gebracht door %2$s te gebruiken (<a>%3$s</a> ), maar het bestellingstotaal is %4$s. De bestelling werd <strong>in de wacht</strong> gezet; beoordelen voordat het wordt afgerond."
+
+#. translators: 1: Anchor opening tag; 2: Anchor closing tag
+#: includes/admin/class-wc-payments-admin-settings.php:254
+msgid "Real payments only work on your live store. %1$sLearn more%2$s"
+msgstr "Echte betalingen werken alleen op je live einkel. %1$sLees verder%2$s"
+
+#: includes/admin/class-wc-payments-admin-settings.php:247 dist/index.js:2
+#: dist/settings.js:2
+msgid "Your store is in development mode, so payments are simulated."
+msgstr "Je winkel is in ontwikkelingsmodus, dus betalingen worden gesimuleerd."
+
+#. translators: %1$s: the payment provider's error message, %2$s: the decline
+#. code returned by the payment provider.
+#: includes/class-wc-payments-order-service.php:637
+msgid "With the following message: <code>%1$s</code>. Decline code: <code>%2$s</code>."
+msgstr "Met het volgende bericht: <code>%1$s</code>. Code afwijzen: <code>%2$s</code>."
+
+#: includes/class-wc-payment-gateway-wcpay.php:5015
+#: includes/class-wc-payment-gateway-wcpay.php:5022
+msgid "We're not able to add this payment method. Please try again later."
+msgstr "We kunnen deze betaalmethode niet toevoegen. Probeer het later opnieuw."
+
+#. translators: %1$s: a URL with more information about the declined payment.
+#: includes/class-wc-payments-order-service.php:649
+msgid "<a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">More information</a>"
+msgstr "<a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">lees verder</a>"
+
+#. translators: 1: Link brand name (Link or Onelink), 2: customer email.
+#: includes/class-wc-payment-token-wcpay-link.php:55
+msgid "%1$s email ending in %2$s"
+msgstr "%1$s e-mail eindigend op %2$s"
+
+#: includes/class-wc-payment-gateway-wcpay.php:949
+#: includes/class-wc-payment-gateway-wcpay.php:1474
+msgid "We're not able to verify this WooPay preflight request. Please try again."
+msgstr "We kunnen deze WooPay preflight aanvraag niet verifiëren. Probeer het opnieuw."
+
+#: includes/class-wc-payments-order-service.php:1325
+msgid "The payment details of an earlier WooPayments attempt were removed because this order is being paid with another payment method."
+msgstr "De betaling details van een eerdere WooPayments poging zijn verwijderd, omdat deze bestelling wordt betaald met een andere betaalmethode."
+
+#. translators: %1: the ID of a WooPayments payment.
+#: includes/class-wc-payments-order-service.php:1330
+msgid "The payment details of an earlier WooPayments attempt (<code>%1$s</code>) were removed because this order is being paid with another payment method."
+msgstr "De betaling details van een eerdere WooPayments poging (<code>%1$s</code>) zijn verwijderd, omdat deze bestelling wordt betaald met een andere betaalmethode."
+
+#: includes/class-wc-payments-onboarding-service.php:731
+msgid "An account is already set up. Please reset the onboarding first."
+msgstr "Er is al een account ingesteld. Reset de onboarding eerst."
 
 #: includes/payment-methods/Configs/Definitions/LinkDefinition.php:104
 msgid "Onelink autofills your customers' payment and shipping details to deliver an easy and seamless checkout experience."
@@ -19,7 +143,7 @@ msgstr "Onelink vult automatisch de betalings en verzend details van je klant in
 msgid "Whether the payment method should be saved for future off-session payments."
 msgstr "Of de betaalmethode moet worden opgeslagen voor toekomstige betalingen buiten de sessie om."
 
-#: includes/woopay/class-woopay-session.php:1398
+#: includes/woopay/class-woopay-session.php:1544
 msgid "The Cart-Token on this WooPay request is invalid or expired."
 msgstr "De winkelwagentoken op deze WooPay aanvraag is ongeldig of verlopen."
 
@@ -31,11 +155,11 @@ msgstr "OneLink"
 msgid "Fraud outcome status to list transactions for."
 msgstr "Status frauderesultaat om transacties voor te vermelden."
 
-#: includes/class-wc-payments-token-service.php:603
+#: includes/class-wc-payments-token-service.php:614
 msgid "We could not set that payment method as your default. It may no longer be available, please reload the page and try again."
 msgstr "We konden die betaalmethode niet als je standaard instellen. Deze is mogelijk niet meer beschikbaar, laad de pagina opnieuw en probeer het opnieuw."
 
-#: includes/class-wc-payments-order-service.php:2588
+#: includes/class-wc-payments-order-service.php:3115
 msgid "The early fraud warning received for this payment is no longer actionable, because the payment was refunded or disputed. See <a>payment details</a> for more information."
 msgstr "De vroege fraudewaarschuwing die je voor deze betaling hebt ontvangen, is niet langer relevant, omdat de betaling is terugbetaald of betwist. Kijk op <a>en bekijk de betalingsdetails op</a> voor lees verder."
 
@@ -45,17 +169,17 @@ msgstr "Deze betaling is terugbetaald of betwist, dus de waarschuwing is niet la
 
 #. translators: %1: the blocked amount, %2: the list of risk filters that
 #. blocked the payment
-#: includes/class-wc-payments-order-service.php:2402
+#: includes/class-wc-payments-order-service.php:2929
 msgid "&#x1F6AB; A payment of %1$s was <strong>blocked</strong> by the following risk filters:<br>%2$s<br><br><a>View more details</a>."
 msgstr "&amp;#x1F6AB; een betaling van %1$s is <strong>geblokkeerd</strong> door de volgende risicofilters:<br>%2$s<br><br><a>Bekijk meer details</a>."
 
 #. translators: %1: the amount held for review, %2: the list of risk filters
 #. that held the payment for review
-#: includes/class-wc-payments-order-service.php:2370
+#: includes/class-wc-payments-order-service.php:2897
 msgid "&#x26D4; A payment of %1$s was <strong>held for review</strong> by the following risk filters:<br>%2$s<br><br><a>View more details</a>."
 msgstr "&amp;#x26D4; een betaling van %1$s is <strong>vastgehouden voor een beoordeling</strong> door de volgende risicofilters:<br>%2$s<br><br><a>Bekijk meer details</a>."
 
-#: includes/class-wc-payments-utils.php:1342
+#: includes/class-wc-payments-utils.php:1375
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Card never received"
 msgstr "Kaart nooit ontvangen"
@@ -70,33 +194,33 @@ msgstr "Vroegtijdige waarschuwing voor fraude"
 msgid "Early fraud warning resolved"
 msgstr "Vroegtijdige waarschuwing voor fraude opgelost"
 
-#: includes/class-wc-payments-utils.php:1344
+#: includes/class-wc-payments-utils.php:1377
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Fraudulent card application"
 msgstr "Frauduleuze kaartaanvraag"
 
-#: includes/class-wc-payments-utils.php:1346
+#: includes/class-wc-payments-utils.php:1379
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Made with counterfeit card"
 msgstr "Gemaakt met een vervalste kaart"
 
-#: includes/class-wc-payments-utils.php:1348
+#: includes/class-wc-payments-utils.php:1381
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Made with lost card"
 msgstr "Gemaakt met een verloren kaart"
 
-#: includes/class-wc-payments-utils.php:1350
+#: includes/class-wc-payments-utils.php:1383
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Made with stolen card"
 msgstr "Gemaakt met een gestolen kaart"
 
 #. translators: %1: the early fraud warning reason, e.g. "Made with stolen
 #. card"
-#: includes/class-wc-payments-order-service.php:2619
+#: includes/class-wc-payments-order-service.php:3146
 msgid "Payment has received an early fraud warning with reason \"%1$s\". <refund>Refunding the payment now</refund> can prevent a dispute. See <a>payment details</a> for more information."
 msgstr "Er is een vroege fraudewaarschuwing ontvangen voor deze betaling met als reden \"%1$s\". <refund>Als je de betaling nu terugbetaalt via</refund>, kun je een geschil voorkomen. Kijk op <a>details</a> voor lees verder."
 
-#: includes/class-wc-payments-order-service.php:2606
+#: includes/class-wc-payments-order-service.php:3133
 msgid "Payment has received an early fraud warning. <refund>Refunding the payment now</refund> can prevent a dispute. See <a>payment details</a> for more information."
 msgstr "Er is een vroegtijdige fraudewaarschuwing ontvangen voor deze betaling. <refund>Door de betaling nu terug te storten via</refund> kun je een geschil voorkomen. Zie <a>en de betalingsdetails</a> voor lees verder."
 
@@ -111,7 +235,7 @@ msgstr "Geef deze betaling terug"
 msgid "Reported reason: %s"
 msgstr "Opgegeven reden: %s"
 
-#: includes/multi-currency/CurrencySwitcherBlock.php:143
+#: includes/multi-currency/CurrencySwitcherBlock.php:144
 #: includes/multi-currency/CurrencySwitcherWidget.php:109
 #: dist/multi-currency-switcher-block.js:1
 msgid "Select your currency"
@@ -122,13 +246,13 @@ msgid "The card issuer flagged this payment as likely fraudulent. Refunding it n
 msgstr "De kaartuitgever heeft deze betaling gemarkeerd als mogelijk frauduleus. Als je het bedrag nu terugstort, kun je een geschil voorkomen."
 
 #. translators: %d: the number of disputes on this payment that are still open
-#: includes/class-wc-payments-order-service.php:682
+#: includes/class-wc-payments-order-service.php:846
 msgid "The order was not marked as completed because %d other dispute on this payment is still open."
 msgid_plural "The order was not marked as completed because %d other disputes on this payment are still open."
 msgstr[0] "De bestelling is niet afgerond omdat er nog %d andere geschillen over deze betaling lopen."
 msgstr[1] "De bestelling is niet afgerond omdat er nog %d andere geschillen over deze betaling openstaan."
 
-#: includes/class-wc-payments-order-service.php:700
+#: includes/class-wc-payments-order-service.php:864
 msgid "The order was not marked as completed because it has already been fully refunded."
 msgstr "De bestelling is niet als afgerond gemarkeerd omdat het bedrag al volledig is terugbetaald."
 
@@ -136,38 +260,38 @@ msgstr "De bestelling is niet als afgerond gemarkeerd omdat het bedrag al volled
 msgid "Triggered risk filters:"
 msgstr "Geactiveerde risicofilters:"
 
-#: includes/class-wc-payments-utils.php:1354
+#: includes/class-wc-payments-utils.php:1387
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Unauthorized use of card"
 msgstr "Ongeautoriseerd gebruik van de kaart"
 
-#: includes/class-duplicate-payment-prevention-service.php:272
+#: includes/class-duplicate-payment-prevention-service.php:279
 msgid "WooPayments: detected and prevented a second payment for this order, which had already been paid."
 msgstr "WooPayments: er is een tweede betaling voor deze bestelling gedetecteerd en tegengehouden, terwijl deze al was betaald."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:536
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:540
 msgid "Recovered missing subscription payment method token from the parent order."
 msgstr "Ontbrekende abonnement betalingsmethode token van de hoofd bestelling hersteld."
 
 #. translators: 1: Previous payment token ID, 2: New payment token ID.
-#: includes/class-wc-payments-webhook-processing-service.php:669
+#: includes/class-wc-payments-webhook-processing-service.php:804
 msgid "WooPayments updated the subscription payment method token from token #%1$d to #%2$d after receiving a successful renewal payment webhook."
 msgstr "WooPayments heeft het token voor de betaalmethode van het abonnement geüpdatet van token #%1$d naar #%2$d na ontvangst van een succesvolle webhook voor de betaling van de verlenging."
 
-#: includes/class-wc-payment-gateway-wcpay.php:2858
+#: includes/class-wc-payment-gateway-wcpay.php:3210
 msgid "Unable to save payment method for subscription. The order customer could not be found."
 msgstr "Kan betaalmethode voor abonnement niet opslaan. De klant van de bestelling kan niet worden gevonden."
 
 #. translators: %s: the recovered payment method, e.g. "Visa ending in 4242
 #. (expires 01/26)"
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:530
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:534
 msgid "The saved payment method for this subscription was missing, so WooPayments restored %s from the original order to complete the renewal."
 msgstr "De opgeslagen betaalmethode voor dit abonnement ontbrak, dus WooPayments heeft %s uit de originele bestelling teruggezet om de verlenging te voltooien."
 
 #. translators: %s: the dispute ID
-#: includes/class-wc-payments-order-service.php:2511
-#: includes/class-wc-payments-order-service.php:2565
-#: includes/class-wc-payments-webhook-processing-service.php:842
+#: includes/class-wc-payments-order-service.php:3038
+#: includes/class-wc-payments-order-service.php:3092
+#: includes/class-wc-payments-webhook-processing-service.php:977
 msgid "(Dispute ID: %s)"
 msgstr "(Geschil ID: %s)"
 
@@ -667,18 +791,18 @@ msgstr "Een geschil accepteren (toegeven). Het aangevochten bedrag wordt permane
 
 #. translators: %1: the charged amount, %2: WooPayments, %3: transaction ID of
 #. the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2096
+#: includes/class-wc-payments-order-service.php:2623
 msgid "A test payment of %1$s was processed using %2$s in <strong>test mode</strong> (<a>%3$s</a>). No real funds were collected."
 msgstr "Een testbetaling van %1$s verwerkt in %2$s de <strong>testmodus</strong> (<a>%3$s</a> ). Er is geen echt geld ingezameld."
 
 #. translators: %1$s: the failed payment amount
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:457
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:461
 msgid "A payment of %1$s <strong>failed</strong>: the saved payment method can no longer be used. A new payment method is required."
 msgstr "Een betaling van %1$s <strong>mislukt</strong>: de opgeslagen betaalmethode kan niet meer worden gebruikt. Een nieuwe betaalmethode is vereist."
 
 #. translators: %1$s: the failed payment amount, %2$s: the saved payment
 #. method, e.g. "Visa ending in 4242 (expires 01/26)"
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:448
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:452
 msgid "A payment of %1$s <strong>failed</strong>: the saved payment method <strong>%2$s</strong> can no longer be used. A new payment method is required."
 msgstr "Een betaling van %1$s <strong>mislukt</strong>: de opgeslagen betaalmethode <strong>%2$s</strong> kan niet meer worden gebruikt. Een nieuwe betaalmethode is vereist."
 
@@ -692,14 +816,14 @@ msgstr "%s is geen geldige datum-tijd waarde."
 msgid "%s is not a valid currency code."
 msgstr "%s is geen geldige valutacode."
 
-#: includes/admin/class-wc-payments-admin.php:371
+#: includes/admin/class-wc-payments-admin.php:361
 #: dist/chunks/wcpay-reports.js:1 dist/index.js:2
 msgid "Reports"
 msgstr "Rapporten"
 
 #. translators: %s: the original email subject or heading. The leading "[Test]"
 #. flags an order paid in WooPayments test mode.
-#: includes/class-wc-payments-order-service.php:2049
+#: includes/class-wc-payments-order-service.php:2576
 msgid "[Test] %s"
 msgstr "[Test] %s"
 
@@ -713,68 +837,19 @@ msgstr "Ongeldige parameter(s): %s"
 msgid "Dispute readiness is disabled."
 msgstr "Gereedheid voor geschil is uitgeschakeld."
 
-#: templates/emails/plain/post-kyc-activation.php:37
-#: templates/emails/post-kyc-activation.php:40
-msgid "Everything on the payments side is ready. The next step is getting your first customer through the door — share your store link and start spreading the word."
-msgstr "Alles aan de betaalkant is klaar. De volgende stap is om je eerste klant door de deur te krijgen: deel je winkel link en begin met het verspreiden van het woord."
-
-#: templates/emails/plain/post-kyc-activation.php:36
-#: templates/emails/post-kyc-activation.php:39
-msgid "Your payments are ready — your first sale can be too"
-msgstr "Je betalingen zijn klaar - Je eerste verkoop kan ook"
-
-#: templates/emails/plain/post-kyc-activation.php:29
-#: templates/emails/post-kyc-activation.php:32
-msgid "Your WooPayments account is approved and ready to accept payments. Now it’s about getting eyes on your store — share your link, tell your network, and make your first sale."
-msgstr "Je WooPayments account is goedgekeurd en klaar om betalingen te accepteren. Nu gaat het erom dat je je winkel in de gaten houdt: deel je link, vertel het je netwerk en verkoop je eerste winkel."
-
-#: templates/emails/plain/post-kyc-activation.php:33
-#: templates/emails/post-kyc-activation.php:36
-msgid "Your account is fully approved and accepting payments. Share your store with your first potential customers to get that first sale."
-msgstr "Je account is volledig goedgekeurd en accepteert betalingen. Deel je winkel met je eerste potentiële klanten om die eerste verkoop te krijgen."
-
-#: templates/emails/plain/post-kyc-activation.php:32
-#: templates/emails/post-kyc-activation.php:35
-msgid "Two weeks in — have you shared your store yet?"
-msgstr "Twee weken geleden - Heb je je winkel al gedeeld?"
-
-#: includes/emails/class-wc-payments-email-post-kyc-activation.php:65
-#: templates/emails/plain/post-kyc-activation.php:28
-#: templates/emails/post-kyc-activation.php:31
-msgid "Your store is ready — let’s make your first sale"
-msgstr "Je winkel is klaar. Laten we je eerste verkoop doen"
-
-#: includes/emails/class-wc-payments-email-post-kyc-activation.php:35
-msgid "We'll send a couple of reminders during your first month of accepting payments, to help you bring in your first sale. Stops automatically once you've taken one."
-msgstr "We sturen je een paar herinneringen tijdens de eerste maand dat je betalingen hebt geaccepteerd, zodat je je eerste verkoop kan binnenhalen. Stopt automatisch zodra je er een hebt genomen."
-
-#: includes/emails/class-wc-payments-email-post-kyc-activation.php:198
-msgid "Thanks for choosing WooPayments."
-msgstr "Bedankt dat je voor WooPayments hebt gekozen."
-
-#: includes/emails/class-wc-payments-email-post-kyc-activation.php:56
-msgid "Ready for your first sale on {site_title}?"
-msgstr "Klaar voor je eerste verkoop op {site_title}?"
-
-#: includes/emails/class-wc-payments-email-post-kyc-activation.php:143
-#: dist/wc-payments-one-and-done-notice.js:1
-#: dist/wc-payments-post-kyc-activation-notice.js:1
-msgid "Promote my store"
-msgstr "Mijn winkel promoten"
-
 #: includes/class-wc-payments-status.php:484
 msgid "Dev Mode"
 msgstr "Dev modus"
 
 #. translators: 1: fee label (e.g. "Fee" or "Processing fee") 2: monetary
 #. amount
-#: includes/class-wc-payments-captured-event-note.php:167 dist/chunks/7882.js:9
+#: includes/class-wc-payments-captured-event-note.php:167 dist/chunks/265.js:9
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
 #. translators: %s: error message from the downstream exception
-#: includes/class-wc-payment-gateway-wcpay.php:1292
+#: includes/class-wc-payment-gateway-wcpay.php:1567
 msgid "Payment succeeded, but a downstream error occurred during post-payment processing: %s. Order status preserved."
 msgstr "Betaling geslaagd, maar een fout stroomafwaarts treedt op tijdens bericht verwerking na betaling: %s. Bestellingsstatus bewaard."
 
@@ -837,13 +912,9 @@ msgstr "%1$s (%2$s): %3$s"
 msgid "International card fee"
 msgstr "Tarief internationale pas"
 
-#: includes/emails/class-wc-payments-email-post-kyc-activation.php:34
-msgid "First sale reminder"
-msgstr "Herinnering eerste verkoop"
-
-#: includes/class-wc-payments-utils.php:334
-#: includes/class-wc-payments-utils.php:335 dist/checkout.js:1
-#: dist/chunks/903.js:1 dist/chunks/reports-fees.js:1
+#: includes/class-wc-payments-utils.php:367
+#: includes/class-wc-payments-utils.php:368 dist/checkout.js:1
+#: dist/chunks/146.js:1 dist/chunks/reports-fees.js:1
 #: dist/chunks/wcpay-money-movement.js:1 dist/settings.js:2
 msgid "eftpos"
 msgstr "eftpos"
@@ -869,25 +940,25 @@ msgstr "beperkt tot %s"
 msgid "Price range: %1$s through %2$s"
 msgstr "Prijsklasse: %1$s tot %2$s"
 
-#: includes/class-wc-payments-utils.php:880
+#: includes/class-wc-payments-utils.php:913
 msgid "Your card was declined because additional authentication is required. Please contact your card issuer or try a different payment method."
 msgstr "Je kaart is geweigerd omdat extra verificatie vereist is. Neem contact op met de creditcardmaatschappij of probeer een andere betaalmethode."
 
-#: includes/class-wc-payments-utils.php:881
+#: includes/class-wc-payments-utils.php:914
 msgid "Your card has insufficient funds."
 msgstr "Je kaart heeft onvoldoende saldo."
 
-#: includes/woopay/class-woopay-session.php:1846
-#: includes/woopay/class-woopay-session.php:1899
+#: includes/woopay/class-woopay-session.php:1991
+#: includes/woopay/class-woopay-session.php:2044
 msgid "You aren't authorized to do that."
 msgstr "Je bent niet geautoriseerd om dat te doen."
 
-#: includes/class-wc-payments-utils.php:879
+#: includes/class-wc-payments-utils.php:912
 msgid "We are unable to authenticate your payment method. Please choose a different payment method and try again."
 msgstr "We kunnen je betaalmethode niet verifiëren. Kies een andere betaalmethode en probeer het opnieuw."
 
-#: includes/woopay/class-woopay-session.php:1853
-#: includes/woopay/class-woopay-session.php:1906
+#: includes/woopay/class-woopay-session.php:1998
+#: includes/woopay/class-woopay-session.php:2051
 msgid "This action is not available."
 msgstr "Deze actie is niet beschikbaar."
 
@@ -896,17 +967,17 @@ msgstr "Deze actie is niet beschikbaar."
 msgid "Original price was: %s."
 msgstr "Oorspronkelijke prijs was: %s."
 
-#: includes/woopay/class-woopay-session.php:1860
-#: includes/woopay/class-woopay-session.php:1913
+#: includes/woopay/class-woopay-session.php:2005
+#: includes/woopay/class-woopay-session.php:2058
 msgid "Missing or invalid appearance data."
 msgstr "Ontbrekende of ongeldige weergavegegevens."
 
-#: includes/class-wc-payments-utils.php:878
+#: includes/class-wc-payments-utils.php:911
 msgid "Invalid wallet payment type, please try again or use an alternative method."
 msgstr "Ongeldig Wallet betalings type, probeer het opnieuw of gebruik een alternatieve methode."
 
-#: includes/woopay/class-woopay-session.php:1869
-#: includes/woopay/class-woopay-session.php:1922
+#: includes/woopay/class-woopay-session.php:2014
+#: includes/woopay/class-woopay-session.php:2067
 msgid "Invalid appearance schema."
 msgstr "Ongeldig schema voor weergave."
 
@@ -915,51 +986,51 @@ msgstr "Ongeldig schema voor weergave."
 msgid "Current price is: %s."
 msgstr "Huidige prijs is: %s."
 
-#: includes/class-wc-payments-utils.php:865
+#: includes/class-wc-payments-utils.php:898
 msgid "Your card's security code is incomplete."
 msgstr "Je beveiliging code van de kaart is onvolledig."
 
-#: includes/class-wc-payments-utils.php:866
+#: includes/class-wc-payments-utils.php:899
 msgid "Your card's expiration date is incomplete."
 msgstr "De vervaldatum van je kaart is onvolledig."
 
-#: includes/class-wc-payments-utils.php:864
+#: includes/class-wc-payments-utils.php:897
 msgid "Your card number is incomplete."
 msgstr "Je kaart nummer is incompleet."
 
-#: includes/class-wc-payments-utils.php:861
+#: includes/class-wc-payments-utils.php:894
 msgid "Your card's expiration year is invalid."
 msgstr "Het verval jaar van je kaart is ongeldig."
 
-#: includes/class-wc-payments-utils.php:860
+#: includes/class-wc-payments-utils.php:893
 msgid "Your card's expiration month is invalid."
 msgstr "Je vervalmaand van de kaart is ongeldig."
 
-#: includes/class-wc-payments-utils.php:877
+#: includes/class-wc-payments-utils.php:910
 msgid "Invalid Tax ID, please try again with a valid tax ID."
 msgstr "Ongeldig fiscaal nummer, probeer het opnieuw met een geldig fiscaal nummer."
 
-#: includes/class-wc-payments-utils.php:862
+#: includes/class-wc-payments-utils.php:895
 msgid "Your card's security code is invalid."
 msgstr "De beveiligingscode van je kaart is ongeldig."
 
-#: includes/class-wc-payments-utils.php:868
+#: includes/class-wc-payments-utils.php:901
 msgid "Your card's security code is incorrect."
 msgstr "De beveiligingscode 's van je kaart is onjuist."
 
-#: includes/class-wc-payments-utils.php:870
+#: includes/class-wc-payments-utils.php:903
 msgid "Your card's expiration year is in the past."
 msgstr "Het vervaljaar van je kaart ligt in het verleden."
 
-#: includes/class-wc-payments-utils.php:871
+#: includes/class-wc-payments-utils.php:904
 msgid "Your card was declined."
 msgstr "Je kaart is afgewezen."
 
-#: includes/class-wc-payments-utils.php:863
+#: includes/class-wc-payments-utils.php:896
 msgid "Your card number is incorrect."
 msgstr "Je kaartnummer is onjuist."
 
-#: includes/class-wc-payments-utils.php:867
+#: includes/class-wc-payments-utils.php:900
 msgid "Your card has expired."
 msgstr "Je kaart is verlopen."
 
@@ -967,27 +1038,27 @@ msgstr "Je kaart is verlopen."
 msgid "WooPayments styles cleared"
 msgstr "WooPayments stijlen gewist"
 
-#: includes/class-wc-payments-utils.php:872
+#: includes/class-wc-payments-utils.php:905
 msgid "There is no card on a customer that is being charged."
 msgstr "Er is geen kaart bij een klant die in rekening wordt gebracht."
 
-#: includes/class-wc-payments-utils.php:859
+#: includes/class-wc-payments-utils.php:892
 msgid "The card number is not a valid credit card number."
 msgstr "Het kaartnummer is geen geldig creditcard nummer."
 
-#: includes/class-wc-payments-utils.php:874
+#: includes/class-wc-payments-utils.php:907
 msgid "The billing country is not accepted by Sofort. Please try another country."
 msgstr "Het factureringsland wordt niet geaccepteerd door Sofort. Probeer een ander land."
 
-#: includes/class-wc-payments-utils.php:869
+#: includes/class-wc-payments-utils.php:902
 msgid "Invalid zip code, please correct and try again."
 msgstr "Ongeldig e-mailadres. Pas het aan en probeer het nogmaals."
 
-#: includes/class-wc-payments-utils.php:875
+#: includes/class-wc-payments-utils.php:908
 msgid "Invalid email address, please correct and try again."
 msgstr "Ongeldig e-mailadres. Pas het aan en probeer het nogmaals."
 
-#: includes/class-wc-payments-utils.php:876
+#: includes/class-wc-payments-utils.php:909
 msgid "Invalid country code, please try again with a valid country code."
 msgstr "Ongeldige landcode, probeer het opnieuw met een geldige landcode."
 
@@ -995,7 +1066,7 @@ msgstr "Ongeldige landcode, probeer het opnieuw met een geldige landcode."
 msgid "Clear WooPayments calculated styles"
 msgstr "Wis berekende stijlen van WooPayments"
 
-#: includes/class-wc-payments-utils.php:873
+#: includes/class-wc-payments-utils.php:906
 msgid "An error occurred while processing your card. Try again in a little bit."
 msgstr "Er is een fout opgetreden bij het verwerken van de kaart. Probeer het over een poosje nog eens."
 
@@ -1003,18 +1074,20 @@ msgstr "Er is een fout opgetreden bij het verwerken van de kaart. Probeer het ov
 msgid "This tool will clear the styles cached for the WooPayments gateway UI elements at checkout"
 msgstr "Dit gereedschap wist de stijlen die gecachet zijn voor de UI elementen van de WooPayments gateway bij het afrekenen"
 
-#. translators: %1$s: redacted email address for Link payment method
-#: includes/class-wc-payment-gateway-wcpay.php:1732
-msgid "Payment method is changed to: <strong>Link ending in %1$s</strong>."
-msgstr "Betaalmethode is gewijzigd naar: <strong>Link die eindigt op %1$s</strong>."
+#. translators: %1$s: Link brand name (Link or Onelink), %2$s: redacted email
+#. address for the Link payment method
+#: includes/class-wc-payment-gateway-wcpay.php:2026
+msgid "Payment method is changed to: <strong>%1$s ending in %2$s</strong>."
+msgstr "Betaalmethode is gewijzigd naar: <strong>%1$s die eindigt op %2$s</strong>."
 
 #. translators: 1: payment method (Amazon Pay), 2: redacted customer email.
-#. translators: 1: payment method (Stripe Link), 2: redacted customer email.
-#. translators: 1: payment method (Stripe Link), 2: customer email.
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:177
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:187
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1084
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1089
+#. translators: 1: payment method (Link or Onelink), 2: redacted customer
+#. email.
+#. translators: 1: payment method (Link or Onelink), 2: customer email.
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:178
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:189
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1088
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1094
 msgid "%1$s (%2$s)"
 msgstr "%1$s (%2$s)"
 
@@ -1037,7 +1110,7 @@ msgstr "Niet ingevuld"
 
 #. translators: %1: the successfully charged amount, %2: WooPayments, %3:
 #. transaction ID of the payment
-#: includes/class-wc-payment-gateway-wcpay.php:4292
+#: includes/class-wc-payment-gateway-wcpay.php:4697
 msgid "A payment of %1$s was successfully charged using %2$s (%3$s)."
 msgstr "Een betaling van %1$s is succesvol afgeschreven met gebruik van %2$s (%3$s)."
 
@@ -1045,18 +1118,12 @@ msgstr "Een betaling van %1$s is succesvol afgeschreven met gebruik van %2$s (%3
 msgid "Support Phone"
 msgstr "Ondersteuning telefoon"
 
-#. translators: 1: Anchor opening tag; 2: Anchor closing tag; 3: Anchor opening
-#. tag; 4: Anchor closing tag
-#: includes/admin/class-wc-payments-admin-settings.php:103
-msgid "Test mode is active because your store is running in a development or staging environment. To disable it, switch to a production %1$sWordPress environment%2$s or remove the WCPAY_DEV_MODE constant. %3$sLearn more%4$s"
-msgstr "De testmodus is actief omdat je winkel wordt uitgevoerd in een ontwikkel of staging omgeving. Om deze uit te schakelen, schakelt je over naar een productie %1$sWordPress omgeving%2$s of verwijdert je de WCPAY_DEV_MODE constante. %3$sLees verder%4$s"
-
 #: includes/class-wc-payments-status.php:614
 msgid "The support phone number set in WooPayments settings. If not set, the settings Save button will be disabled."
 msgstr "Het telefoonnummer voor ondersteuning dat is ingesteld in de instellingen van WooPayments. Als dit niet is ingesteld, wordt de knop instellingen opslaan uitgeschakeld."
 
-#: includes/class-wc-payment-gateway-wcpay.php:4342
-#: includes/class-wc-payments-webhook-processing-service.php:629
+#: includes/class-wc-payment-gateway-wcpay.php:4747
+#: includes/class-wc-payments-webhook-processing-service.php:764
 msgid "Unable to save payment method for subscription. Please try again or use a different payment method."
 msgstr "Betalingsmethode voor abonnement kan niet worden opgeslagen. Probeer het opnieuw of gebruik een andere betaalmethode."
 
@@ -1178,34 +1245,30 @@ msgid "Preview what orders would be affected by the canceled authorization fix w
 msgstr "Bekijk een voorbeeld van welke bestellingen worden beïnvloed door de geannuleerde autorisatie-oplossing zonder wijzigingen aan te brengen. Resultaten zijn gelogd op WooCommerce > Status > Logs."
 
 #. translators: %s: error message
-#: includes/woopay/class-woopay-session.php:1821
+#: includes/woopay/class-woopay-session.php:1966
 msgid "WooPay checkout encountered a fatal error: %s"
 msgstr "WooPay afrekenen heeft een fatale fout: %s"
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:889
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:893
 msgid "You do not have permission to perform this action."
 msgstr "Je hebt geen toestemming om deze actie uit te voeren."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:904
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:908
 msgid "Invalid user ID."
 msgstr "Ongeldige gebruiker ID."
 
 #. translators: 1: wallet name, 2: card brand
-#: includes/class-wc-payments-token-service.php:521
+#: includes/class-wc-payments-token-service.php:527
 msgctxt "Payment token with wallet"
 msgid "%1$s %2$s"
 msgstr "%1$s %2$s"
 
-#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:111
-msgid "Allow customers to pay over time with Cash App Afterpay."
-msgstr "Sta klanten toe na een bepaalde tijd te betalen met Cash App Afterpay."
-
 #. translators: 1: charged amount, 2: current order total
-#: includes/class-duplicate-payment-prevention-service.php:134
+#: includes/class-duplicate-payment-prevention-service.php:141
 msgid "This order was already paid for %1$s, but the order total has since changed to %2$s, so we prevented an overpayment. Please create a new order for any additional items."
 msgstr "Deze bestelling was al betaald voor %1$s, maar het ordertotaal is inmiddels gewijzigd in %2$s, dus we hebben een te hoge betaling voorkomen. Maak een nieuwe bestelling aan voor eventuele extra items."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:975
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:979
 #: dist/subscription-edit-page.js:1
 msgid "Please select a customer first"
 msgstr "Selecteer eerst een klant"
@@ -1214,7 +1277,7 @@ msgstr "Selecteer eerst een klant"
 msgid "Offer customers a fast, secure checkout experience with Amazon Pay."
 msgstr "Bied klanten een snelle, veilige afrekenervaring met Amazon Pay."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:971
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:975
 msgid "No payment methods found for customer"
 msgstr "Geen betaalmethoden gevonden voor klant"
 
@@ -1230,32 +1293,32 @@ msgstr "Versnelde betaalmethoden ingeschakeld op afrekenpagina."
 msgid "Express checkout methods enabled on product page."
 msgstr "Versnelde afrekenmethoden ingeschakeld op product pagina."
 
-#: includes/class-wc-payment-gateway-wcpay.php:523
+#: includes/class-wc-payment-gateway-wcpay.php:744
 msgid "Express checkout methods on cart page"
 msgstr "Versnelde betaalmethoden op winkelwagen pagina"
 
-#: includes/class-wc-payment-gateway-wcpay.php:534
+#: includes/class-wc-payment-gateway-wcpay.php:755
 msgid "Express checkout methods on checkout page"
 msgstr "Versnelde afrekenmethoden op afrekenpagina"
 
-#: includes/class-wc-payment-gateway-wcpay.php:512
+#: includes/class-wc-payment-gateway-wcpay.php:733
 msgid "Express checkout methods on product page"
 msgstr "Versnelde betaalmethoden op productpagina"
 
-#: includes/class-wc-payment-gateway-wcpay.php:518
-#: includes/class-wc-payment-gateway-wcpay.php:529
-#: includes/class-wc-payment-gateway-wcpay.php:540
+#: includes/class-wc-payment-gateway-wcpay.php:739
+#: includes/class-wc-payment-gateway-wcpay.php:750
+#: includes/class-wc-payment-gateway-wcpay.php:761
 #: includes/class-wc-payment-token-wcpay-amazon-pay.php:60
-#: includes/class-wc-payments-token-service.php:539
+#: includes/class-wc-payments-token-service.php:545
 #: includes/payment-methods/Configs/Definitions/AmazonPayDefinition.php:65
-#: dist/checkout.js:1 dist/chunks/903.js:1
+#: dist/checkout.js:1 dist/chunks/146.js:1
 #: dist/chunks/express-checkout-previews.js:1 dist/chunks/reports-fees.js:1
 #: dist/settings.js:2
 msgid "Amazon Pay"
 msgstr "Amazon Pay"
 
 #. translators: %s: payment method type
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1419
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1473
 msgid "Subscription set to manual renewal because %s is a non-reusable payment method."
 msgstr "Abonnement ingesteld op handmatige verlenging omdat %s een niet-herbruikbare betalingsmethode is."
 
@@ -1263,7 +1326,7 @@ msgstr "Abonnement ingesteld op handmatige verlenging omdat %s een niet-herbruik
 msgid "See terms"
 msgstr "Zie voorwaarden"
 
-#: includes/class-wc-payments-utils.php:1323 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1356 dist/index.js:2 dist/order.js:1
 msgid "Non-compliant"
 msgstr "Niet conform"
 
@@ -1324,53 +1387,41 @@ msgstr[1] "%d test bestellingen zijn permanent verwijderd."
 msgid "Delete %s test orders"
 msgstr "Testbestellingen %s verwijderen"
 
-#: includes/admin/class-wc-payments-admin-settings.php:162
-#: includes/admin/class-wc-payments-admin-settings.php:243
-msgid "⚠️ Development mode is enabled for the store! There can be no live onboarding process while using development, testing, or staging WordPress environments!"
-msgstr "⚠️ De ontwikkelmodus is ingeschakeld voor de winkel! Er kan geen live onboarding proces plaatsvinden terwijl er gebruik wordt gemaakt van ontwikkel-, test- of staging WordPress omgevingen!"
-
 #. translators: 1: Anchor opening tag; 2: Anchor closing tag; 3: Anchor opening
 #. tag; 4: Anchor closing tag
-#: includes/admin/class-wc-payments-admin-settings.php:166
-#: includes/admin/class-wc-payments-admin-settings.php:247
-msgid "To begin accepting real payments, please go to the live store or change your %1$sWordPress environment%2$s to a production one. %3$sLearn more%4$s"
-msgstr "Ga naar de live winkel of wijzig je %1$sWordPress-omgeving%2$s naar een productieomgeving om echte betalingen aan te nemen. %3$sLees verder%4$s"
-
-#. translators: 1: Anchor opening tag; 2: Anchor closing tag; 3: Anchor opening
-#. tag; 4: Anchor closing tag
-#: includes/admin/class-wc-payments-admin-settings.php:236
+#: includes/admin/class-wc-payments-admin-settings.php:226
 msgid "To begin accepting real payments you will need to first %1$sreset your account%2$s and, then, provide additional details about your business. %3$sLearn more%4$s"
 msgstr "Om te beginnen met het accepteren van echte betalingen, moet je eerst je %1$saccount%2$s resetten en vervolgens aanvullende informatie over je bedrijf verstrekken. %3$sLees verder%4$s"
 
 #. translators: %1$s terms page link, %2$s privacy page link.
-#: includes/woopay/class-woopay-session.php:1732
+#: includes/woopay/class-woopay-session.php:1877
 msgid "By proceeding with your purchase you agree to our %1$s and %2$s"
 msgstr "Door verder te gaan met je aankoop ga je akkoord met onze %1$s en %2$s"
 
-#: includes/admin/class-wc-payments-admin-settings.php:231
+#: includes/admin/class-wc-payments-admin-settings.php:222
 msgid "You are using a sandbox test account."
 msgstr "Je gebruikt een test account."
 
-#. translators: %s: WooPayments
-#: includes/admin/class-wc-payments-admin-settings.php:94
-msgid "%s is in test mode — all transactions are simulated!"
-msgstr "%s staat in testmodus - Alle transacties worden gesimuleerd!"
-
 #. translators: 1: Anchor opening tag; 2: Anchor closing tag
-#: includes/admin/class-wc-payments-admin-settings.php:112
+#: includes/admin/class-wc-payments-admin-settings.php:107
 msgid "You can use %1$stest card numbers%2$s to simulate various types of transactions."
 msgstr "Gebruik %1$stestkaartnummers%2$s om verschillende transacties te simuleren."
 
 #. translators: %s: URL to learn more
-#: includes/admin/class-wc-payments-admin-settings.php:157
+#: includes/admin/class-wc-payments-admin-settings.php:154
 msgid "Provide additional details about your business so you can begin accepting real payments. %1$sLearn more%2$s"
 msgstr "Geef extra informatie op over je bedrijf, zodat je betalingen kan blijven aannemen. %1$sLees verder%2$s"
+
+#. translators: %s: WooPayments
+#: includes/admin/class-wc-payments-admin-settings.php:99
+msgid "%s is in test mode — all transactions are simulated."
+msgstr "%s staat in testmodus - Alle transacties worden gesimuleerd."
 
 #: includes/payment-methods/Configs/Definitions/CardDefinition.php:64
 msgid "Card"
 msgstr "Kaart"
 
-#: includes/admin/class-wc-payments-admin-settings.php:152
+#: includes/admin/class-wc-payments-admin-settings.php:150
 msgid "You are using a test account."
 msgstr "Je gebruikt een test account."
 
@@ -1403,11 +1454,11 @@ msgstr "<strong>Belangrijk:</strong> vanaf versie 9.7 van WooPayments (gepland v
 msgid "Install WooCommerce Subscriptions"
 msgstr "WooCommerce Subscriptions installeren"
 
-#: includes/class-wc-payments-onboarding-service.php:823
+#: includes/class-wc-payments-onboarding-service.php:841
 msgid "Failed to reset the account: account does not exist."
 msgstr "Account niet opnieuw ingesteld: account bestaat niet."
 
-#: includes/class-wc-payments-onboarding-service.php:878
+#: includes/class-wc-payments-onboarding-service.php:896
 msgid "Failed to activate the account: account does not exist."
 msgstr "Account niet geactiveerd: account bestaat niet."
 
@@ -1583,18 +1634,18 @@ msgstr "CH BTW"
 msgid "AU GST"
 msgstr "AU GST"
 
-#: includes/class-wc-payments-onboarding-service.php:708
-#: includes/class-wc-payments-onboarding-service.php:818
-#: includes/class-wc-payments-onboarding-service.php:873
+#: includes/class-wc-payments-onboarding-service.php:721
+#: includes/class-wc-payments-onboarding-service.php:836
+#: includes/class-wc-payments-onboarding-service.php:891
 msgid "Your store is not connected to WordPress.com. Please connect it first."
 msgstr "Je winkel is niet aan WordPress.com gekoppeld. Koppel deze eerst."
 
-#: includes/class-wc-payment-gateway-wcpay.php:4614
+#: includes/class-wc-payment-gateway-wcpay.php:5041
 msgid "You cannot add a new payment method so soon after the previous one. Please try again later."
 msgstr "Je kan niet zo snel na de vorige een nieuwe betaalmethode toevoegen. Probeer later opnieuw."
 
-#: includes/class-wc-payments-onboarding-service.php:329
-#: includes/class-wc-payments-onboarding-service.php:713
+#: includes/class-wc-payments-onboarding-service.php:339
+#: includes/class-wc-payments-onboarding-service.php:726
 msgid "Onboarding initialization is already in progress. Please wait for it to finish."
 msgstr "De onboarding is al gestart. Wacht tot deze afgerond is."
 
@@ -1602,7 +1653,7 @@ msgstr "De onboarding is al gestart. Wacht tot deze afgerond is."
 msgid "WooPayments woopay order status sync"
 msgstr "WooPayments wooPay bestelstatus synchroniseren"
 
-#: includes/class-wc-payments-onboarding-service.php:902
+#: includes/class-wc-payments-onboarding-service.php:920
 msgid "Failed to disable test drive account."
 msgstr "Uitschakelen test schijf account mislukt."
 
@@ -1627,11 +1678,11 @@ msgid "The card used for the original payment has been reported lost or stolen."
 msgstr "De gebruikte kaart is als verloren of gestolen opgegeven."
 
 #. Translators: %1$s contains failure message. %2$s contains error code.
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:285
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:299
 msgid "Payment for the order failed with the following message: \"%1$s\" and failure code <code>%2$s</code>"
 msgstr "Betaling van de bestelling mislukt met de volgende melding: \"%1$s\" en foutcode <code>%2$s</code>"
 
-#: includes/class-wc-payments-onboarding-service.php:834
+#: includes/class-wc-payments-onboarding-service.php:852
 msgid "Failed to delete account."
 msgstr "Account verwijderen mislukt."
 
@@ -1641,7 +1692,7 @@ msgstr "Er is een onbekende fout opgetreden tijdens het verwerken van de terugbe
 
 #. Translators: %1$d Number of failed renewal attempts. %2$s contains failure
 #. message, %3$s contains error code.
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:271
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:285
 msgid "WooPayments subscription renewal attempt %1$d failed with the following message \"%2$s\" and failure code <code>%3$s</code>"
 msgid_plural "WooPayments subscription renewal attempt %1$d failed with the following message \"%2$s\" and failure code <code>%3$s</code>"
 msgstr[0] "WooPayments abonnementsvernieuwingspoging %1$d mislukt met het volgende bericht \"%2$s\" en faalcode <code>%3$s</code>"
@@ -1655,8 +1706,8 @@ msgstr "Terugbetaling van mislukt vanwege onvoldoende saldo op WooPayments reken
 msgid "Store Details"
 msgstr "Winkel details"
 
-#: includes/class-wc-payment-gateway-wcpay.php:1119
-#: includes/class-wc-payment-gateway-wcpay.php:1124
+#: includes/class-wc-payment-gateway-wcpay.php:1370
+#: includes/class-wc-payment-gateway-wcpay.php:1375
 msgid "Return to payments"
 msgstr "Terug naar betalingen"
 
@@ -1668,23 +1719,19 @@ msgstr "Datum:"
 msgid "Address:"
 msgstr "Adres:"
 
-#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:70
-msgid "Cash App Afterpay"
-msgstr "Cash app Afterpay"
-
-#: includes/class-wc-payments-order-service.php:2651
+#: includes/class-wc-payments-order-service.php:3178
 msgid "was successfully processed"
 msgstr "betaling is verwerkt"
 
-#: includes/class-wc-payments-order-service.php:2002
+#: includes/class-wc-payments-order-service.php:2529
 msgid "unsuccessful"
 msgstr "verlenging mislukt"
 
-#: includes/subscriptions/class-wc-payments-subscription-service.php:949
+#: includes/subscriptions/class-wc-payments-subscription-service.php:959
 msgid "Subscription was made when WooPayments was in the test mode and cannot be renewed in the live mode."
 msgstr "Er is een abonnement genomen toen WooPayments zich in de testmodus bevond en dit abonnement kan niet worden verlengd in de live modus."
 
-#: includes/subscriptions/class-wc-payments-subscription-service.php:951
+#: includes/subscriptions/class-wc-payments-subscription-service.php:961
 msgid "Subscription was made when WooPayments was in the live mode and cannot be renewed in the test mode."
 msgstr "Er is een abonnement genomen toen WooPayments in de live modus stond en deze kan niet worden verlengd in de testmodus."
 
@@ -1696,19 +1743,19 @@ msgstr "Winkelnaam:"
 msgid "Contact:"
 msgstr "Contact:"
 
-#: includes/class-wc-payments-order-service.php:2649
+#: includes/class-wc-payments-order-service.php:3176
 msgid "is pending"
 msgstr "in behandeling"
 
 #. translators: %1: the refund amount, %2: WooPayments, %3: ID of the refund,
 #. %4: status text
-#: includes/class-wc-payments-order-service.php:2657
+#: includes/class-wc-payments-order-service.php:3184
 msgid "A refund of %1$s %4$s using %2$s (<code>%3$s</code>)."
 msgstr "Een terugbetaling van %1$s %4$s met gebruik van %2$s (<code>%3$s</code>)."
 
 #. translators: %1: the refund amount, %2: WooPayments, %3: reason, %4: refund
 #. id, %5: status text
-#: includes/class-wc-payments-order-service.php:2671
+#: includes/class-wc-payments-order-service.php:3198
 msgid "A refund of %1$s %5$s using %2$s. Reason: %3$s. (<code>%4$s</code>)"
 msgstr "Een terugbetaling van %1$s %5$s met gebruik van %2$s. Reden: %3$s. (<code>%4$s</code>)"
 
@@ -1718,12 +1765,12 @@ msgstr "Een betaalmethode op basis van vouchers voor je klanten in Portugal."
 
 #. translators: %1$s: The current site domain name. %2$s: The original site
 #. domain name.
-#: woocommerce-payments.php:446
+#: woocommerce-payments.php:469
 msgid "<span>Your site is in Safe Mode because <hostname>%1$s</hostname> appears to be a staging or development copy of <hostname>%2$s</hostname>.</span> Two sites that are telling WooPayments they’re the same site. <safeModeLink>Learn more about Safe Mode issues</safeModeLink>."
 msgstr "<span>Je site is in de veilige modus omdat <hostname>%1$s</hostname> een test- of ontwikkelingskopie van <hostname>%2$s</hostname> lijkt te zijn.</span> Twee sites vertellen WooPayments dat ze hetzelfde zijn. <safeModeLink>Meer informatie over Veilige modus problemen</safeModeLink>."
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:437
+#: woocommerce-payments.php:460
 msgid "<p><strong>Recommended for</strong></p><list><item>short-lived test sites</item><item>sites that will be cloned back to production after testing</item></list><p><strong>Please note</strong> that staying in Safe Mode will cause issues for some %s features such as dispute and refund updates, payment confirmations for local payment methods. <safeModeLink>Learn more</safeModeLink>.</p>"
 msgstr "<p><strong>Aanbevolen voor</strong></p><list><item>testsites die kort worden gebruikt</item><item>sites die na het testen terug worden gekloond naar productie</item></list><p><strong>Let er op</strong> dat in veilige modus blijven problemen kan veroorzaken voor sommige %s functies zoals updates over geschillen en terugbetalingen, betalingsbevestigingen voor plaatselijke betaalmethoden. <safeModeLink>Meer informatie</safeModeLink>.</p>"
 
@@ -1734,12 +1781,12 @@ msgstr "Print"
 
 #. translators: %s: order number
 #: includes/class-wc-payments-order-success-page.php:90
-#: includes/class-wc-payments-order-success-page.php:638
+#: includes/class-wc-payments-order-success-page.php:646
 msgid "Order #%s"
 msgstr "Bestelling #%s"
 
 #: includes/class-wc-payments-order-success-page.php:122
-#: includes/class-wc-payments-order-success-page.php:661
+#: includes/class-wc-payments-order-success-page.php:669
 msgid "Payment instructions"
 msgstr "Betalingsinstructies"
 
@@ -1747,39 +1794,39 @@ msgstr "Betalingsinstructies"
 msgid "Your order is on hold until payment is received. Please follow the payment instructions by the expiry date."
 msgstr "Je bestelling staat in de wacht totdat de betaling is ontvangen. Volg de betalingsinstructies voor de vervaldatum."
 
-#: woocommerce-payments.php:385
+#: woocommerce-payments.php:408
 msgid "Stay in Safe Mode"
 msgstr "In veilige modus blijven"
 
-#: includes/class-wc-payments-order-success-page.php:606
+#: includes/class-wc-payments-order-success-page.php:614
 msgid "Multibanco Payment instructions"
 msgstr "Multibanco betalingsinstructies"
 
 #: includes/class-wc-payments-order-success-page.php:124
-#: includes/class-wc-payments-order-success-page.php:612
-#: includes/class-wc-payments-order-success-page.php:663
+#: includes/class-wc-payments-order-success-page.php:620
+#: includes/class-wc-payments-order-success-page.php:671
 msgid "In your online bank account or from an ATM, choose \"Payment and other services\"."
 msgstr "Kies op je online bank account of bij een geldautomaat voor 'Betalingen en andere diensten'."
 
 #. translators: %s: checkout URL
-#: includes/class-wc-payments-order-success-page.php:468
+#: includes/class-wc-payments-order-success-page.php:471
 msgid "Unfortunately, your order has failed. Please <a href=\"%s\">try checking out again</a>."
 msgstr "Helaas is je bestelling mislukt. <a href=\"%s\">Probeer het nog eens te bekijken</a>."
 
 #. translators: %s: expiry date
 #: includes/class-wc-payments-order-success-page.php:98
-#: includes/class-wc-payments-order-success-page.php:648
+#: includes/class-wc-payments-order-success-page.php:656
 msgid "Expires <strong>%s</strong>"
 msgstr "Verloopt <strong>%s</strong>"
 
 #. translators: %s: expiry date
-#: includes/class-wc-payments-order-success-page.php:609
+#: includes/class-wc-payments-order-success-page.php:617
 msgid "Expires %s"
 msgstr "Verloopt %s"
 
 #: includes/class-wc-payments-order-success-page.php:126
-#: includes/class-wc-payments-order-success-page.php:614
-#: includes/class-wc-payments-order-success-page.php:665
+#: includes/class-wc-payments-order-success-page.php:622
+#: includes/class-wc-payments-order-success-page.php:673
 msgid "Enter the entity number, reference number, and amount."
 msgstr "Voer het ondernemingsnummer, referentienummer en bedrag in."
 
@@ -1788,28 +1835,28 @@ msgid "Copy link for sharing"
 msgstr "Kopieer link voor delen"
 
 #: includes/class-wc-payments-order-success-page.php:125
-#: includes/class-wc-payments-order-success-page.php:613
-#: includes/class-wc-payments-order-success-page.php:664
+#: includes/class-wc-payments-order-success-page.php:621
+#: includes/class-wc-payments-order-success-page.php:672
 msgid "Click \"Payments of services/shopping\"."
 msgstr "Klik op 'Betalingen van diensten/winkelen'."
 
 #: includes/class-wc-payments-order-success-page.php:132
-#: includes/class-wc-payments-order-success-page.php:615
-#: includes/class-wc-payments-order-success-page.php:671
+#: includes/class-wc-payments-order-success-page.php:623
+#: includes/class-wc-payments-order-success-page.php:679
 msgid "Entity"
 msgstr "Onderneming"
 
 #. translators: %1$s: The current site domain name. %2$s: The original site
 #. domain name. %3$s: WooPayments.
-#: woocommerce-payments.php:425
+#: woocommerce-payments.php:448
 msgid "<p><strong>Recommended for</strong></p><list><item>development sites</item><item>sites that need access to all %3$s features</item></list><p><strong>Please note</strong> that creating a fresh connection for <hostname>%1$s</hostname> would require restoring the connection on <hostname>%2$s</hostname> if that site is cloned back to production. <safeModeLink>Learn more</safeModeLink>.</p>"
 msgstr "<p><strong>Aanbevolen voor</strong></p><list><item>ontwikkelingssites</item><item>sites die toegang moeten hebben tot alle %3$s functies</item></list><p><strong>Let er op</strong> dat om opnieuw te verbinden met <hostname>%1$s</hostname>, je de verbinding moet herstellen op <hostname>%2$s</hostname> als die site terug is gekloond naar de productie. <safeModeLink>Meer informatie</safeModeLink>.</p>"
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1498
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1552
 msgid "Payment method updated."
 msgstr "Betaalmethode geüpdatet."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1501
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1555
 msgid "Payment method updated for all your current subscriptions."
 msgstr "Betaalmethode geüpdatet voor al je huidige abonnementen."
 
@@ -1818,12 +1865,12 @@ msgid "A popular digital wallet for cashless payments in Singapore."
 msgstr "Een populaire digitale wallet voor betalingen in Singapore."
 
 #. translators: %1$s: Formatted refund amount
-#: includes/class-wc-payments-order-service.php:3195
+#: includes/class-wc-payments-order-service.php:3736
 msgid "Refund of %1$s <strong>failed</strong> due to insufficient funds in your WooPayments balance."
 msgstr "Terugbetaling van %1$s <strong>mislukt</strong> vanwege onvoldoende saldo op je WooPayments rekening."
 
 #. translators: %s: Formatted refund amount
-#: includes/class-wc-payments-order-service.php:3175
+#: includes/class-wc-payments-order-service.php:3716
 msgid "Refund of %s <strong>failed</strong> due to insufficient funds in your WooPayments balance. To prevent delays in refunding customers, please consider adding funds to your Future Refunds or Disputes (FROD) balance. <a>Learn more</a>."
 msgstr "Terugbetaling van %s <strong>mislukt</strong> door onvoldoende saldo op je WooPayments rekening. Om vertragingen bij het terugbetalen van klanten te voorkomen, kun je overwegen om geld toe te voegen aan je Future Refunds or Disputes (FROD) saldo. <a>Lees verder</a>."
 
@@ -1839,34 +1886,34 @@ msgstr "GrabPay"
 msgid "Failed to create refund"
 msgstr "Aanmaken terugbetaling mislukt"
 
-#: includes/woopay/class-woopay-session.php:1719
+#: includes/woopay/class-woopay-session.php:1864
 msgid "Terms and Conditions"
 msgstr "Voorwaarden en condities"
 
 #. translators: %1$s terms page link, %2$s privacy page link.
-#: includes/woopay/class-woopay-session.php:1724
+#: includes/woopay/class-woopay-session.php:1869
 msgid "You must accept our %1$s and %2$s to continue with your purchase."
 msgstr "Je moet onze %1$s en %2$s accepteren om door te gaan met je aankoop."
 
 #. translators: %1: the authorized amount, %2: WooPayments, %3: transaction ID
 #. of the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2159
+#: includes/class-wc-payments-order-service.php:2686
 msgid "A terminal payment of %1$s <strong>failed</strong> using %2$s (<a>%3$s</a>)"
 msgstr "Een eindbetaling van %1$s <strong>is mislukt</strong> met %2$s (<a>%3$s</a> )"
 
 #. translators: %s: formatted minimum amount with currency
-#: includes/class-wc-payment-gateway-wcpay.php:4010
+#: includes/class-wc-payment-gateway-wcpay.php:4373
 msgid "The minimum amount to capture is %s."
 msgstr "Het minimumbedrag om vast te leggen is %s."
 
 #. translators: %1: the dispute status
-#: includes/class-wc-payments-order-service.php:2536
+#: includes/class-wc-payments-order-service.php:3063
 msgid "Payment inquiry has been closed with status %1$s. See <a>payment status</a> for more details."
 msgstr "Betalingsonderzoek is gesloten met de status %1$s. Ga naar <a>betalingsstatus</a> voor meer informatie."
 
 #. translators: %1: the disputed amount and currency; %2: the dispute reason;
 #. %3 the deadline date for responding to the inquiry
-#: includes/class-wc-payments-order-service.php:2478
+#: includes/class-wc-payments-order-service.php:3005
 msgid "A payment inquiry has been raised for %1$s with reason \"%2$s\". <a>Response due by %3$s</a>."
 msgstr "Betaling is aangevochten voor %1$s met als reden \"%2$s\". <a>Reactie verwacht voor %3$s</a>."
 
@@ -1882,11 +1929,11 @@ msgstr "Valuta conversie kosten: %1$s%% + %2$s"
 msgid "Currency conversion fee: %1$s%%"
 msgstr "Kosten voor valutaomrekening: %1$s%%"
 
-#: src/Internal/Service/Level3Service.php:192
+#: src/Internal/Service/Level3Service.php:264
 msgid "Rounding fix"
 msgstr "Afronding correctie"
 
-#: includes/admin/class-wc-payments-admin-settings.php:178 dist/index.js:2
+#: includes/admin/class-wc-payments-admin-settings.php:166 dist/index.js:2
 #: dist/settings.js:2
 msgid "Activate payments"
 msgstr "Betalingen activeren"
@@ -1896,8 +1943,8 @@ msgstr "Betalingen activeren"
 msgid "Currency conversion fee"
 msgstr "Kosten voor valutaomrekening"
 
-#: includes/class-wc-payments-order-success-page.php:261
-#: includes/class-wc-payments-order-success-page.php:292
+#: includes/class-wc-payments-order-success-page.php:263
+#: includes/class-wc-payments-order-success-page.php:295
 msgid "•••"
 msgstr "•••"
 
@@ -1927,13 +1974,13 @@ msgstr "Deze bestelling heeft een matig frauderisico. We raden aan om contact op
 msgid "This order has a high risk of being fraudulent. We suggest contacting the customer to confirm their details before fulfilling it."
 msgstr "Deze bestelling heeft een hoog frauderisico. We raden aan om contact op te nemen met de klant om hun gegevens te bevestigen voordat je de bestelling afrond."
 
-#: includes/admin/class-wc-payments-admin.php:338
+#: includes/admin/class-wc-payments-admin.php:328
 #: dist/chunks/reports-balance-actions.js:1 dist/chunks/reports-balance.js:1
 #: dist/chunks/wcpay-overview.js:1 dist/index.js:2 dist/settings.js:2
 msgid "Payouts"
 msgstr "Uitbetalingen"
 
-#: includes/admin/class-wc-payments-admin.php:565
+#: includes/admin/class-wc-payments-admin.php:555
 #: dist/chunks/wcpay-payouts.js:1 dist/index.js:2
 msgid "Payout details"
 msgstr "Uitbetaling"
@@ -1945,39 +1992,39 @@ msgstr "Uitbetaling"
 msgid "Net payout: %s"
 msgstr "Netto uitbetaling: %s"
 
-#: includes/class-wc-payments-checkout.php:543
-#: includes/class-wc-payments-checkout.php:652 dist/chunks/wcpay-payouts.js:1
+#: includes/class-wc-payments-checkout.php:544
+#: includes/class-wc-payments-checkout.php:653 dist/chunks/wcpay-payouts.js:1
 msgid "Copy to clipboard"
 msgstr "Kopieer naar klembord"
 
-#: includes/admin/class-wc-payments-admin.php:469 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:459 dist/index.js:2
 msgid "Continue onboarding"
 msgstr "Ga door met onboarding"
 
 #. translators: 1: WooPayments.
-#: includes/admin/class-wc-payments-admin.php:1276
+#: includes/admin/class-wc-payments-admin.php:1260
 msgid "Please <b>complete your %1$s setup</b> to continue using it."
 msgstr "Installeer <b>je %1$s setup</b> om het te blijven gebruiken."
 
-#: includes/class-wc-payments-checkout.php:543
-#: includes/class-wc-payments-checkout.php:652
+#: includes/class-wc-payments-checkout.php:544
+#: includes/class-wc-payments-checkout.php:653
 msgid "Click to copy the test number to clipboard"
 msgstr "Klik om het testnummer naar het klembord te kopiëren"
 
-#: includes/class-wc-payments-onboarding-service.php:443
+#: includes/class-wc-payments-onboarding-service.php:456
 msgid "Failed to finalize onboarding session."
 msgstr "Kon de onboarding sessie niet afronden."
 
 #. translators: 1: anchor opening markup 2: closing anchor markup
-#: includes/class-wc-payments-account.php:1781
+#: includes/class-wc-payments-account.php:1797
 msgid "Another account setup session is already in progress. Please finish it or %1$sclick here to start again%2$s."
 msgstr "Er is al een andere account configuratie sessie bezig. Rond deze af of %1$sklik hier om opnieuw te beginnen%2$s."
 
-#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:107
+#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:103
 msgid "Allow customers to pay over time with Clearpay."
 msgstr "Klanten toestaan om in termijnen te betalen met Clearpay."
 
-#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:114
+#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:106
 msgid "Allow customers to pay over time with Afterpay."
 msgstr "Klanten toestaan om in termijnen te betalen met Afterpay."
 
@@ -1986,16 +2033,16 @@ msgid "Allow customers to pay over time with Affirm."
 msgstr "Klanten toestaan om in termijnen te betalen met Affirm."
 
 #. translators: %s: WooPayments.
-#: includes/class-wc-payments-account.php:1831
+#: includes/class-wc-payments-account.php:1847
 msgid "There was a problem setting up your %s account. Please try again."
 msgstr "Er heeft zich een probleem voorgedaan bij het instellen van je %s account. Probeer het opnieuw."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1056
+#: includes/class-wc-payments-webhook-processing-service.php:1220
 msgid "The mandate used for this renewal payment is invalid. You may need to bring the customer back to your store and ask them to resubmit their payment information."
 msgstr "Het mandaat gebruikt voor deze betaling is ongeldig. Mogelijk moet je de klant terugbrengen naar je winkel en hem vragen zijn betaling opnieuw te doen."
 
 #. translators: 1: WooPayments.
-#: includes/class-wc-payments-account.php:1632
+#: includes/class-wc-payments-account.php:1648
 msgid "Please <b>complete your %1$s setup</b> to process transactions."
 msgstr "Rond <b>je %1$sconfiguratie</b> af om transacties te verwerken."
 
@@ -2041,23 +2088,19 @@ msgctxt "custom addon price in order"
 msgid " (%1$s)"
 msgstr " (%1$s)"
 
-#: includes/payment-methods/Configs/Definitions/KlarnaDefinition.php:99
-msgid "Allow customers to pay over time or pay now with Klarna."
-msgstr "Klanten toestaan later te betalen of betaal nu met Klarna."
-
 #: includes/class-wc-payments-payment-request-session-handler.php:65
 msgid "Invalid token: cookie and session customer mismatch"
 msgstr "Ongeldig token: cookie en sessie klant komen niet overeen"
 
-#: includes/class-wc-payments.php:2209
+#: includes/class-wc-payments.php:2178
 msgid "Mobile Number"
 msgstr "Mobiel nummer"
 
-#: includes/class-wc-payments.php:2209
+#: includes/class-wc-payments.php:2178
 msgid "is required to create an WooPay account."
 msgstr "is vereist om een WooPay account aan te maken."
 
-#: includes/woopay/class-woopay-utilities.php:340
+#: includes/woopay/class-woopay-utilities.php:336
 msgid "WooPay blog_token is currently misconfigured."
 msgstr "WooPay blog_token is momenteel onjuist geconfigureerd."
 
@@ -2070,38 +2113,38 @@ msgstr "WooCommerce"
 msgid "1-click checkout button border radius."
 msgstr "1-klik afrekenknop rand radius."
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:249
-#: includes/wc-payment-api/class-wc-payments-api-client.php:577
-#: includes/wc-payment-api/class-wc-payments-api-client.php:656
-#: includes/wc-payment-api/class-wc-payments-api-client.php:692
-#: includes/wc-payment-api/class-wc-payments-api-client.php:751
-#: includes/wc-payment-api/class-wc-payments-api-client.php:808
-#: includes/wc-payment-api/class-wc-payments-api-client.php:928
-#: includes/wc-payment-api/class-wc-payments-api-client.php:953
-#: includes/wc-payment-api/class-wc-payments-api-client.php:986
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1405
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1473
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1505
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1530
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1557
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1582
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1607
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1631
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1656
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1681
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1724
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1749
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1775
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1800
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1826
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1853
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1882
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2061
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2093
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2137
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2223
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2510
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2544
+#: includes/wc-payment-api/class-wc-payments-api-client.php:256
+#: includes/wc-payment-api/class-wc-payments-api-client.php:584
+#: includes/wc-payment-api/class-wc-payments-api-client.php:663
+#: includes/wc-payment-api/class-wc-payments-api-client.php:699
+#: includes/wc-payment-api/class-wc-payments-api-client.php:758
+#: includes/wc-payment-api/class-wc-payments-api-client.php:815
+#: includes/wc-payment-api/class-wc-payments-api-client.php:935
+#: includes/wc-payment-api/class-wc-payments-api-client.php:960
+#: includes/wc-payment-api/class-wc-payments-api-client.php:993
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1412
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1480
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1512
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1537
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1564
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1589
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1614
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1638
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1663
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1688
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1731
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1756
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1782
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1807
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1833
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1860
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1889
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2068
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2100
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2144
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2230
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2517
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2551
 msgid "Route param validation failed."
 msgstr "Validatie routeparameters mislukt."
 
@@ -2115,7 +2158,7 @@ msgstr "Blokkeren als de AVS verificatie mislukt"
 msgid "Place in review if the AVS verification fails"
 msgstr "Markeren als te beoordelen als de AVS-verificatie mislukt"
 
-#: includes/class-wc-payments-utils.php:318
+#: includes/class-wc-payments-utils.php:351
 msgid "Puerto Rico"
 msgstr "Puerto Rico"
 
@@ -2125,42 +2168,42 @@ msgid "The subscription couldn't be created because it uses a different currency
 msgstr "Het abonnement kon niet aangemaakt worden, omdat het een andere valuta gebruikt (%1$s) dan je bestaande abonnementen (%2$s). Zorg dat alle abonnementen dezelfde valuta gebruiken."
 
 #. translators: %s: WooPay,
-#: includes/class-wc-payment-gateway-wcpay.php:5231
+#: includes/class-wc-payment-gateway-wcpay.php:5668
 msgid "Payments made simple — including %s, a new express checkout feature."
 msgstr "Betalingen vereenvoudigd: inclusief %s, een nieuwe snelle manier van afrekenen."
 
 #. translators: %1$s: WooPayments
-#: includes/class-wc-payment-gateway-wcpay.php:5221
+#: includes/class-wc-payment-gateway-wcpay.php:5658
 msgid "%1$s gives your store flexibility to accept credit cards, debit cards, and Apple Pay. Enable popular local payment methods and other digital wallets like Google Pay to give customers even more choice."
 msgstr "%1$s biedt je winkel de flexibiliteit om creditcards, betaalpassen en Apple pay te accepteren. Schakel populaire plaatselijke betaalmethoden en andere digitale wallets zoals Google Pay in om klanten nog meer keuzes te bieden."
 
 #. translators: %1$: order id.
-#: includes/class-wc-payment-gateway-wcpay.php:3011
+#: includes/class-wc-payment-gateway-wcpay.php:3363
 msgid "A refund cannot be found for order: %1$s"
 msgstr "Er kan geen terugbetaling worden gevonden voor bestelling: %1$s"
 
 #. translators: %1: charge ID
-#: includes/class-wc-payments-webhook-processing-service.php:1135
+#: includes/class-wc-payments-webhook-processing-service.php:1299
 msgid "The refund amount is not valid for charge ID: %1$s"
 msgstr "Het terug te betalen bedrag is niet geldig voor charge ID: %1$s"
 
-#: includes/class-wc-payments-utils.php:332
-#: includes/class-wc-payments-utils.php:333 dist/blocks-checkout.js:1
-#: dist/checkout.js:1 dist/chunks/903.js:1 dist/chunks/reports-fees.js:1
+#: includes/class-wc-payments-utils.php:365
+#: includes/class-wc-payments-utils.php:366 dist/blocks-checkout.js:1
+#: dist/checkout.js:1 dist/chunks/146.js:1 dist/chunks/reports-fees.js:1
 #: dist/chunks/wcpay-money-movement.js:1 dist/multi-currency.js:1
 #: dist/settings.js:2 dist/woopay-express-button.js:1
 msgid "Cartes Bancaires"
 msgstr "Cartes Bancaires"
 
-#: includes/class-wc-payments-webhook-processing-service.php:816
+#: includes/class-wc-payments-webhook-processing-service.php:951
 msgid "Payment dispute and fees have been deducted from your next payout"
 msgstr "Betaling geschil en kosten zijn afgetrokken van je volgende uitbetaling"
 
-#: includes/class-wc-payments-order-service.php:2002 dist/order.js:1
+#: includes/class-wc-payments-order-service.php:2529 dist/order.js:1
 msgid "cancelled"
 msgstr "geannuleerd"
 
-#: includes/class-wc-payments-order-service.php:1895
+#: includes/class-wc-payments-order-service.php:2422
 msgid "Capture authorization <strong>failed</strong> to complete."
 msgstr "Registratie van autorisatie <strong>kon niet</strong> worden voltooid."
 
@@ -2169,8 +2212,8 @@ msgstr "Registratie van autorisatie <strong>kon niet</strong> worden voltooid."
 msgid "Invalid number passed. Number %1$s needs to be larger than %2$s"
 msgstr "Ongeldig aantal ingevoerd. Aantal %1$s moet groter zijn dan %2$s"
 
-#: includes/woopay/class-woopay-session.php:881
-#: includes/woopay/class-woopay-session.php:950
+#: includes/woopay/class-woopay-session.php:1000
+#: includes/woopay/class-woopay-session.php:1096
 msgid "Could not determine the blog ID."
 msgstr "Het blog ID kon niet vastgesteld worden."
 
@@ -2179,7 +2222,7 @@ msgid "Clearpay"
 msgstr "Clearpay"
 
 #. translators: %s: metadata. We do not need to translate WooPayMeta
-#: includes/class-wc-payment-gateway-wcpay.php:1814
+#: includes/class-wc-payment-gateway-wcpay.php:2109
 msgid "We're not able to process this payment. Please try again later. WooPayMeta: intent_meta_order_id: %1$s, order_id: %2$s"
 msgstr "We kunnen deze betaling niet verwerken. Probeer het later nog eens. WooPayMeta: intent_meta_order_id: %1$s, order_id: %2$s"
 
@@ -2192,11 +2235,11 @@ msgstr "Ingeschakelde APM's"
 msgid "Invalid or missing payment details. Please ensure the provided payment method is correctly entered."
 msgstr "Ongeldige of ontbrekende betaalgegevens. Zorg ervoor dat de aangeboden betaalmethode juist is ingevoerd."
 
-#: includes/class-wc-payment-gateway-wcpay.php:505
+#: includes/class-wc-payment-gateway-wcpay.php:726
 msgid "Small"
 msgstr "Klein"
 
-#: includes/express-checkout/class-wc-payments-express-checkout-ajax-handler.php:76
+#: includes/express-checkout/class-wc-payments-express-checkout-ajax-handler.php:77
 msgid "Invalid product id"
 msgstr "Ongeldig product ID"
 
@@ -2207,17 +2250,17 @@ msgstr "Ongeldig product ID"
 msgid "WooPayments"
 msgstr "WooPayments"
 
-#: includes/class-wc-payments-utils.php:1352
+#: includes/class-wc-payments-utils.php:1385
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Other"
 msgstr "Andere"
 
 #. translators: This is an error API response.
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2862
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2871
 msgid "Error: The payment could not be captured because the requested capture amount is greater than the amount you can capture for this charge."
 msgstr "Fout: de betaling kon niet worden opgeslagen omdat het verzochte bedrag groter is dan het bedrag dat je kan opslaan voor deze heffing."
 
-#: includes/class-wc-payment-gateway-wcpay.php:510
+#: includes/class-wc-payment-gateway-wcpay.php:731
 msgid "By placing this order, you agree to our [terms] and understand our [privacy_policy]."
 msgstr "Door je bestelling te plaatsen, ga je akkoord met onze [terms] en begrijp je ons [privacy_policy]."
 
@@ -2225,7 +2268,7 @@ msgstr "Door je bestelling te plaatsen, ga je akkoord met onze [terms] en begrij
 msgid "The date when the payment intent was created."
 msgstr "De datum waarop de betaling intentie is aangemaakt."
 
-#: includes/class-wc-payment-gateway-wcpay.php:5363
+#: includes/class-wc-payment-gateway-wcpay.php:5800
 msgid "A valid shipping address is required for Afterpay payments."
 msgstr "Een geldig verzendadres is vereist voor Afterpay betalingen."
 
@@ -2529,7 +2572,7 @@ msgstr "Het aantal abonnementen dat is gemigreerd van Stripe Billing naar factur
 msgid "Migrate Stripe Billing subscriptions"
 msgstr "Stripe Billing abonnementen migreren"
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1309
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1316
 msgid "Onboarding field data could not be retrieved"
 msgstr "De gegevens voor het veld onboarding konden niet worden opgehaald"
 
@@ -2596,11 +2639,6 @@ msgstr "De valuta van de winkel."
 #: includes/reports/class-wc-rest-payments-reports-transactions-controller.php:311
 msgid "The amount of the transaction."
 msgstr "Het bedrag van de transactie."
-
-#. translators: customer email
-#: includes/class-wc-payment-token-wcpay-link.php:53
-msgid "Stripe Link email ending in %s"
-msgstr "E-mail Stripe link eindigend op %s"
 
 #: includes/reports/class-wc-rest-payments-reports-authorizations-controller.php:375
 #: includes/reports/class-wc-rest-payments-reports-transactions-controller.php:368
@@ -2687,7 +2725,7 @@ msgstr "Netto bedrag."
 msgid "Match filter for the transactions."
 msgstr "Match filter voor de transacties."
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1353
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1360
 msgid "Link type is required"
 msgstr "Soort link is vereist"
 
@@ -2742,15 +2780,15 @@ msgstr "Geeft aan of de gebruikte betaalmethode een kaart (Visa, mastercard, enz
 msgid "Error: Invalid Japanese phone number: "
 msgstr "Fout: ongeldig Japans telefoonnummer: "
 
-#: includes/class-wc-payment-gateway-wcpay.php:689
+#: includes/class-wc-payment-gateway-wcpay.php:912
 msgid "We're not able to process this payment due to the order ID mismatch. Please try again later."
 msgstr "We kunnen deze betaling niet verwerken, omdat de bestelling ID niet overeenkomt. Probeer het later opnieuw."
 
-#: includes/class-wc-payments-utils.php:280
+#: includes/class-wc-payments-utils.php:313
 msgid "United Arab Emirates"
 msgstr "Verenigde Arabische Emiraten"
 
-#: includes/class-wc-payments-utils.php:296
+#: includes/class-wc-payments-utils.php:329
 msgid "Japan"
 msgstr "Japan"
 
@@ -2759,7 +2797,7 @@ msgid "This subscription has been successfully migrated to a WooPayments tokeniz
 msgstr "Dit abonnement is succesvol gemigreerd naar een WooPayments token abonnement."
 
 #: includes/class-wc-payments-order-success-page.php:84
-#: includes/class-wc-payments-order-success-page.php:632
+#: includes/class-wc-payments-order-success-page.php:640
 #: includes/payment-methods/Configs/Definitions/MultibancoDefinition.php:65
 msgid "Multibanco"
 msgstr "Multibanco"
@@ -2775,27 +2813,27 @@ msgstr "Alipay"
 #. translators: %1$s: The current site domain name. %2$s: The original site
 #. domain name. Please keep hostname tags in your translation so that they can
 #. be formatted properly. %3$s: WooPayments.
-#: woocommerce-payments.php:401
+#: woocommerce-payments.php:424
 msgid "Transfer your %3$s connection from <hostname>%2$s</hostname> to this site <hostname>%1$s</hostname>. <hostname>%2$s</hostname> will be disconnected from %3$s."
 msgstr "Zet je %3$s verbinding over van <hostname>%2$s</hostname> naar deze site <hostname>%1$s</hostname>. <hostname>%2$s</hostname> zal worden losgekoppeld van %3$s."
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:361
+#: woocommerce-payments.php:384
 msgid "%s connection successfully transferred"
 msgstr "%s verbinding succesvol overgedragen"
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:382
+#: woocommerce-payments.php:405
 msgid "%s Safe Mode"
 msgstr "%s veilige modus"
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:366
+#: woocommerce-payments.php:389
 msgid "Safe Mode has been deactivated and %s is fully functional."
 msgstr "Veilige modus is gedeactiveerd en %s is volledig functioneel."
 
 #. translators: %1 WooPayments.
-#: woocommerce-payments.php:336
+#: woocommerce-payments.php:359
 msgid "The version of Jetpack installed is too old to be used with %1$s. %1$s has been disabled. Please deactivate or update Jetpack."
 msgstr "De geïnstalleerde versie van Jetpack is te oud voor gebruik met %1$s. %1$s is uitgeschakeld. Jetpack deactiveren of updaten."
 
@@ -2813,7 +2851,7 @@ msgid "Are you sure you want to deactivate %s?"
 msgstr "Weet je zeker dat je %s wil deactiveren?"
 
 #. translators: %s: WooPayments
-#: includes/subscriptions/class-wc-payments-subscription-service.php:765
+#: includes/subscriptions/class-wc-payments-subscription-service.php:772
 msgid "%s Subscription ID"
 msgstr "%s abonnements ID"
 
@@ -2827,7 +2865,7 @@ msgstr "Ja, deactiveer %s"
 
 #. translators: %1: the authorized amount, %2: WooPayments, %3: transaction ID
 #. of the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2276
+#: includes/class-wc-payments-order-service.php:2803
 msgid "A capture of %1$s <strong>failed</strong> to complete using %2$s (<a>%3$s</a>)."
 msgstr "Een opname van %1$s <strong>kon niet</strong> worden afgerond met %2$s (<a>%3$s</a>)."
 
@@ -2847,37 +2885,37 @@ msgid "To add new currencies to your store, please finish setting up %s."
 msgstr "Om nieuwe valuta aan je winkel toe te voegen, moet je het instellen van %s voltooien."
 
 #. translators: %1$s: WooCommerce, %2$s: WooPayments, a1: documentation URL
-#: includes/class-wc-payments.php:1640
+#: includes/class-wc-payments.php:1609
 msgid "The %1$s version you have installed is not compatible with %2$s for a Norwegian business. Please update %1$s to version 7.5 or above. You can do that via the <a1>the plugins page.</a1>"
 msgstr "De versie van %1$s die je hebt geïnstalleerd, is niet compatibel met %2$s voor Noorse bedrijven. Update %1$s naar versie 7.5 of hoger. Je doet dat via de <a1>pagina plugins.</a1>"
 
 #. translators: %1: the authorized amount, %2: WooPayments, %3: transaction ID
 #. of the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2192
+#: includes/class-wc-payments-order-service.php:2719
 msgid "A payment of %1$s was <strong>authorized</strong> using %2$s (<a>%3$s</a>)."
 msgstr "Een betaling van %1$s was <strong>geautoriseerd</strong> met %2$s (<a>%3$s</a>)."
 
 #. translators: %1: the authorized amount, %2: WooPayments, %3: intent ID of
 #. the payment
-#: includes/class-wc-payments-order-service.php:2219
+#: includes/class-wc-payments-order-service.php:2746
 msgid "A payment of %1$s was <strong>started</strong> using %2$s (<code>%3$s</code>)."
 msgstr "Een betaling van %1$s werd <strong>begonnen</strong> met %2$s (<code>%3$s</code>)."
 
 #. translators: %1: the successfully charged amount, %2: WooPayments, %3:
 #. transaction ID of the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2247
+#: includes/class-wc-payments-order-service.php:2774
 msgid "A payment of %1$s was <strong>successfully captured</strong> using %2$s (<a>%3$s</a>)."
 msgstr "Een betaling van %1$s werd <strong>succesvol gevangen</strong> met %2$s (<a>%3$s</a>)."
 
 #. translators: %1: the successfully charged amount, %2: WooPayments, %3:
 #. transaction ID of the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2067
+#: includes/class-wc-payments-order-service.php:2594
 msgid "A payment of %1$s was <strong>successfully charged</strong> using %2$s (<a>%3$s</a>)."
 msgstr "Een betaling van %1$s met <strong> is in rekening gebracht</strong> met %2$s(<a>%3$s</a>)."
 
 #. translators: %1: the authorized amount, %2: WooPayments, %3: transaction ID
 #. of the payment, %4: transaction details URL
-#: includes/class-wc-payments-order-service.php:2124
+#: includes/class-wc-payments-order-service.php:2651
 msgid "A payment of %1$s <strong>failed</strong> using %2$s (<a>%3$s</a>)."
 msgstr "Een betaling van %1$s <strong>is mislukt</strong>.%2$s<a>%3$s</a>."
 
@@ -2893,12 +2931,12 @@ msgstr "Je komt nu in aanmerking voor instant uitbetalingen met %s"
 
 #. translators: %1$s: the refund amount, %2$s: status (cancelled/unsuccessful),
 #. %3$s: WooPayments, %4$s: ID of the refund, %5$s: failure message or period
-#: includes/class-wc-payments-order-service.php:1995
+#: includes/class-wc-payments-order-service.php:2522
 msgid "A refund of %1$s was <strong>%2$s</strong> using %3$s (<code>%4$s</code>)%5$s"
 msgstr "Een terugbetaling van %1$s was <strong>%2$s</strong> met %3$s (<code>%4$s</code>)%5$s"
 
 #. translators: %s: WooPayments
-#: includes/admin/class-wc-payments-admin.php:1336
+#: includes/admin/class-wc-payments-admin.php:1320
 msgid "This represents the fee %s collects for the transaction."
 msgstr "Dit zijn de kosten die %s in rekening brengt voor de transactie."
 
@@ -2908,7 +2946,7 @@ msgid "If %s should be enabled."
 msgstr "Als %s moet worden ingeschakeld."
 
 #. translators: %s: WooPayments
-#: includes/class-wc-payment-gateway-wcpay.php:4446
+#: includes/class-wc-payment-gateway-wcpay.php:4850
 msgid "A %s payment method was not provided"
 msgstr "Er is geen %s betalingmethode opgegeven"
 
@@ -2993,17 +3031,17 @@ msgid "If %s \"Saved cards\" should be enabled."
 msgstr "Als %s 'Opgeslagen kaarten' ingeschakeld moet zijn."
 
 #. translators: %s: WooPayments
-#: includes/admin/class-wc-payments-admin.php:263
+#: includes/admin/class-wc-payments-admin.php:253
 msgid "The selected currency is not available for the country set in your %s account."
 msgstr "De geselecteerde valuta is niet beschikbaar voor het land dat is ingesteld in je %s account."
 
 #. translators: %1$s: WooCommerce , %2$s: WooPayments, %3$s: The current
 #. WooCommerce version used by the store
-#: includes/class-wc-payments.php:2165
+#: includes/class-wc-payments.php:2134
 msgid "The %1$s version you have installed is not compatible with %2$s for a Czech Republic business. Please update %1$s to version 7.8 or above (you are using %3$s). You can do that via the <a1>the plugins page.</a1>"
 msgstr "De geïnstalleerde versie %1$s is niet compatibel met %2$s voor een Tsjechisch bedrijf. Update %1$s naar versie 7.8 of hoger (je gebruikt %3$s). Je kunt dit doen via de <a1>de pluginspagina.</a1>"
 
-#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:73
+#: includes/payment-methods/Configs/Definitions/AfterpayDefinition.php:69
 msgid "Afterpay"
 msgstr "Afterpay"
 
@@ -3019,31 +3057,31 @@ msgstr "Door %1$s - %2$s over om te reageren"
 
 #. translators: %1: the disputed amount and currency; %2: the dispute reason;
 #. %3 the deadline date for responding to dispute
-#: includes/class-wc-payments-order-service.php:2492
+#: includes/class-wc-payments-order-service.php:3019
 msgid "Payment has been disputed for %1$s with reason \"%2$s\". <a>Response due by %3$s</a>."
 msgstr "Betaling is betwist voor %1$s met reden \"%2$s\". <a>Reactie vereist voor %3$s</a>."
 
-#: includes/class-wc-payments-utils.php:313
+#: includes/class-wc-payments-utils.php:346
 msgid "Sweden"
 msgstr "Zweden"
 
-#: includes/class-wc-payments-utils.php:288
+#: includes/class-wc-payments-utils.php:321
 msgid "Czech Republic"
 msgstr "Tsjechische Republiek"
 
 #. translators: %1$s: WooCommerce , %2$s: WooPayments, %3$s: The current
 #. WooCommerce version used by the store
-#: includes/class-wc-payments.php:2157
+#: includes/class-wc-payments.php:2126
 msgid "The %1$s version you have installed is not compatible with %2$s for a Hungarian business. Please update %1$s to version 7.8 or above (you are using %3$s). You can do that via the <a1>the plugins page.</a1>"
 msgstr "De geïnstalleerde versie %1$s is niet compatibel met %2$s voor een Hongaars bedrijf. Update %1$s naar versie 7.8 of hoger (je gebruikt %3$s). Je kunt dit doen via de <a1>de pluginspagina.</a1>"
 
 #. translators: %1$s: WooCommerce , %2$s: WooPayments, %3$s: The current
 #. WooCommerce version used by the store
-#: includes/class-wc-payments.php:2161
+#: includes/class-wc-payments.php:2130
 msgid "The %1$s version you have installed is not compatible with %2$s for a Swedish business. Please update %1$s to version 7.8 or above (you are using %3$s). You can do that via the <a1>the plugins page.</a1>"
 msgstr "De geïnstalleerde versie %1$s is niet compatibel met %2$s voor een Zweeds bedrijf. Update %1$s naar versie 7.8 of hoger (je gebruikt %3$s). Je kunt dit doen via de <a1>de pluginspagina.</a1>"
 
-#: includes/class-wc-payments-utils.php:1309 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1342 dist/index.js:2 dist/order.js:1
 msgid "Transaction unauthorized"
 msgstr "Transactie niet geautoriseerd"
 
@@ -3088,7 +3126,7 @@ msgid_plural "%d days"
 msgstr[0] "%d dag"
 msgstr[1] "%d dagen"
 
-#: includes/class-wc-payments-utils.php:301
+#: includes/class-wc-payments-utils.php:334
 msgid "Hungary"
 msgstr "Hongarije"
 
@@ -3097,11 +3135,11 @@ msgid "Not connected"
 msgstr "Niet verbonden"
 
 #. Translators: %1$s: Opening anchor tag. %2$s: Closing anchor tag.
-#: includes/admin/class-wc-payments-admin.php:304
+#: includes/admin/class-wc-payments-admin.php:294
 msgid "Icelandic Króna does not accept decimals. Please update your currency number of decimals to 0 or select a different currency. %1$sVisit settings%2$s"
 msgstr "IJslandse Króna accepteert geen decimalen. Update je valuta aantal decimalen naar 0 of selecteer een andere valuta. %1$sGa naar instellingen%2$s"
 
-#: includes/class-wc-payments-utils.php:312
+#: includes/class-wc-payments-utils.php:345
 msgid "Romania"
 msgstr "Roemenië"
 
@@ -3109,11 +3147,11 @@ msgstr "Roemenië"
 msgid "Approved"
 msgstr "Toegestaan"
 
-#: includes/class-wc-payments-utils.php:295
+#: includes/class-wc-payments-utils.php:328
 msgid "Croatia"
 msgstr "Kroatië"
 
-#: includes/class-wc-payments-utils.php:284
+#: includes/class-wc-payments-utils.php:317
 msgid "Bulgaria"
 msgstr "Bulgarije"
 
@@ -3142,7 +3180,7 @@ msgstr "De betaling voor deze bestelling is persoonlijk gedaan en heb je risico 
 msgid "The payment for this order has not yet been passed to the fraud and risk filters to determine its outcome status."
 msgstr "De status van de betaling van deze bestelling is nog niet bepaald, aangezien deze de fraude en risico filters nog niet heeft doorlopen."
 
-#: includes/class-wc-payment-gateway-wcpay.php:1208
+#: includes/class-wc-payment-gateway-wcpay.php:1481
 msgid "Invalid phone number."
 msgstr "Ongeldig telefoonnummer."
 
@@ -3151,7 +3189,7 @@ msgstr "Ongeldig telefoonnummer."
 msgid "%s is not a valid username."
 msgstr "%s is geen geldige gebruiker naam."
 
-#: includes/woopay/class-woopay-session.php:1405
+#: includes/woopay/class-woopay-session.php:1551
 msgid "WooPay request is not signed correctly."
 msgstr "De WooPay aanvraag is niet correct ondertekend."
 
@@ -3160,16 +3198,16 @@ msgid "No account settings provided"
 msgstr "Geen accountinstellingen opgegeven"
 
 #. translators: %1: the amount held for review
-#: includes/class-wc-payments-order-service.php:2372
+#: includes/class-wc-payments-order-service.php:2899
 msgid "&#x26D4; A payment of %1$s was <strong>held for review</strong> by one or more risk filters.<br><br><a>View more details</a>."
 msgstr "&#x26D4; Een betaling van %1$s werd door één of meer risico filters <strong>vastgehouden voor beoordeling</strong>.<br><br><a>Bekijk meer details</a>."
 
 #. translators: %1: the blocked amount
-#: includes/class-wc-payments-order-service.php:2404
+#: includes/class-wc-payments-order-service.php:2931
 msgid "&#x1F6AB; A payment of %1$s was <strong>blocked</strong> by one or more risk filters.<br><br><a>View more details</a>."
 msgstr "&#x1F6AB; Een betaling van %1$s is <strong>geblokkeerd</strong> door één of meer risico filters.<br><br><a>Bekijk meer details</a>."
 
-#: includes/admin/class-wc-payments-admin.php:1341
+#: includes/admin/class-wc-payments-admin.php:1325
 msgid "Transaction Fee:"
 msgstr "Transactiekosten:"
 
@@ -3282,6 +3320,7 @@ msgstr "Risico filteren is alleen beschikbaar voor bestellingen die met een cred
 #: includes/fraud-prevention/class-order-fraud-and-risk-meta-box.php:184
 #: includes/fraud-prevention/class-order-fraud-and-risk-meta-box.php:191
 #: includes/fraud-prevention/class-order-fraud-and-risk-meta-box.php:198
+#: dist/index.js:2
 msgid "Review payment"
 msgstr "Beoordeling betaling"
 
@@ -3301,7 +3340,7 @@ msgstr "Geen actie ondernomen"
 msgid "Fraud &amp; Risk"
 msgstr "Fraude &amp; risico"
 
-#: includes/class-wc-payments-order-service.php:3032
+#: includes/class-wc-payments-order-service.php:3573
 msgid "The requested order was not found."
 msgstr "De gevraagde bestelling is niet gevonden."
 
@@ -3314,35 +3353,35 @@ msgstr "Meer details bekijken"
 msgid "%1$s is not a valid date for format %2$s."
 msgstr "%1$s is geen geldige datum voor het format %2$s."
 
-#: includes/class-wc-payments-utils.php:292
+#: includes/class-wc-payments-utils.php:325
 msgid "Finland"
 msgstr "Finland"
 
-#: includes/class-wc-payments-utils.php:291
+#: includes/class-wc-payments-utils.php:324
 msgid "Estonia"
 msgstr "Estland"
 
-#: includes/class-wc-payments-utils.php:314
+#: includes/class-wc-payments-utils.php:347
 msgid "Slovenia"
 msgstr "Slovenië"
 
-#: includes/class-wc-payments-utils.php:299
+#: includes/class-wc-payments-utils.php:332
 msgid "Greece"
 msgstr "Griekenland"
 
-#: includes/class-wc-payments-utils.php:290
+#: includes/class-wc-payments-utils.php:323
 msgid "Denmark"
 msgstr "Denemarken"
 
-#: includes/class-wc-payments-utils.php:287
+#: includes/class-wc-payments-utils.php:320
 msgid "Cyprus"
 msgstr "Cyprus"
 
-#: includes/class-wc-payments-utils.php:305
+#: includes/class-wc-payments-utils.php:338
 msgid "Latvia"
 msgstr "Letland"
 
-#: includes/core/server/request/class-create-and-confirm-setup-intention.php:143
+#: includes/core/server/request/class-create-and-confirm-setup-intention.php:144
 msgid "Intentions require at least one payment method"
 msgstr "Intenties vereisen tenminste één betalingsmethode"
 
@@ -3356,15 +3395,15 @@ msgstr "%s is geen geldig Stripe ID"
 msgid "%s is not a supported currency for payments."
 msgstr "%s is geen ondersteunde valuta voor betalingen."
 
-#: includes/class-wc-payments-utils.php:315
+#: includes/class-wc-payments-utils.php:348
 msgid "Slovakia"
 msgstr "Slowakije"
 
-#: includes/class-wc-payments-utils.php:308
+#: includes/class-wc-payments-utils.php:341
 msgid "Norway"
 msgstr "Noorwegen"
 
-#: includes/class-wc-payments-utils.php:304
+#: includes/class-wc-payments-utils.php:337
 msgid "Lithuania"
 msgstr "Litouwen"
 
@@ -3376,11 +3415,11 @@ msgstr "Bescherming tegen fraude"
 msgid "Empty parameter is not allowed"
 msgstr "Een lege parameter is niet toegestaan"
 
-#: includes/class-wc-payments-utils.php:297
+#: includes/class-wc-payments-utils.php:330
 msgid "Luxembourg"
 msgstr "Luxemburg"
 
-#: includes/class-wc-payments-utils.php:306
+#: includes/class-wc-payments-utils.php:339
 msgid "Malta"
 msgstr "Malta"
 
@@ -3429,27 +3468,28 @@ msgstr "WooPayments abonnement opgeschort omdat de abonnementsstatus is gewijzig
 msgid "Suspended WooPayments Subscription in invoice.upcoming webhook handler because subscription next_payment date is 0."
 msgstr "WooPayments abonnement opgeschort in invoice.upcoming webhook handler omdat abonnement next_payment date 0 is."
 
-#: includes/class-wc-payments-order-success-page.php:402
+#: includes/class-wc-payments-order-success-page.php:405
 msgid "We prevented multiple payments for the same order. If this was a mistake and you wish to try again, please create a new order."
 msgstr "We hebben meerdere betalingen voor dezelfde bestelling voorkomen. Als dit een fout was en je het opnieuw wil proberen, plaats dan een nieuwe bestelling."
 
-#: includes/class-wc-payments-order-success-page.php:385
+#: includes/class-wc-payments-order-success-page.php:388
 msgid "We detected and prevented an attempt to pay for a duplicate order. If this was a mistake and you wish to try again, please create a new order."
 msgstr "We hebben een poging tot dubbele bestelling ontdekt en geannuleerd. Als dit een fout was en je het opnieuw wil proberen, plaats dan een nieuwe bestelling."
 
 #. translators: order ID integer number
-#: includes/class-duplicate-payment-prevention-service.php:193
+#: includes/class-duplicate-payment-prevention-service.php:200
 msgid "WooCommerce Payments: detected and deleted order ID %d, which has duplicate cart content with this order."
 msgstr "WooCommerce betalingen: bestelling ID %d gedetecteerd en verwijderd, die dubbele winkelwagen inhoud heeft met deze order."
 
 #. translators: %s Stripe error message.
-#: includes/class-wc-payments-webhook-processing-service.php:1067
+#: includes/class-wc-payments-order-service.php:643
+#: includes/class-wc-payments-webhook-processing-service.php:1231
 msgid "With the following message: <code>%s</code>"
 msgstr "Met het volgende bericht: <code>%s</code>"
 
 #. translators: 1) date in date_format or 'F j, Y'; 2) time in time_format or
 #. 'g:i a'
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1345
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1399
 msgid "The customer must authorize this payment via a notification sent to them by the bank which issued their card. The authorization must be completed before %1$s at %2$s, when the charge will be attempted."
 msgstr "De klant moet deze betaling goedkeuren via een melding die door de bank wordt verzonden naar hen met de kaart die zij hebben uitgegeven. De goedkeuring moet worden afgerond vóór %1$s om %2$s, wanneer de betaling zal worden geprobeerd."
 
@@ -3459,11 +3499,11 @@ msgstr "De klant moet deze betaling goedkeuren via een melding die door de bank 
 msgid "If you do not want these subscriptions to continue to be billed, you should %1$scancel all subscriptions%2$s prior to deactivating %3$s. "
 msgstr "Als je niet wilt dat deze abonnementen blijven worden gefactureerd, moet je %1$salle abonnementen annuleren%2$s voordat je %3$s deactiveert. "
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1054
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1061
 msgid "Currency From parameter is required"
 msgstr "De parameter valuta Van is vereist"
 
-#: includes/class-wc-payments-webhook-processing-service.php:1062
+#: includes/class-wc-payments-webhook-processing-service.php:1226
 msgid "For recurring payment greater than mandate amount or INR 15000, payment was not approved by the card holder."
 msgstr "Voor herhaaldelijke betalingen die groter zijn dan het bedrag waarvoor toestemming is gegeven of meer dan INR 15000 zijn, wordt betaling niet ondersteund door de kaart houder."
 
@@ -3474,21 +3514,18 @@ msgstr "Voor herhaaldelijke betalingen die groter zijn dan het bedrag waarvoor t
 msgid "Your store has active subscriptions using the built-in %6$s functionality. Due to the %1$soff-site billing engine%3$s these subscriptions use, %4$sthey will continue to renew even after you deactivate %6$s%5$s. %2$sLearn more%3$s."
 msgstr "Je winkel heeft actieve abonnementen die gebruikmaken van de ingebouwde %6$s functionaliteit. Vanwege de %1$soff site facturering engine%3$s die deze abonnementen gebruiken, %4$szullen ze blijven vernieuwen, zelfs nadat je %6$s%5$s hebt gedeactiveerd. %2$sLees meer%3$s."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1060
+#: includes/class-wc-payments-webhook-processing-service.php:1224
 msgid "The customer's bank could not send pre-debit notification for the payment."
 msgstr "De bank van de klant kon de melding van een aankomende betaling niet verzenden voor de betaling."
 
-#: includes/notes/class-wc-payments-notes-set-up-stripelink.php:73
-msgid "Reduce cart abandonment and create a frictionless checkout experience with Link by Stripe. Link autofills your customer’s payment and shipping details, so they can check out in just six seconds with the Link optimized experience."
-msgstr "Zorg dat minder mensen hun winkelwagen verlaten en creëer een soepele afrekenervaring met Link van Stripe. Link vult de betaal- en verzendgegevens van de klant automatisch in, zodat de klant in slechts zes seconden kan afrekenen met de geoptimaliseerde ervaring van link."
-
-#: includes/notes/class-wc-payments-notes-set-up-stripelink.php:72
+#: includes/notes/class-wc-payments-notes-set-up-stripelink.php:74
 msgid "Increase conversion at checkout"
 msgstr "Verhoog conversie bij het afrekenen"
 
-#: includes/class-wc-payments-token-service.php:489
-msgid "Stripe Link email"
-msgstr "Stripe link e-mail"
+#. translators: %1$s: Link brand name (Link or Onelink).
+#: includes/notes/class-wc-payments-notes-set-up-stripelink.php:78
+msgid "Reduce cart abandonment and create a frictionless checkout experience with %1$s. %1$s autofills your customer’s payment and shipping details, so they can check out in just six seconds with the %1$s optimized experience."
+msgstr "Zorg dat minder mensen hun winkelwagen verlaten en creëer een soepele afrekenervaring met %1$s. %1$s vult de betaal- en verzendgegevens van de klant automatisch in, zodat de klant in slechts zes seconden kan afrekenen met de geoptimaliseerde ervaring van %1$s."
 
 #: includes/notes/class-wc-payments-notes-set-https-for-checkout.php:51
 msgid "Enable secure checkout"
@@ -3503,7 +3540,7 @@ msgid "Monthly anchor for deposit scheduling when interval is set to monthly"
 msgstr "Maandelijks anker voor storting planning wanneer interval is ingesteld op maandelijks"
 
 #. Translators: %d is the numeric ID of the product without a price.
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:1171
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:1233
 msgid "Express checkout does not support products without prices! Please add a price to product #%d"
 msgstr "Snel afrekenen is niet mogelijk voor producten zonder prijzen! Voeg een prijs toe aan product #%d"
 
@@ -3515,7 +3552,7 @@ msgstr "Wekelijks anker voor het plannen van aanbetalingen wanneer het interval 
 msgid "An interval for deposit scheduling."
 msgstr "Een interval voor het abonnementen van aanbetalingen."
 
-#: includes/class-wc-payments-order-service.php:882
+#: includes/class-wc-payments-order-service.php:1046
 msgid "<strong>Fee details:</strong>"
 msgstr "<strong>Tariefgegevens:</strong>"
 
@@ -3536,12 +3573,12 @@ msgstr "<a>Meer informatie</a>."
 msgid "Store logo to display to WooPay customers."
 msgstr "Logo van winkel om aan WooPay-klanten tonen."
 
-#: includes/admin/class-wc-payments-admin.php:1302
-#: includes/class-wc-payments-order-success-page.php:316
+#: includes/admin/class-wc-payments-admin.php:1286
+#: includes/class-wc-payments-order-success-page.php:319
 msgid "Card ending in"
 msgstr "Kaart eindigt op"
 
-#: includes/admin/class-wc-payments-admin.php:1298
+#: includes/admin/class-wc-payments-admin.php:1282
 msgid "Paid with"
 msgstr "Betaald met"
 
@@ -3553,22 +3590,14 @@ msgctxt "used in admin pointer script params in javascript as type pointer conte
 msgid "%1$sChoose Subscription%2$s%3$s%4$s adds two new subscription product types - %5$sSimple subscription%6$s and %7$sVariable subscription%8$s.%9$s"
 msgstr "%1$sKies een abonnement%2$s%3$s%4$s voegt twee nieuwe abonnementstypen toe - %5$sEenvoudig abonnement%6$s en %7$sVariabel abonnement%8$s.%9$s"
 
-#: includes/class-wc-payment-gateway-wcpay.php:519
-#: includes/class-wc-payment-gateway-wcpay.php:530
-#: includes/class-wc-payment-gateway-wcpay.php:541
-#: includes/class-wc-payment-gateway-wcpay.php:1768
+#: includes/class-wc-payment-gateway-wcpay.php:740
+#: includes/class-wc-payment-gateway-wcpay.php:751
+#: includes/class-wc-payment-gateway-wcpay.php:762
 #: includes/payment-methods/Configs/Definitions/LinkDefinition.php:69
 msgid "Link"
 msgstr "Link"
 
-#. translators: 1: payment method (Stripe Link), 2: redacted customer email.
-#. translators: 1: payment method (Stripe Link), 2: customer email.
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:187
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1089
-msgid "Stripe Link"
-msgstr "Stripe Link"
-
-#: includes/class-wc-payments-account.php:2665
+#: includes/class-wc-payments-account.php:2669
 msgid "Failed to update Account locale. "
 msgstr "Updaten accountlocatie mislukt. "
 
@@ -3580,7 +3609,7 @@ msgstr "Dit is het ontvangstbewijs voor je bestelling #%s:"
 
 #: templates/emails/email-ipp-receipt-compliance-details.php:28
 #: templates/emails/plain/email-ipp-receipt-compliance-details.php:21
-#: dist/chunks/903.js:1
+#: dist/chunks/146.js:1
 msgid "Payment Method"
 msgstr "Betaalmethode"
 
@@ -3595,9 +3624,9 @@ msgstr "Toepassingsnaam"
 msgid "Hi %s,"
 msgstr "Hallo %s,"
 
-#: includes/class-wc-payment-gateway-wcpay.php:517
-#: includes/class-wc-payment-gateway-wcpay.php:528
-#: includes/class-wc-payment-gateway-wcpay.php:539
+#: includes/class-wc-payment-gateway-wcpay.php:738
+#: includes/class-wc-payment-gateway-wcpay.php:749
+#: includes/class-wc-payment-gateway-wcpay.php:760
 #: includes/class-wc-payments-woopay-button-handler.php:352
 #: dist/blocks-checkout.js:1 dist/chunks/wcpay-money-movement.js:1
 #: dist/multi-currency.js:1 dist/settings.js:2 dist/woopay-express-button.js:1
@@ -3625,7 +3654,7 @@ msgid "Thanks for using {site_url}!"
 msgstr "Bedankt voor het gebruiken van {site_url}!"
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:388
+#: woocommerce-payments.php:411
 msgid "<strong>Notice:</strong> It appears that your 'wp-config.php' file might be using dynamic site URL values. Dynamic site URLs could cause %s to enter Safe Mode. <dynamicSiteUrlSupportLink>Learn how to set a static site URL.</dynamicSiteUrlSupportLink>"
 msgstr "<strong>Opmerking:</strong> het lijkt erop dat je 'wp-config.php' bestand mogelijk dynamische site URL waarden gebruikt. Dynamische site URL's kunnen ervoor zorgen dat %s in veilige modus gaat. <dynamicSiteUrlSupportLink>Leer hoe je een statische site URL instelt.</dynamicSiteUrlSupportLink>"
 
@@ -3638,15 +3667,15 @@ msgid "New receipt"
 msgstr "Nieuwe aankoopbon"
 
 #. translators: %1: The document ID. %2: The error message.
-#: includes/admin/class-wc-rest-payments-documents-controller.php:94
+#: includes/admin/class-wc-rest-payments-documents-controller.php:93
 msgid "There was an error accessing document %1$s. %2$s"
 msgstr "Er is een fout opgetreden bij het openen van document %1$s. %2$s"
 
-#: includes/class-wc-payment-gateway-wcpay.php:2969
+#: includes/class-wc-payment-gateway-wcpay.php:3321
 msgid "You shall refund this payment in the same application where the payment was made."
 msgstr "Je betaalt deze betaling terug in dezelfde toepassing waarin de betaling is gedaan."
 
-#: includes/admin/class-wc-payments-admin.php:452 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:442 dist/index.js:2
 msgid "Onboarding"
 msgstr "Onboarding"
 
@@ -3654,7 +3683,7 @@ msgstr "Onboarding"
 msgid "If WooPay should be enabled."
 msgstr "Of WooPay moet worden ingeschakeld."
 
-#: includes/admin/class-wc-payments-admin.php:512
+#: includes/admin/class-wc-payments-admin.php:502
 #: includes/class-wc-payments-status.php:627 dist/chunks/wcpay-documents.js:1
 #: dist/index.js:2
 msgid "Documents"
@@ -3664,9 +3693,9 @@ msgstr "Documenten"
 msgid "Custom message to display to WooPay customers."
 msgstr "Aangepast bericht om weer te geven aan WooPay klanten."
 
-#: includes/woopay/class-woopay-session.php:1581
-#: includes/woopay/class-woopay-session.php:1582
-#: includes/woopay/class-woopay-session.php:1711 dist/woopay.js:1
+#: includes/woopay/class-woopay-session.php:1727
+#: includes/woopay/class-woopay-session.php:1728
+#: includes/woopay/class-woopay-session.php:1856 dist/woopay.js:1
 msgid "Privacy Policy"
 msgstr "Privacybeleid"
 
@@ -3677,30 +3706,31 @@ msgid "Congratulations! Your capital loan has been approved and %1$s was deposit
 msgstr "Gefeliciteerd! Je kapitaallening is goedgekeurd en er is %1$s gestort op de bankrekening die gekoppeld is aan %2$s. Je betaalt de lening automatisch terug, plus een vast bedrag, via een vast percentage van elke %2$s transactie."
 
 #: includes/class-wc-payments-woopay-button-handler.php:205
-#: includes/class-wc-payments.php:1891 includes/class-woopay-tracker.php:100
-#: includes/woopay/class-woopay-session.php:825
-#: includes/woopay/class-woopay-session.php:873
-#: includes/woopay/class-woopay-session.php:899
+#: includes/class-wc-payments.php:1860 includes/class-woopay-tracker.php:107
+#: includes/woopay/class-woopay-session.php:924
 #: includes/woopay/class-woopay-session.php:942
+#: includes/woopay/class-woopay-session.php:992
+#: includes/woopay/class-woopay-session.php:1020
+#: includes/woopay/class-woopay-session.php:1088
 msgid "You aren’t authorized to do that."
 msgstr "Je bent niet geautoriseerd om dat te doen."
 
-#: includes/woopay/class-woopay-session.php:1578
-#: includes/woopay/class-woopay-session.php:1579 dist/woopay.js:1
+#: includes/woopay/class-woopay-session.php:1724
+#: includes/woopay/class-woopay-session.php:1725 dist/woopay.js:1
 msgid "Terms of Service"
 msgstr "Dienstvoorwaarden"
 
-#: includes/class-wc-payments-order-service.php:2944
+#: includes/class-wc-payments-order-service.php:3485
 msgid "Intent id was not included for payment complete status change."
 msgstr "Intent ID was niet inbegrepen voor statuswijziging betaling afgerond."
 
-#: includes/admin/class-wc-payments-admin.php:499 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:489 dist/index.js:2
 msgid "Capital Loans"
 msgstr "Leningen werkkapitaal"
 
-#: includes/class-wc-payment-gateway-wcpay.php:516
-#: includes/class-wc-payment-gateway-wcpay.php:527
-#: includes/class-wc-payment-gateway-wcpay.php:538 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:737
+#: includes/class-wc-payment-gateway-wcpay.php:748
+#: includes/class-wc-payment-gateway-wcpay.php:759 dist/settings.js:2
 msgid "Apple Pay / Google Pay"
 msgstr "Apple pay/Google Pay"
 
@@ -3716,7 +3746,7 @@ msgstr "Je hebt geen toestemming om dat te doen."
 msgid "Powered by WooCommerce"
 msgstr "Mogelijk gemaakt door WooCommerce"
 
-#: includes/class-woopay-tracker.php:107
+#: includes/class-woopay-tracker.php:118 includes/class-woopay-tracker.php:148
 msgid "No valid event name or type."
 msgstr "Geen geldige gebeurtenisnaam of geldig type."
 
@@ -3727,7 +3757,7 @@ msgstr "Bekijk leninggegevens"
 #. translators: %1$s: The current site domain name. %2$s: The original site
 #. domain name. Please keep hostname tags in your translation so that they can
 #. be formatted properly. %3$s: WooPayments.
-#: woocommerce-payments.php:413
+#: woocommerce-payments.php:436
 msgid "Create a new connection to %3$s for <hostname>%1$s</hostname>. You’ll have to re-verify your business details to begin accepting payments. Your <hostname>%2$s</hostname> connection will remain as is."
 msgstr "Maak een nieuwe verbinding met %3$s voor <hostname>%1$s</hostname>. Je zult je bedrijfsgegevens opnieuw moeten verifiëren om betalingen te kunnen accepteren. Je <hostname>%2$s</hostname> verbinding blijft zoals deze is."
 
@@ -3748,19 +3778,19 @@ msgid "BECS Direct Debit"
 msgstr "BECS direct debit"
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:376
+#: woocommerce-payments.php:399
 msgid "We’ve detected that you have duplicate sites connected to %s. When Safe Mode is active, payments will not be interrupted. However, some features may not be available until you’ve resolved this issue below. Safe Mode is most frequently activated when you’re transferring your site from one domain to another, or creating a staging site for testing. A site administrator can resolve this issue. <safeModeLink>Learn more</safeModeLink>"
 msgstr "We hebben gedetecteerd dat je dubbele sites hebt verbonden met %s. Als de veilige modus actief is, worden betalingen niet onderbroken. Het is echter mogelijk dat sommige functies niet beschikbaar zijn, totdat je het probleem hieronder hebt opgelost. De veilige modus wordt meestal geactiveerd wanneer je je site van het ene domein naar het andere overbrengt, of een staging site maakt om te testen. Een sitebeheerder kan dit probleem oplossen. <safeModeLink>Lees verder</safeModeLink>"
 
-#: includes/class-wc-payments.php:1965 dist/index.js:2 dist/settings.js:2
+#: includes/class-wc-payments.php:1934 dist/index.js:2 dist/settings.js:2
 msgid "Email address"
 msgstr "E-mailadres"
 
-#: woocommerce-payments.php:370
+#: woocommerce-payments.php:393
 msgid "Transfer your connection"
 msgstr "Je verbinding overdragen"
 
-#: woocommerce-payments.php:369
+#: woocommerce-payments.php:392
 msgid "Transfer connection"
 msgstr "Verbinding overdragen"
 
@@ -3768,24 +3798,24 @@ msgstr "Verbinding overdragen"
 msgid "Error: Invalid phone number: "
 msgstr "Fout: ongeldig telefoonnummer: "
 
-#: includes/class-wc-payments.php:1958
+#: includes/class-wc-payments.php:1927
 msgid "Contact information"
 msgstr "Contactgegevens"
 
 #. translators: %s: WooPayments.
-#: woocommerce-payments.php:356
+#: woocommerce-payments.php:379
 msgid "We’ve detected that you have duplicate sites connected to %s. When Safe Mode is active, payments will not be interrupted. However, some features may not be available until you’ve resolved this issue below. Safe Mode is most frequently activated when you’re transferring your site from one domain to another, or creating a staging site for testing. <safeModeLink>Learn more</safeModeLink>"
 msgstr "Het is ons opgevallen dat je identieke sites hebt gekoppeld aan %s. Wanneer de veilige modus actief is, worden betalingen niet onderbroken. Sommige functies zijn echter niet beschikbaar totdat je dit probleem hieronder hebt opgelost. De veilige modus wordt vaak geactiveerd wanneer je je site van het ene domein naar het andere overdraagt, of wanneer je een testsite maakt. <safeModeLink>Meer informatie</safeModeLink>"
 
-#: woocommerce-payments.php:353 woocommerce-payments.php:373
+#: woocommerce-payments.php:376 woocommerce-payments.php:396
 msgid "Safe Mode activated"
 msgstr "Veilige modus geactiveerd"
 
-#: woocommerce-payments.php:352
+#: woocommerce-payments.php:375
 msgid "Safe Mode"
 msgstr "Veilige modus"
 
-#: woocommerce-payments.php:371 woocommerce-payments.php:372
+#: woocommerce-payments.php:394 woocommerce-payments.php:395
 msgid "Create a new connection"
 msgstr "Maak een nieuwe verbinding"
 
@@ -3805,31 +3835,31 @@ msgstr "Fout: ongeldig e-mailadres: "
 msgid "There was a problem creating your subscription. %1$s doesn't meet the %2$sminimum recurring amount%3$s this payment method can process."
 msgstr "Er is een probleem opgetreden bij het maken van je abonnement. %1$s voldoet niet aan%2$s het minimale terugkerende bedrag %3$s dat deze betaalmethode kan verwerken."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1054
+#: includes/class-wc-payments-webhook-processing-service.php:1218
 msgid "You have exceeded the number of allowed verification attempts."
 msgstr "Je hebt het maximale aantal toegestane verificatiepogingen overschreden."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1046
+#: includes/class-wc-payments-webhook-processing-service.php:1210
 msgid "The customer has notified their bank that this payment was unauthorized."
 msgstr "De klant heeft zijn bank laten weten dat deze betaling ongeautoriseerd was."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1048
+#: includes/class-wc-payments-webhook-processing-service.php:1212
 msgid "The customer's account has insufficient funds to cover this payment."
 msgstr "De rekening van de klant heeft onvoldoende saldo voor deze betaling."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1052
+#: includes/class-wc-payments-webhook-processing-service.php:1216
 msgid "Microdeposit transfers failed. Please check the account, institution and transit numbers."
 msgstr "Microdeposito overschrijvingen zijn mislukt. Controleer de rekening, instelling en overboeking nummers."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1044
+#: includes/class-wc-payments-webhook-processing-service.php:1208
 msgid "The customer's bank account has been closed."
 msgstr "De bankrekening van de klant is opgeschort."
 
-#: includes/class-wc-payments-webhook-processing-service.php:1050
+#: includes/class-wc-payments-webhook-processing-service.php:1214
 msgid "The customer's bank account could not be located."
 msgstr "De bankrekening van de klant kon niet worden gevonden."
 
-#: includes/admin/class-wc-payments-admin.php:608 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:598 dist/index.js:2
 msgid "Set up multiple currencies"
 msgstr "Meerdere valuta instellen"
 
@@ -3849,7 +3879,7 @@ msgstr "SUBTOTAAL"
 msgid "Invalid payment intent"
 msgstr "Ongeldige betaalpoging"
 
-#: includes/class-wc-payment-gateway-wcpay.php:3891
+#: includes/class-wc-payment-gateway-wcpay.php:4255
 msgid "Failed to update Stripe account. "
 msgstr "Kon Stripe account niet updaten. "
 
@@ -3857,7 +3887,7 @@ msgstr "Kon Stripe account niet updaten. "
 msgid "Application name"
 msgstr "Applicatienaam"
 
-#: includes/admin/class-wc-payments-admin.php:600
+#: includes/admin/class-wc-payments-admin.php:590
 msgid "Add new payment methods"
 msgstr "Nieuwe betaalmethoden toevoegen"
 
@@ -3887,7 +3917,7 @@ msgstr "De bedrijfsnaam voor klanten."
 msgid "TOTAL"
 msgstr "TOTAAL"
 
-#: includes/class-wc-payment-gateway-wcpay.php:805
+#: includes/class-wc-payment-gateway-wcpay.php:1057
 msgid "Next we’ll ask you to share a few details about your business to create your account."
 msgstr "Vervolgens willen we je vragen wat gegevens te delen over je bedrijf om je account aan te maken."
 
@@ -3917,7 +3947,7 @@ msgstr "Een pictogram voor het account."
 msgid "AMOUNT PAID"
 msgstr "BETAALD BEDRAG"
 
-#: includes/admin/class-wc-payments-admin.php:486
+#: includes/admin/class-wc-payments-admin.php:476
 msgid "Card Readers"
 msgstr "Kaartlezers"
 
@@ -3953,12 +3983,12 @@ msgid "No"
 msgstr "Nee"
 
 #. translators: %1: the dispute message, %2: the dispute details URL
-#: includes/class-wc-payments-webhook-processing-service.php:827
+#: includes/class-wc-payments-webhook-processing-service.php:962
 msgid "%1$s. See <a href=\"%2$s\">dispute overview</a> for more details."
 msgstr "%1$s. Bekijk <a href=\"%2$s\">geschil overzicht</a> voor meer details."
 
 #. translators: %1: the failed payment amount, %2: error message
-#: includes/class-wc-payment-gateway-wcpay.php:1381
+#: includes/class-wc-payment-gateway-wcpay.php:1669
 msgid "A payment of %1$s <strong>failed</strong>. %2$s"
 msgstr "Een betaling van %1$s is <strong>mislukt</strong>. %2$s"
 
@@ -3968,11 +3998,11 @@ msgstr "Een betaling van %1$s is <strong>mislukt</strong>. %2$s"
 msgid "%1$sThere was an issue saving your product!%2$s A subscription product's billing period cannot be longer than one year. We have updated this product to renew every %3$s."
 msgstr "%1$sEr is een probleem opgetreden bij het opslaan van je product!%2$s De factureringsperiode van een abonnementsproduct kan niet langer zijn dan één jaar. We hebben dit product geüpdatet zodat het elke %3$s wordt vernieuwd."
 
-#: includes/class-wc-payments-utils.php:815
+#: includes/class-wc-payments-utils.php:848
 msgid "We couldn’t verify the postal code in your billing address. Make sure the information is current with your card issuing bank and try again."
 msgstr "We konden de postcode op je factuuradres niet verifiëren. Zorg dat de informatie actueel is bij de bank die je pas heeft uitgegeven, en probeer het opnieuw."
 
-#: includes/class-wc-payment-gateway-wcpay.php:1386
+#: includes/class-wc-payment-gateway-wcpay.php:1674
 msgid "We couldn’t verify the postal code in the billing address. If the issue persists, suggest the customer to reach out to the card issuing bank."
 msgstr "We konden de postcode op het factuuradres niet verifiëren. We konden de postcode op het factuuradres niet verifiëren."
 
@@ -3981,15 +4011,15 @@ msgstr "We konden de postcode op het factuuradres niet verifiëren. We konden de
 msgid "You have installed a development version of %s which requires files to be built. From the plugin directory, run <code>npm run build:client</code> to build and minify assets. Alternatively, you can download a pre-built version of the plugin from the <a1>WordPress.org repository</a1> or by visiting the <a2>releases page in the GitHub repository</a2>."
 msgstr "Je hebt een ontwikkelingsversie van %s geïnstalleerd waarvoor bestanden moeten worden gebouwd. Vanuit de plugin folder, voer je <code>npm run build:klant</code> uit om de assets te bouwen en te verkleinen. Als alternatief kun je een vooraf gebouwde versie van de plugin downloaden van de <a1>WordPress.org repository</a1> of door de <a2>releases pagina in de GitHub repository</a2> te bezoeken."
 
-#: includes/class-wc-payments-webhook-processing-service.php:822
+#: includes/class-wc-payments-webhook-processing-service.php:957
 msgid "Payment dispute has been updated"
 msgstr "Betaling aangevochten"
 
-#: includes/class-wc-payments-webhook-processing-service.php:819
+#: includes/class-wc-payments-webhook-processing-service.php:954
 msgid "Payment dispute funds have been reinstated"
 msgstr "Geld betalingsgeschil is teruggeboekt"
 
-#: includes/class-wc-payments-order-service.php:670
+#: includes/class-wc-payments-order-service.php:834
 msgid "Dispute lost."
 msgstr "Geschil verloren."
 
@@ -4007,12 +4037,12 @@ msgid "WooCommerce In-Person Payments"
 msgstr "WooCommerce fysieke betalingen"
 
 #. translators: %s a formatted price.
-#: includes/class-wc-payments-utils.php:802
+#: includes/class-wc-payments-utils.php:835
 msgid "The selected payment method requires a total amount of at least %s."
 msgstr "De geselecteerde betaalmethode vereist een totaalbedrag van tenminste %s."
 
 #. translators: %1: the dispute status
-#: includes/class-wc-payments-order-service.php:2548
+#: includes/class-wc-payments-order-service.php:3075
 msgid "Dispute has been closed with status %1$s. See <a>dispute overview</a> for more details."
 msgstr "Geschil is gesloten met status %1$s. Zie <a>geschil overzicht</a> voor meer details."
 
@@ -4032,11 +4062,11 @@ msgstr "Updaten en betaling opnieuw proberen"
 msgid "There was a problem creating your subscription. Please try again or contact us for assistance."
 msgstr "Er is een probleem opgetreden bij het aanmaken van je abonnement. Probeer het nog eens of neem contact met ons op."
 
-#: includes/subscriptions/class-wc-payments-invoice-service.php:296
+#: includes/subscriptions/class-wc-payments-invoice-service.php:341
 msgid "The payment info couldn't be added to the order."
 msgstr "De betaalinfo kon niet worden toegevoegd aan de bestelling."
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1465
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1472
 msgid "Product ID is required"
 msgstr "Product ID is verplicht"
 
@@ -4050,7 +4080,7 @@ msgstr "Betaling kan niet worden geregistreerd voor deels of volledige terugbeta
 msgid "Coupon - %s"
 msgstr "Waardebon - %s"
 
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:233
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:247
 msgid "Cannot find subscription for the incoming \"invoice.payment_failed\" event."
 msgstr "Kan geen abonnement vinden voor de inkomende gebeurtenis \"invoice.payment_failed\"."
 
@@ -4063,7 +4093,7 @@ msgid "Cannot find subscription for the incoming \"invoice.paid\" event."
 msgstr "Kan abonnement niet vinden voor de aankomende gebeurtenis \"invoice.paid\"."
 
 #. Translators: %s Property name not found in event data array.
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:330
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:344
 msgid "%s not found in array"
 msgstr "%s niet gevonden in string"
 
@@ -4071,24 +4101,24 @@ msgstr "%s niet gevonden in string"
 msgid "Your subscription's last renewal failed payment. Please update your payment details so we can reattempt payment."
 msgstr "De betaling van de meest recente verlenging van je abonnement is mislukt. Werk je betaalgegevens bij, zodat we nog eens kunnen proberen te betalen."
 
-#: includes/subscriptions/class-wc-payments-subscription-service.php:691
+#: includes/subscriptions/class-wc-payments-subscription-service.php:698
 msgid "We've successfully collected payment for your subscription using your new payment method."
 msgstr "We hebben een betaling ontvangen voor je abonnement met behulp van je nieuwe betaalmethode."
 
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:260
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:274
 msgid "Unable to generate renewal order for subscription to record the incoming \"invoice.payment_failed\" event."
 msgstr "Kan geen verlenging bestelling voor het abonnement genereren om de aankomende gebeurtenis \"invoice.payment_failed\" vast te leggen."
 
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:152
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:155
 msgid "Unable to generate renewal order for subscription on the \"invoice.paid\" event."
 msgstr "Kan geen verlenging bestelling voor het abonnement genereren bij de gebeurtenis \"invoice.paid\"."
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1497
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1504
 msgid "Price ID is required"
 msgstr "Prijs ID is vereist"
 
-#: includes/class-wc-payment-gateway-wcpay.php:1772
-#: includes/class-wc-payment-gateway-wcpay.php:1775
+#: includes/class-wc-payment-gateway-wcpay.php:2067
+#: includes/class-wc-payment-gateway-wcpay.php:2070
 #: includes/payment-methods/Configs/Definitions/CardDefinition.php:113
 msgid "Credit / Debit Cards"
 msgstr "Creditcard/betaalkaart"
@@ -4105,22 +4135,22 @@ msgid "Next automatic payment scheduled for %s."
 msgstr "Volgende automatische betaling staat gepland voor %s."
 
 #. Translators: %s Stripe subscription item ID.
-#: includes/subscriptions/class-wc-payments-subscription-service.php:1070
+#: includes/subscriptions/class-wc-payments-subscription-service.php:1080
 msgid "Unable to set subscription item ID meta for WooPayments subscription item %s."
 msgstr "Kan ID meta voor WooPayments abonnement item %sniet instellen."
 
 #. Translators: %d Number of failed renewal attempts.
-#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:295
+#: includes/subscriptions/class-wc-payments-subscriptions-event-handler.php:309
 msgid "WooPayments subscription renewal attempt %d failed."
 msgid_plural "WooPayments subscription renewal attempt %d failed."
 msgstr[0] "WooPayments abonnementsvernieuwingspoging %d is mislukt."
 msgstr[1] "WooPayments abonnementsvernieuwingspoging %d is mislukt."
 
-#: includes/subscriptions/class-wc-payments-invoice-service.php:441
+#: includes/subscriptions/class-wc-payments-invoice-service.php:486
 msgid "The WooPayments invoice items do not match WC subscription items."
 msgstr "De WooPayments factuuritems komen niet overeen met de WC abonnementsitems."
 
-#: includes/subscriptions/class-wc-payments-subscription-service.php:788
+#: includes/subscriptions/class-wc-payments-subscription-service.php:795
 msgid "The subscription's next payment date has been updated to match WooPayments server."
 msgstr "De volgende betaaldatum van het abonnement is geüpdatet en komt overeen met de server van WooPayments."
 
@@ -4132,25 +4162,25 @@ msgstr "Update"
 msgid "Currency Switcher Widget"
 msgstr "Valuta wisselaar widget"
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2018
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2025
 msgid "Address country and line 1 are required."
 msgstr "Adresland en regel 1 zijn vereist."
 
 #. translators: %1: the failed payment amount
-#: includes/class-wc-payment-gateway-wcpay.php:1415
+#: includes/class-wc-payment-gateway-wcpay.php:1703
 msgid "A payment of %1$s <strong>failed</strong> to complete because of too many failed transactions. A rate limiter was enabled for the user to prevent more attempts temporarily."
 msgstr "Een betaling van %1$s <strong>mislukte</strong> omdat er te veel mislukte transacties waren. Er is een snelheidsbegrenzer ingeschakeld voor de gebruiker om tijdelijk meer pogingen te voorkomen."
 
-#: includes/class-wc-payment-gateway-wcpay.php:1237
+#: includes/class-wc-payment-gateway-wcpay.php:1506
 msgid "Your payment was not processed."
 msgstr "Je betaling is niet verwerkt."
 
-#: includes/class-wc-payments-utils.php:811
-#: includes/class-wc-payments-utils.php:813
+#: includes/class-wc-payments-utils.php:844
+#: includes/class-wc-payments-utils.php:846
 msgid "We're not able to process this request. Please refresh the page and try again."
 msgstr "We konden deze aanvraag niet verwerken. Vernieuw de pagina en probeer het opnieuw."
 
-#: includes/class-wc-payments-account.php:1725
+#: includes/class-wc-payments-account.php:1741
 msgid "There was a duplicate attempt to initiate account setup. Please wait a few seconds and try again."
 msgstr "Er is een dubbele poging gedaan om een accountinstelling te starten. Wacht een paar seconden en probeer het opnieuw."
 
@@ -4178,8 +4208,8 @@ msgid "Invalid order status"
 msgstr "Ongeldige bestelstatus"
 
 #: includes/class-wc-payments-order-success-page.php:136
-#: includes/class-wc-payments-order-success-page.php:616
-#: includes/class-wc-payments-order-success-page.php:675
+#: includes/class-wc-payments-order-success-page.php:624
+#: includes/class-wc-payments-order-success-page.php:683
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "Reference"
 msgstr "Referentie"
@@ -4263,11 +4293,11 @@ msgstr "De verlenging bestelling is als volgt:"
 
 #. translators: %1 User's country, %2 Selected currency name, %3 Default store
 #. currency name, %4 Link to switch currency
-#: includes/multi-currency/MultiCurrency.php:1186
+#: includes/multi-currency/MultiCurrency.php:1639
 msgid "We noticed you're visiting from %1$s. We've updated our prices to %2$s for your shopping convenience. <a href=\"%4$s\">Use %3$s instead.</a>"
 msgstr "We hebben vastgesteld dat je vanuit %1$s bezoekt. We hebben onze prijzen omgezet in %2$s voor een prettigere winkelervaring. <a href=\"%4$s\">Gebruik in plaats daarvan %3$s.</a>"
 
-#: includes/class-wc-payments-utils.php:281
+#: includes/class-wc-payments-utils.php:314
 msgid "Austria"
 msgstr "Oostenrijk"
 
@@ -4275,27 +4305,27 @@ msgstr "Oostenrijk"
 msgid "Automatic renewal payment failed due to authentication required"
 msgstr "Automatische verlenging betaling mislukt vanwege vereiste verificatie"
 
-#: includes/class-wc-payments-utils.php:283
+#: includes/class-wc-payments-utils.php:316
 msgid "Belgium"
 msgstr "België"
 
-#: includes/class-wc-payments-utils.php:300
+#: includes/class-wc-payments-utils.php:333
 msgid "Hong Kong"
 msgstr "Hongkong"
 
-#: includes/class-wc-payments-utils.php:316
+#: includes/class-wc-payments-utils.php:349
 msgid "Singapore"
 msgstr "Singapore"
 
-#: includes/class-wc-payments-utils.php:311
+#: includes/class-wc-payments-utils.php:344
 msgid "Portugal"
 msgstr "Portugal"
 
-#: includes/class-wc-payments-utils.php:310
+#: includes/class-wc-payments-utils.php:343
 msgid "Poland"
 msgstr "Polen"
 
-#: includes/class-wc-payments-utils.php:286
+#: includes/class-wc-payments-utils.php:319
 msgid "Switzerland"
 msgstr "Zwitserland"
 
@@ -4303,7 +4333,7 @@ msgstr "Zwitserland"
 msgid "[{site_title}] Automatic payment failed for {order_number}. Customer asked to authenticate payment and will be notified again {retry_time}"
 msgstr "{site_title}] Automatische betaling mislukt voor {order_nummer}. Klant gevraagd om betaling te authenticeren en zal opnieuw worden geïnformeerd {retry_time}"
 
-#: includes/class-wc-payments-utils.php:307
+#: includes/class-wc-payments-utils.php:340
 msgid "Netherlands"
 msgstr "Nederland"
 
@@ -4315,8 +4345,8 @@ msgstr "SCA authenticatie voor abonnementsverlenging mislukt"
 msgid "Enable this email notification"
 msgstr "Schakel deze e-mail melding in"
 
-#: includes/admin/class-wc-payments-admin.php:257
-#: includes/admin/class-wc-payments-admin.php:297
+#: includes/admin/class-wc-payments-admin.php:247
+#: includes/admin/class-wc-payments-admin.php:287
 msgid "Unsupported currency:"
 msgstr "Niet ondersteunde valuta:"
 
@@ -4332,7 +4362,7 @@ msgstr "E-mails met aanvraag tot verificatie van betaling worden naar de gekozen
 msgid "Payment authentication requested email"
 msgstr "Betalingsverificatie vereist e-mailadres"
 
-#: includes/class-wc-payment-gateway-wcpay.php:2941
+#: includes/class-wc-payment-gateway-wcpay.php:3293
 msgid "The refund amount is not valid."
 msgstr "Het restitutiebedrag is niet geldig."
 
@@ -4374,7 +4404,7 @@ msgstr "Accepteer betalingen in meerdere valuta's. Prijzen worden omgerekend op 
 msgid "Are you sure?"
 msgstr "Weet je het zeker?"
 
-#: includes/class-wc-payments-utils.php:282
+#: includes/class-wc-payments-utils.php:315
 msgid "Australia"
 msgstr "Australië"
 
@@ -4391,7 +4421,7 @@ msgstr "Standaardvaluta"
 msgid "Display currency symbols"
 msgstr "Valutasymbolen weergeven"
 
-#: includes/class-wc-payment-gateway-wcpay.php:506
+#: includes/class-wc-payment-gateway-wcpay.php:727
 msgid "Medium"
 msgstr "Medium"
 
@@ -4399,28 +4429,28 @@ msgstr "Medium"
 msgid "Title"
 msgstr "Titel"
 
-#: includes/class-wc-payments-utils.php:294
+#: includes/class-wc-payments-utils.php:327
 msgid "France"
 msgstr "Frankrijk"
 
-#: includes/class-wc-payments-utils.php:293
+#: includes/class-wc-payments-utils.php:326
 msgid "Spain"
 msgstr "Spanje"
 
-#: includes/class-wc-payments-utils.php:289
+#: includes/class-wc-payments-utils.php:322
 msgid "Germany"
 msgstr "Duitsland"
 
-#: includes/class-wc-payment-gateway-wcpay.php:507
+#: includes/class-wc-payment-gateway-wcpay.php:728
 msgid "Large"
 msgstr "Groot"
 
-#: includes/class-wc-payments-utils.php:285
+#: includes/class-wc-payments-utils.php:318
 msgid "Canada"
 msgstr "Canada"
 
 #: includes/multi-currency/Notes/NoteMultiCurrencyAvailable.php:54
-#: includes/notes/class-wc-payments-notes-set-up-stripelink.php:80
+#: includes/notes/class-wc-payments-notes-set-up-stripelink.php:88
 msgid "Set up now"
 msgstr "Nu instellen"
 
@@ -4435,7 +4465,7 @@ msgstr "Meerdere valuta"
 msgid "Let your customers switch between your enabled currencies"
 msgstr "Laat je klanten schakelen tussen je ingeschakelde valuta's"
 
-#: includes/class-wc-payments-utils.php:302
+#: includes/class-wc-payments-utils.php:335
 msgid "Ireland"
 msgstr "Ierland"
 
@@ -4443,7 +4473,7 @@ msgstr "Ierland"
 msgid "Enabled currencies"
 msgstr "Ingeschakelde valuta's"
 
-#: includes/class-wc-payment-gateway-wcpay.php:499
+#: includes/class-wc-payment-gateway-wcpay.php:720
 msgid "Size of the button displayed for Express Checkouts"
 msgstr "Grootte van de knop weergegeven voor snel afrekenen"
 
@@ -4455,19 +4485,19 @@ msgstr "Voorbeeld"
 
 #. translators: The text encapsulated in `**` can be replaced with "Apple Pay"
 #. or "Google Pay". Please translate this text, but don't remove the `**`.
-#: includes/express-checkout/class-wc-payments-express-checkout-button-handler.php:164
+#: includes/express-checkout/class-wc-payments-express-checkout-button-handler.php:166
 msgid "To complete your transaction with **the selected payment method**, you must log in or create an account with our site."
 msgstr "Om je transactie met **de geselecteerde betaalmethode** te voltooien, moet je login of een account aanmaken op onze site."
 
-#: includes/admin/class-wc-payments-admin.php:861
+#: includes/admin/class-wc-payments-admin.php:851
 msgid "Refunding manually requires reimbursing your customer offline via cash, check, etc. The refund amounts entered here will only be used to balance your analytics."
 msgstr "Voor handmatige terugbetaling is het vereist dat je je klant offline terugbetaalt, zoals contant, per cheque enz. Het terugbetalingsbedrag dat hier wordt ingevoerd, wordt alleen gebruikt om je analyses in evenwicht te brengen."
 
-#: includes/class-wc-payment-gateway-wcpay.php:2251
+#: includes/class-wc-payment-gateway-wcpay.php:2541
 msgid "Payment method successfully added."
 msgstr "Betaalmethode succesvol toegevoegd."
 
-#: includes/class-wc-payments-utils.php:303
+#: includes/class-wc-payments-utils.php:336
 msgid "Italy"
 msgstr "Italië"
 
@@ -4491,19 +4521,19 @@ msgstr "Wereldwijd verkopen in meerdere valuta's"
 msgid "Select your preferred currency for shopping and payments."
 msgstr "Selecteer je voorkeursvaluta voor winkelen en betalingen."
 
-#: includes/class-wc-payment-gateway-wcpay.php:501
+#: includes/class-wc-payment-gateway-wcpay.php:722
 msgid "Select the size of the button."
 msgstr "Selecteer de grootte van de knop."
 
-#: includes/class-wc-payments-utils.php:317
+#: includes/class-wc-payments-utils.php:350
 msgid "United States (US)"
 msgstr "Verenigde Staten (VS)"
 
-#: includes/class-wc-payments-utils.php:298
+#: includes/class-wc-payments-utils.php:331
 msgid "United Kingdom (UK)"
 msgstr "Verenigd Koninkrijk (VK)"
 
-#: includes/class-wc-payments-utils.php:309
+#: includes/class-wc-payments-utils.php:342
 msgid "New Zealand"
 msgstr "Nieuw Zeeland"
 
@@ -4516,21 +4546,21 @@ msgstr "Een directe uitbetaling aanvragen"
 msgid "Get immediate access to your funds when you need them – including nights, weekends, and holidays. With %s' <a>Instant Payouts feature</a>, you're able to transfer your earnings to a debit card within minutes."
 msgstr "Krijg direct toegang tot je geld wanneer je het nodig hebt - inclusief nachten, weekenden en feestdagen. Met de functie <a>Directe uitbetalingen</a> van %s kun je je verdiensten binnen enkele minuten overboeken naar een betaalpas."
 
-#: includes/multi-currency/MultiCurrency.php:1213
+#: includes/multi-currency/MultiCurrency.php:1658
 #: dist/chunks/wcpay-overview.js:1
 msgid "Dismiss"
 msgstr "Negeren"
 
 #. translators: localized exception message
-#: includes/class-wc-payment-gateway-wcpay.php:2448
+#: includes/class-wc-payment-gateway-wcpay.php:2766
 msgid "UPE payment failed: %s"
 msgstr "UPE betaling mislukt: %s"
 
-#: includes/class-wc-payment-gateway-wcpay.php:440 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:661 dist/settings.js:2
 msgid "Only icon"
 msgstr "Alleen pictogram"
 
-#: includes/class-wc-payment-gateway-wcpay.php:443
+#: includes/class-wc-payment-gateway-wcpay.php:664
 msgid "Book"
 msgstr "Boeken"
 
@@ -4538,7 +4568,7 @@ msgstr "Boeken"
 msgid "Payment method IDs that should be enabled. Other methods will be disabled."
 msgstr "Betaalmethode ID's die moeten worden ingeschakeld. Overige methoden worden uitgeschakeld."
 
-#: includes/class-wc-payment-gateway-wcpay.php:493 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:714 dist/settings.js:2
 msgid "Payments accepted on checkout"
 msgstr "Betalingen geaccepteerd bij afrekenen"
 
@@ -4549,7 +4579,7 @@ msgstr "Verwijderen"
 #: includes/subscriptions/templates/html-subscriptions-plugin-notice.php:59
 #: includes/subscriptions/templates/html-wcpay-deactivate-warning.php:59
 #: includes/subscriptions/templates/html-woo-payments-deactivate-warning.php:59
-#: dist/chunks/7882.js:9 dist/chunks/reports-balance.js:1
+#: dist/chunks/265.js:9 dist/chunks/reports-balance.js:1
 #: dist/chunks/wcpay-money-movement.js:1 dist/chunks/wcpay-onboarding.js:1
 #: dist/chunks/wcpay-overview.js:1 dist/index.js:2 dist/multi-currency.js:1
 #: dist/order.js:1 dist/settings.js:2
@@ -4565,7 +4595,7 @@ msgid "Reach 500 million customers and over 20 million businesses across the Eur
 msgstr "Bereik 500 miljoen klanten en meer dan 20 miljoen bedrijven in de hele Europese Unie."
 
 #. translators: %1: intent ID
-#: includes/class-wc-payments-webhook-processing-service.php:1019
+#: includes/class-wc-payments-webhook-processing-service.php:1183
 msgid "Could not find order via intent ID: %1$s"
 msgstr "Kon de bestelling niet vinden via intent ID: %1$s"
 
@@ -4603,8 +4633,8 @@ msgstr "Onverwachte serverfout"
 msgid "SEPA IBAN ending in %s"
 msgstr "SEPA IBAN eindigend op %s"
 
-#: includes/class-wc-payments-token-service.php:473
-#: includes/class-wc-payments-token-service.php:552
+#: includes/class-wc-payments-token-service.php:474
+#: includes/class-wc-payments-token-service.php:558
 msgid "SEPA IBAN"
 msgstr "SEPA IBAN"
 
@@ -4620,7 +4650,7 @@ msgstr "SEPA IBAN"
 msgid "Order not found"
 msgstr "Bestelling niet gevonden"
 
-#: includes/class-wc-payment-gateway-wcpay.php:473
+#: includes/class-wc-payment-gateway-wcpay.php:694
 msgid "Button locations"
 msgstr "Knoplocaties"
 
@@ -4629,19 +4659,19 @@ msgstr "Knoplocaties"
 msgid "Clear"
 msgstr "Wissen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:466
+#: includes/class-wc-payment-gateway-wcpay.php:687
 msgid "Custom button label"
 msgstr "Aangepast knoplabel"
 
-#: includes/class-wc-payment-gateway-wcpay.php:484
+#: includes/class-wc-payment-gateway-wcpay.php:705
 msgid "Product"
 msgstr "Product"
 
-#: includes/class-wc-payment-gateway-wcpay.php:486
+#: includes/class-wc-payment-gateway-wcpay.php:707
 msgid "Checkout"
 msgstr "Afrekenen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:485
+#: includes/class-wc-payment-gateway-wcpay.php:706
 msgid "Cart"
 msgstr "Winkelwagen"
 
@@ -4653,11 +4683,11 @@ msgstr "Deel binnen 2 minuten je feedback in deze enquête over hoe we het proce
 msgid "Share feedback"
 msgstr "Deel je feedback"
 
-#: includes/class-wc-payment-gateway-wcpay.php:489
+#: includes/class-wc-payment-gateway-wcpay.php:710
 msgid "Select pages"
 msgstr "Selecteer pagina's"
 
-#: includes/class-wc-payment-gateway-wcpay.php:475
+#: includes/class-wc-payment-gateway-wcpay.php:696
 msgid "Select where you would like to display the button."
 msgstr "Selecteer waar je de knop wil weergeven."
 
@@ -4665,13 +4695,13 @@ msgstr "Selecteer waar je de knop wil weergeven."
 msgid "SEPA Direct Debit"
 msgstr "SEPA direct debit"
 
-#: includes/admin/class-wc-payments-admin.php:328 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:318 dist/index.js:2
 msgid "Overview"
 msgstr "Overzicht"
 
 #. translators: 1: payment method likely credit card, 2: last 4 digit.
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:168
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1080
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:169
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:1084
 msgid "%1$s ending in %2$s"
 msgstr "%1$s eindigend op %2$s"
 
@@ -4683,41 +4713,41 @@ msgstr "Verificatie van Apple Pay domein is mislukt."
 msgid "Apple Pay domain verification failed with the following error:"
 msgstr "Apple Pay domeinverificatie is mislukt met de volgende fout:"
 
-#: includes/class-wc-payment-gateway-wcpay.php:434
+#: includes/class-wc-payment-gateway-wcpay.php:655
 msgid "Button type"
 msgstr "Type knop"
 
-#: includes/class-wc-payment-gateway-wcpay.php:447
+#: includes/class-wc-payment-gateway-wcpay.php:668
 msgid "Button theme"
 msgstr "Knop thema"
 
-#: includes/class-wc-payment-gateway-wcpay.php:459
+#: includes/class-wc-payment-gateway-wcpay.php:680
 msgid "Button height"
 msgstr "Knop hoogte"
 
-#: includes/class-wc-payment-gateway-wcpay.php:453 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:674 dist/settings.js:2
 msgid "Dark"
 msgstr "Donker"
 
 #: includes/class-wc-payments-captured-event-note.php:363
 #: includes/class-wc-payments-captured-event-note.php:835
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:166
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:178
 #: includes/in-person-payments/templates/html-in-person-payment-receipt.php:166
 #: dist/blocks-checkout.js:1 dist/chunks/wcpay-money-movement.js:1
 #: dist/express-checkout.js:1
 msgid "Discount"
 msgstr "Korting"
 
-#: includes/class-wc-payment-gateway-wcpay.php:469
+#: includes/class-wc-payment-gateway-wcpay.php:690
 msgid "Buy now"
 msgstr "Koop nu"
 
-#: includes/class-wc-payment-gateway-wcpay.php:454 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:675 dist/settings.js:2
 msgid "Light"
 msgstr "Licht"
 
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:158
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:922
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:170
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:984
 #: dist/blocks-checkout.js:1 dist/express-checkout.js:1 dist/settings.js:2
 msgid "Shipping"
 msgstr "Verzending"
@@ -4726,15 +4756,15 @@ msgstr "Verzending"
 msgid "OR"
 msgstr "OF"
 
-#: includes/class-wc-payment-gateway-wcpay.php:455
+#: includes/class-wc-payment-gateway-wcpay.php:676
 msgid "Light-Outline"
 msgstr "Light-Outline"
 
-#: includes/class-wc-payment-gateway-wcpay.php:461
+#: includes/class-wc-payment-gateway-wcpay.php:682
 msgid "Enter the height you would like the button to be in pixels. Width will always be 100%."
 msgstr "Voer de hoogte in van de knop in pixels. Breedte is altijd 100%."
 
-#: includes/class-wc-payment-gateway-wcpay.php:468
+#: includes/class-wc-payment-gateway-wcpay.php:689
 msgid "Enter the custom text you would like the button to have."
 msgstr "Voer de aangepaste tekst in die je wil dat de knop heeft."
 
@@ -4743,68 +4773,68 @@ msgid "Your domain has been verified with Apple Pay!"
 msgstr "Je domein is geverifieerd bij Apple Pay!"
 
 #: includes/class-wc-payments-captured-event-note.php:1026
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:149
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:914
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:161
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:976
 #: includes/in-person-payments/templates/html-in-person-payment-receipt.php:191
 #: dist/blocks-checkout.js:1 dist/chunks/wcpay-money-movement.js:1
 #: dist/express-checkout.js:1
 msgid "Tax"
 msgstr "Btw"
 
-#: includes/class-wc-payment-gateway-wcpay.php:429
+#: includes/class-wc-payment-gateway-wcpay.php:650
 msgid "Payment request buttons"
 msgstr "Betaal aanvraag knoppen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:449
+#: includes/class-wc-payment-gateway-wcpay.php:670
 msgid "Select the button theme you would like to show."
 msgstr "Selecteer het knop thema dat je wil weergeven."
 
-#: includes/class-wc-payment-gateway-wcpay.php:441
+#: includes/class-wc-payment-gateway-wcpay.php:662
 msgid "Buy"
 msgstr "Koop"
 
-#: includes/class-wc-payment-gateway-wcpay.php:442
+#: includes/class-wc-payment-gateway-wcpay.php:663
 msgid "Donate"
 msgstr "Doneer"
 
-#: includes/class-wc-payment-gateway-wcpay.php:436
+#: includes/class-wc-payment-gateway-wcpay.php:657
 msgid "Select the button type you would like to show."
 msgstr "Selecteer de knop type dat je wil weergeven."
 
 #. translators: %1$s: the last 4 digit of the credit card
-#: includes/class-wc-payment-gateway-wcpay.php:1743
+#: includes/class-wc-payment-gateway-wcpay.php:2038
 msgid "Payment method is changed to: <strong>Credit card ending in %1$s</strong>."
 msgstr "De betaalmethode is gewijzigd naar: <strong>Creditcard eindigend op %1$s</strong>."
 
-#: includes/class-wc-payments-utils.php:790
+#: includes/class-wc-payments-utils.php:823
 msgid "There was an error while processing this request. If you continue to see this notice, please contact the admin."
 msgstr "Er is een fout opgetreden bij de verwerking van deze aanvraag. Als je deze bericht blijft zien, neem dan contact op met de beheerder."
 
-#: includes/class-wc-payment-gateway-wcpay.php:407
+#: includes/class-wc-payment-gateway-wcpay.php:628
 msgid "Enable payment via saved cards"
 msgstr "Betaling via opgeslagen kaarten inschakelen"
 
 #. translators: an error message which will appear if a user tries to refund an
 #. order which is has been authorized but not yet charged.
-#: includes/class-wc-payment-gateway-wcpay.php:2927
+#: includes/class-wc-payment-gateway-wcpay.php:3279
 msgid "This payment is not captured yet. To cancel this order, please go to 'Order Actions' > 'Cancel authorization'. To proceed with a refund, please go to 'Order Actions' > 'Capture charge' to charge the payment card, and then trigger a refund via the 'Refund' button."
 msgstr "Deze betaling is nog niet geregistreerd. Om deze bestelling te annuleren, ga je naar 'Bestelacties' > 'Autorisatie annuleren'. Om een restitutie door te voeren, ga je naar 'Bestelacties' > 'Kosten registreren' om kosten op de betalingskaart in rekening te brengen en start je vervolgens een restitutie via de knop 'Restitutie'."
 
-#: includes/class-wc-payment-gateway-wcpay.php:406
+#: includes/class-wc-payment-gateway-wcpay.php:627
 msgid "Saved cards"
 msgstr "Opgeslagen kaarten"
 
-#: includes/class-wc-payment-gateway-wcpay.php:409
+#: includes/class-wc-payment-gateway-wcpay.php:630
 msgid "If enabled, users will be able to pay with a saved card during checkout. Card details are saved on our platform, not on your store."
 msgstr "Indien ingeschakeld, kunnen gebruikers tijdens het afrekenen betalen met een opgeslagen kaart. Kaartgegevens worden op ons platform opgeslagen, dus niet in je winkel."
 
-#: includes/class-wc-payments-account.php:256
+#: includes/class-wc-payments-account.php:272
 msgid "Failed to detect connection status"
 msgstr "Kan de verbindingsstatus niet detecteren"
 
 #. translators: %1: the failed payment amount, %2: error message
-#: includes/class-wc-payment-gateway-wcpay.php:1364
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:471
+#: includes/class-wc-payment-gateway-wcpay.php:1652
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:475
 msgid "A payment of %1$s <strong>failed</strong> to complete with the following message: <code>%2$s</code>."
 msgstr "Een betaling van %1$s <strong>mislukte</strong> om af te ronden met het volgende bericht: <code>%2$s</code>."
 
@@ -4820,7 +4850,7 @@ msgid "Read more"
 msgstr "Lees verder"
 
 #. translators: %1: error message
-#: includes/class-wc-payment-gateway-wcpay.php:4113
+#: includes/class-wc-payment-gateway-wcpay.php:4474
 msgid "Canceling authorization <strong>failed</strong> to complete with the following message: <code>%1$s</code>."
 msgstr "Het inschakelen van autorisatie is <strong>mislukt</strong> met het volgende bericht: <code>%1$s</code>."
 
@@ -4828,7 +4858,7 @@ msgstr "Het inschakelen van autorisatie is <strong>mislukt</strong> met het volg
 msgid "ToS accept parameter is missing"
 msgstr "ToS acceptatie parameter ontbreekt"
 
-#: includes/class-wc-payment-gateway-wcpay.php:394
+#: includes/class-wc-payment-gateway-wcpay.php:615
 msgid "Edit the way your store name appears on your customers’ bank statements (read more about requirements <a>here</a>)."
 msgstr "Bewerk de manier waarop de naam van je winkel verschijnt op de bankafschriften van je klanten (lees meer over de vereisten <a>hier</a> )."
 
@@ -4838,56 +4868,57 @@ msgstr "Bewerk de manier waarop de naam van je winkel verschijnt op de bankafsch
 msgid "Base fee"
 msgstr "Basis kosten"
 
-#: includes/class-wc-payments-utils.php:442
-#: includes/wc-payment-api/class-wc-payments-api-client.php:401
-#: includes/wc-payment-api/class-wc-payments-api-client.php:613
-#: dist/chunks/903.js:1
+#: includes/class-wc-payments-utils.php:475
+#: includes/wc-payment-api/class-wc-payments-api-client.php:408
+#: includes/wc-payment-api/class-wc-payments-api-client.php:620
+#: dist/chunks/146.js:1
 msgid "Subscription #"
 msgstr "Abonnement #"
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:686
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:690
 msgid "A customer saved payment method was not selected for this order."
 msgstr "Een voor de klant opgeslagen betaalmethode was niet geselecteerd voor deze bestelling."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:610
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:614
 msgid "Saved payment method"
 msgstr "Opgeslagen betaalmethode"
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:983
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:987
 #: dist/subscription-edit-page.js:1
 msgid "Please select a payment method"
 msgstr "Selecteer een betaalmethode"
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:702
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:706
 msgid "The saved payment method selected does not belong to this order's customer."
 msgstr "De opgeslagen geselecteerde betaalmethode hoort niet bij de klant van deze bestelling."
 
-#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:695
+#: includes/compat/subscriptions/trait-wc-payment-gateway-wcpay-subscriptions.php:699
 msgid "The saved payment method selected is invalid or does not exist."
 msgstr "De opgeslagen geselecteerde betaalmethode is ongeldig of bestaat niet."
 
-#: includes/class-wc-payment-gateway-wcpay.php:392 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:613 dist/settings.js:2
 msgid "Customer bank statement"
 msgstr "Bankafschrift van de klant"
 
-#: includes/class-wc-payment-gateway-wcpay.php:3921
+#: includes/class-wc-payment-gateway-wcpay.php:4285
 msgid "Customer bank statement is invalid. Statement should be between 5 and 22 characters long, contain at least single Latin character and does not contain special characters: ' \" * &lt; &gt;"
 msgstr "Het bankafschrift van de klant is ongeldig. Het afschrift moet tussen de 5 en 22 tekens lang zijn, tenminste één Latijns teken bevatten en geen speciale tekens: ' \" * &lt; &gt;"
 
-#: includes/class-wc-payment-gateway-wcpay.php:4471
+#: includes/class-wc-payment-gateway-wcpay.php:4875
 msgid "Failed to add the provided payment method. Please try again later"
 msgstr "Kan de opgegeven betaalmethode niet toevoegen. Probeer het later opnieuw"
 
-#: includes/class-wc-payment-gateway-wcpay.php:1161
+#: includes/class-wc-payment-gateway-wcpay.php:1412
 msgid "Save payment information to my account for future purchases."
 msgstr "Bewaar betaalinformatie in mijn account voor aankopen in de toekomst."
 
-#: includes/class-wc-payment-gateway-wcpay.php:4460
+#: includes/class-wc-payment-gateway-wcpay.php:4864
+#: includes/class-wc-payment-gateway-wcpay.php:4883
 msgid "We're not able to add this payment method. Please try again later"
 msgstr "We kunnen deze betaalmethode niet toevoegen. Probeer later opnieuw"
 
-#: includes/class-wc-payment-gateway-wcpay.php:4596
-#: includes/class-wc-payment-gateway-wcpay.php:4606
+#: includes/class-wc-payment-gateway-wcpay.php:5008
+#: includes/class-wc-payment-gateway-wcpay.php:5034
 msgid "We're not able to add this payment method. Please refresh the page and try again."
 msgstr "We kunnen deze betaalmethode niet toevoegen. Vernieuw de pagina en probeer het opnieuw."
 
@@ -4895,18 +4926,18 @@ msgstr "We kunnen deze betaalmethode niet toevoegen. Vernieuw de pagina en probe
 msgid "Activate WooCommerce"
 msgstr "Activeer WooCommerce"
 
-#: includes/class-wc-payment-gateway-wcpay.php:402
+#: includes/class-wc-payment-gateway-wcpay.php:623
 msgid "Charge must be captured within 7 days of authorization, otherwise the authorization and order will be canceled."
 msgstr "De kosten moeten binnen 7 dagen na autorisatie worden vastgelegd, anders worden de autorisatie en bestelling geannuleerd."
 
 #. translators: %1: transaction ID of the payment, %2: transaction details URL
-#: includes/class-wc-payments-order-service.php:2309
+#: includes/class-wc-payments-order-service.php:2836
 msgid "Payment authorization has <strong>expired</strong> (<a>%1$s</a>)."
 msgstr "De betaling autorisatie is <strong>verlopen</strong> (<a>%1$s</a>)."
 
 #. translators: %1: transaction ID of the payment or a translated string
 #. indicating an unknown ID.
-#: includes/class-wc-payment-gateway-wcpay.php:4400
+#: includes/class-wc-payment-gateway-wcpay.php:4804
 msgid "A payment with ID <code>%1$s</code> was used in an attempt to pay for this order. This payment intent ID does not match any payments for this order, so it was ignored and the order was not updated."
 msgstr "Een betaling met ID <code>%1$s</code> werd gebruikt in een poging om voor deze bestelling te betalen. Dit betaling intentie ID komt niet overeen met enige betalingen voor deze bestelling, dus het werd genegeerd en de bestelling werd niet geüpdatet."
 
@@ -4915,7 +4946,7 @@ msgid "Install WooCommerce"
 msgstr "Installeer WooCommerce"
 
 #. translators: %s: WooPayments
-#: includes/class-wc-payments-account.php:1567
+#: includes/class-wc-payments-account.php:1583
 msgid "Connection to WordPress.com failed. Please connect to WordPress.com to start using %s."
 msgstr "Verbinding met WordPress.com mislukt. Maak verbinding met WordPress.com om %s te gebruiken."
 
@@ -4924,7 +4955,7 @@ msgid "Site is not connected to WordPress.com"
 msgstr "Site is niet gekoppeld aan WordPress.com"
 
 #. translators: %s: error message.
-#: includes/class-wc-payments-account.php:1682
+#: includes/class-wc-payments-account.php:1698
 msgid "There was a problem connecting your store to WordPress.com: \"%s\""
 msgstr "Er is een probleem opgetreden bij het koppelen van je site aan WordPress.com: '%s'"
 
@@ -4933,17 +4964,20 @@ msgstr "Er is een probleem opgetreden bij het koppelen van je site aan WordPress
 msgid "https://woocommerce.com/payments/"
 msgstr "https://woocommerce.com/payments/"
 
-#: includes/class-payment-information.php:292
-#: includes/class-wc-payment-gateway-wcpay.php:1945
-#: includes/class-wc-payment-gateway-wcpay.php:2385
-#: includes/class-wc-payment-gateway-wcpay.php:4203
-#: includes/class-wc-payment-gateway-wcpay.php:4216
-#: includes/class-wc-payment-gateway-wcpay.php:4228
+#: includes/class-payment-information.php:293
+#: includes/class-wc-payment-gateway-wcpay.php:1460
+#: includes/class-wc-payment-gateway-wcpay.php:2240
+#: includes/class-wc-payment-gateway-wcpay.php:2681
+#: includes/class-wc-payment-gateway-wcpay.php:4568
+#: includes/class-wc-payment-gateway-wcpay.php:4606
+#: includes/class-wc-payment-gateway-wcpay.php:4619
+#: includes/class-wc-payment-gateway-wcpay.php:4631
+#: includes/class-wc-payments-order-service.php:627
 msgid "We're not able to process this payment. Please try again later."
 msgstr "We kunnen deze betaling niet verwerken. Probeer het later opnieuw."
 
-#: includes/class-wc-payment-gateway-wcpay.php:1229
-#: includes/class-wc-payment-gateway-wcpay.php:4195
+#: includes/class-wc-payment-gateway-wcpay.php:1498
+#: includes/class-wc-payment-gateway-wcpay.php:4598
 msgid "We're not able to process this payment. Please refresh the page and try again."
 msgstr "We kunnen deze betaling niet verwerken. Vernieuw de pagina en probeer het opnieuw."
 
@@ -4952,32 +4986,32 @@ msgid "There was a problem processing the payment. Please check your email inbox
 msgstr "Er is een probleem opgetreden bij het verwerken van de betaling. Controleer je e-mail inbox en vernieuw de pagina om het opnieuw te proberen."
 
 #. translators: %1: ID being fetched
-#: includes/class-wc-payments-webhook-processing-service.php:938
+#: includes/class-wc-payments-webhook-processing-service.php:1081
 msgid "%1$s not found in array"
 msgstr "%1$s niet gevonden in array"
 
 #. translators: %1$s Name, %2$s Username.
-#: includes/class-wc-payments-customer-service.php:309
+#: includes/class-wc-payments-customer-service.php:311
 msgid "Name: %1$s, Username: %2$s"
 msgstr "Naam: %1$s, gebruikersnaam: %2$s"
 
 #. translators: %1$s Name.
-#: includes/class-wc-payments-customer-service.php:313
+#: includes/class-wc-payments-customer-service.php:315
 msgid "Name: %1$s, Guest"
 msgstr "Naam: %1$s, gast"
 
 #. translators: %1: charge ID
-#: includes/class-wc-payments-webhook-processing-service.php:320
-#: includes/class-wc-payments-webhook-processing-service.php:386
-#: includes/class-wc-payments-webhook-processing-service.php:720
-#: includes/class-wc-payments-webhook-processing-service.php:760
-#: includes/class-wc-payments-webhook-processing-service.php:808
-#: includes/class-wc-payments-webhook-processing-service.php:887
-#: includes/class-wc-payments-webhook-processing-service.php:1114
+#: includes/class-wc-payments-webhook-processing-service.php:321
+#: includes/class-wc-payments-webhook-processing-service.php:387
+#: includes/class-wc-payments-webhook-processing-service.php:855
+#: includes/class-wc-payments-webhook-processing-service.php:895
+#: includes/class-wc-payments-webhook-processing-service.php:943
+#: includes/class-wc-payments-webhook-processing-service.php:1022
+#: includes/class-wc-payments-webhook-processing-service.php:1278
 msgid "Could not find order via charge ID: %1$s"
 msgstr "Kon de bestelling niet vinden via het kosten ID: %1$s"
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:1397
+#: includes/wc-payment-api/class-wc-payments-api-client.php:1404
 msgid "Customer ID is required"
 msgstr "Klant ID is vereist"
 
@@ -4996,100 +5030,100 @@ msgid "WooCommerce Payments"
 msgstr "WooCommerce Payments"
 
 #: includes/admin/class-wc-payments-admin-settings.php:314
-#: includes/admin/class-wc-payments-admin.php:545
-#: includes/admin/class-wc-payments-admin.php:1230 dist/settings.js:2
+#: includes/admin/class-wc-payments-admin.php:535
+#: includes/admin/class-wc-payments-admin.php:1214 dist/settings.js:2
 msgid "Settings"
 msgstr "Instellingen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:399
+#: includes/class-wc-payment-gateway-wcpay.php:620
 msgid "Manual capture"
 msgstr "Handmatig vastleggen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:414 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:635 dist/settings.js:2
 msgid "Test mode"
 msgstr "Testmodus"
 
-#: includes/class-wc-payment-gateway-wcpay.php:400
+#: includes/class-wc-payment-gateway-wcpay.php:621
 msgid "Issue an authorization on checkout, and capture later."
 msgstr "Geef een autorisatie af bij het afrekenen en leg deze later vast."
 
 #. translators: %1: the successfully charged amount, %2: error message
-#: includes/class-wc-payment-gateway-wcpay.php:2994
+#: includes/class-wc-payment-gateway-wcpay.php:3346
 msgid "A refund of %1$s failed to complete: %2$s"
 msgstr "Een terugbetaling van %1$s is mislukt: %2$s"
 
-#: includes/class-wc-payment-gateway-wcpay.php:3953
+#: includes/class-wc-payment-gateway-wcpay.php:4317
 msgid "Capture charge"
 msgstr "Lading vastleggen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:415 dist/settings.js:2
+#: includes/class-wc-payment-gateway-wcpay.php:636 dist/settings.js:2
 msgid "Enable test mode"
 msgstr "Testmodus inschakelen"
 
-#: includes/class-wc-payment-gateway-wcpay.php:422
+#: includes/class-wc-payment-gateway-wcpay.php:643
 msgid "Debug log"
 msgstr "Debug log"
 
-#: includes/class-wc-payments-checkout.php:597 dist/blocks-checkout.js:1
+#: includes/class-wc-payments-checkout.php:598 dist/blocks-checkout.js:1
 #: dist/checkout.js:1
 msgid "An error was encountered when preparing the payment form. Please try again later."
 msgstr "Er is een fout opgetreden bij het voorbereiden van het betalingsformulier. Probeer het later opnieuw."
 
-#: includes/class-wc-payment-gateway-wcpay.php:3954
+#: includes/class-wc-payment-gateway-wcpay.php:4318
 msgid "Cancel authorization"
 msgstr "Autorisatie annuleren"
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:856
+#: includes/wc-payment-api/class-wc-payments-api-client.php:863
 msgid "Max file size exceeded."
 msgstr "Maximale bestandsgrootte overschreden."
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2903
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2912
 msgid "Server error. Please try again."
 msgstr "Serverfout. Probeer het opnieuw."
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2828
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2837
 msgid "Unable to decode response from WooCommerce Payments API"
 msgstr "Kan reactie van WooCommerce Payments API niet decoderen"
 
 #. translators: This is an error API response.
-#: includes/class-wc-payments-utils.php:824
-#: includes/class-wc-payments-utils.php:830
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2908
+#: includes/class-wc-payments-utils.php:857
+#: includes/class-wc-payments-utils.php:863
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2917
 msgctxt "API error message to throw as Exception"
 msgid "Error: %1$s"
 msgstr "Fout: %1$s"
 
-#: includes/admin/class-wc-payments-admin.php:398 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:388 dist/index.js:2
 msgid "Payments"
 msgstr "Betalingen"
 
-#: includes/admin/class-wc-payments-admin.php:348 dist/chunks/903.js:1
+#: includes/admin/class-wc-payments-admin.php:338 dist/chunks/146.js:1
 #: dist/chunks/wcpay-money-movement.js:1 dist/index.js:2 dist/settings.js:2
 msgid "Transactions"
 msgstr "Transacties"
 
-#: includes/wc-payment-api/class-wc-payments-api-client.php:2694
+#: includes/wc-payment-api/class-wc-payments-api-client.php:2703
 msgid "Unable to encode body for request to WooCommerce Payments API."
 msgstr "Kan body niet coderen voor aanvraag aan WooCommerce Payments API."
 
-#: includes/class-wc-payments-account.php:2361
+#: includes/class-wc-payments-account.php:2371
 msgid "There was a problem processing your account data. Please try again."
 msgstr "Er is een probleem op ontstaan bij het verwerken van je accountgegevens. Probeer het opnieuw."
 
-#: includes/admin/class-wc-payments-admin.php:424
-#: includes/admin/class-wc-payments-admin.php:573 dist/index.js:2
+#: includes/admin/class-wc-payments-admin.php:414
+#: includes/admin/class-wc-payments-admin.php:563 dist/index.js:2
 msgid "Payment details"
 msgstr "Betalingsgegevens"
 
-#: includes/admin/class-wc-payments-admin.php:432
-#: includes/admin/class-wc-payments-admin.php:582
+#: includes/admin/class-wc-payments-admin.php:422
+#: includes/admin/class-wc-payments-admin.php:572
 #: dist/chunks/wcpay-money-movement.js:1 dist/index.js:2
 msgid "Dispute details"
 msgstr "Details van geschillen"
 
 #: includes/class-wc-payments-order-success-page.php:140
-#: includes/class-wc-payments-order-success-page.php:617
-#: includes/class-wc-payments-order-success-page.php:679 dist/chunks/903.js:1
+#: includes/class-wc-payments-order-success-page.php:625
+#: includes/class-wc-payments-order-success-page.php:687 dist/chunks/146.js:1
 #: dist/chunks/reports-balance.js:1 dist/chunks/wcpay-capital.js:1
 #: dist/chunks/wcpay-money-movement.js:1 dist/chunks/wcpay-overview.js:1
 #: dist/chunks/wcpay-payouts.js:1
@@ -5097,57 +5131,57 @@ msgid "Amount"
 msgstr "Bedrag"
 
 #: includes/fraud-prevention/class-order-fraud-and-risk-meta-box.php:266
-#: dist/chunks/903.js:1 dist/chunks/reports-fees.js:1
+#: dist/chunks/146.js:1 dist/chunks/reports-fees.js:1
 msgid "Elevated"
 msgstr "Verheven"
 
 #: includes/fraud-prevention/class-order-fraud-and-risk-meta-box.php:265
-#: dist/chunks/903.js:1 dist/chunks/reports-fees.js:1
+#: dist/chunks/146.js:1 dist/chunks/reports-fees.js:1
 msgid "Normal"
 msgstr "Normaal"
 
 #. translators: This will be used to indicate an unknown value for an ID.
-#: includes/class-wc-payment-gateway-wcpay.php:4212
+#: includes/class-wc-payment-gateway-wcpay.php:4615
 #: includes/payment-methods/Configs/Definitions/CardDefinition.php:88
 #: dist/chunks/wcpay-money-movement.js:1
 msgid "unknown"
 msgstr "onbekend"
 
-#: includes/class-wc-payments-utils.php:1299 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1332 dist/index.js:2 dist/order.js:1
 msgid "Check returned"
 msgstr "Cheque geretourneerd"
 
-#: includes/class-wc-payments-utils.php:1301 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1334 dist/index.js:2 dist/order.js:1
 msgid "Credit not processed"
 msgstr "Tegoed niet verwerkt"
 
-#: includes/class-wc-payments-utils.php:1297 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1330 dist/index.js:2 dist/order.js:1
 msgid "Bank cannot process"
 msgstr "Bank kan niet verwerken"
 
-#: includes/class-wc-payments-utils.php:1303 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1336 dist/index.js:2 dist/order.js:1
 msgid "Customer initiated"
 msgstr "Klant geïnitieerd"
 
-#: includes/class-wc-payments-utils.php:1305 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1338 dist/index.js:2 dist/order.js:1
 msgid "Debit not authorized"
 msgstr "Debet niet geautoriseerd"
 
-#: includes/class-wc-payments-utils.php:1307
+#: includes/class-wc-payments-utils.php:1340
 #: dist/chunks/wcpay-money-movement.js:1 dist/index.js:2 dist/order.js:1
 msgid "Duplicate"
 msgstr "Duplicaat"
 
-#: includes/class-wc-payments-utils.php:1326 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1359 dist/index.js:2 dist/order.js:1
 #: dist/settings.js:2
 msgid "General"
 msgstr "Algemeen"
 
-#: includes/class-wc-payments-utils.php:1315 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1348 dist/index.js:2 dist/order.js:1
 msgid "Product not received"
 msgstr "Product niet ontvangen"
 
-#: includes/class-wc-payments-utils.php:1319 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1352 dist/index.js:2 dist/order.js:1
 msgid "Subscription canceled"
 msgstr "Abonnement geannuleerd"
 
@@ -5183,7 +5217,7 @@ msgid "Enabled"
 msgstr "Ingeschakeld"
 
 #: includes/in-person-payments/templates/html-in-person-payment-receipt.php:138
-#: dist/chunks/7882.js:9 dist/chunks/wcpay-money-movement.js:1
+#: dist/chunks/265.js:9 dist/chunks/wcpay-money-movement.js:1
 msgid "Order"
 msgstr "Bestellen"
 
@@ -5199,19 +5233,19 @@ msgstr "Bestellen"
 msgid "Disabled"
 msgstr "Uitgeschakeld"
 
-#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:929
-#: dist/blocks-checkout.js:1 dist/chunks/903.js:1
+#: includes/express-checkout/class-wc-payments-express-checkout-button-helper.php:991
+#: dist/blocks-checkout.js:1 dist/chunks/146.js:1
 #: dist/chunks/wcpay-overview.js:1 dist/express-checkout.js:1
 msgid "Pending"
 msgstr "In afwachting"
 
 #. translators: %1: original error message.
-#: includes/wc-payment-api/class-wc-payments-api-client.php:549
+#: includes/wc-payment-api/class-wc-payments-api-client.php:556
 #: includes/wc-payment-api/class-wc-payments-http.php:121
 msgid "Http request failed. Reason: %1$s"
 msgstr "HTTP aanvraag mislukt. Reden: %1$s"
 
-#: includes/class-wc-payment-gateway-wcpay.php:423
+#: includes/class-wc-payment-gateway-wcpay.php:644
 msgid "When enabled debug notes will be added to the log."
 msgstr "Indien ingeschakeld, worden debug reacties aan de log toegevoegd."
 
@@ -5219,14 +5253,14 @@ msgstr "Indien ingeschakeld, worden debug reacties aan de log toegevoegd."
 msgid "Update WordPress"
 msgstr "Update WordPress"
 
-#: includes/class-wc-payments-utils.php:1317 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1350 dist/index.js:2 dist/order.js:1
 msgid "Product unacceptable"
 msgstr "Product onaanvaardbaar"
 
-#: includes/class-wc-payments-utils.php:432
-#: includes/wc-payment-api/class-wc-payments-api-client.php:403
-#: includes/wc-payment-api/class-wc-payments-api-client.php:615
-#: dist/chunks/903.js:1 dist/chunks/wcpay-money-movement.js:1
+#: includes/class-wc-payments-utils.php:465
+#: includes/wc-payment-api/class-wc-payments-api-client.php:410
+#: includes/wc-payment-api/class-wc-payments-api-client.php:622
+#: dist/chunks/146.js:1 dist/chunks/wcpay-money-movement.js:1
 msgid "Order #"
 msgstr "Bestelling #"
 
@@ -5236,13 +5270,13 @@ msgstr "Bestelling #"
 msgid "Fee"
 msgstr "Kosten"
 
-#: includes/admin/class-wc-payments-admin.php:358
+#: includes/admin/class-wc-payments-admin.php:348
 #: dist/chunks/reports-balance-actions.js:1 dist/chunks/reports-balance.js:1
 #: dist/chunks/wcpay-money-movement.js:1 dist/index.js:2
 msgid "Disputes"
 msgstr "Geschillen"
 
-#: includes/class-wc-payments-utils.php:1321 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1354 dist/index.js:2 dist/order.js:1
 msgid "Unrecognized"
 msgstr "Niet herkend"
 
@@ -5251,8 +5285,8 @@ msgstr "Niet herkend"
 msgid "prepaid"
 msgstr "prepaid"
 
-#: includes/admin/class-wc-payments-admin.php:440
-#: includes/admin/class-wc-payments-admin.php:591
+#: includes/admin/class-wc-payments-admin.php:430
+#: includes/admin/class-wc-payments-admin.php:581
 #: dist/chunks/wcpay-money-movement.js:1 dist/index.js:2
 msgid "Challenge dispute"
 msgstr "Geschil aanvechten"
@@ -5262,24 +5296,24 @@ msgstr "Geschil aanvechten"
 msgid "credit"
 msgstr "creditcard"
 
-#: includes/class-wc-payments-utils.php:1311 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1344 dist/index.js:2 dist/order.js:1
 msgid "Incorrect account details"
 msgstr "Onjuiste accountgegevens"
 
-#: includes/class-wc-payments-utils.php:1313 dist/index.js:2 dist/order.js:1
+#: includes/class-wc-payments-utils.php:1346 dist/index.js:2 dist/order.js:1
 msgid "Insufficient funds"
 msgstr "Onvoldoende gelden"
 
-#: includes/class-wc-payment-gateway-wcpay.php:417
+#: includes/class-wc-payment-gateway-wcpay.php:638
 msgid "Simulate transactions using test card numbers."
 msgstr "Transacties simuleren met test kaart nummers."
 
-#: includes/class-wc-payment-gateway-wcpay.php:4128
-#: includes/class-wc-payments-order-service.php:1842
+#: includes/class-wc-payment-gateway-wcpay.php:4489
+#: includes/class-wc-payments-order-service.php:2363
 msgid "Canceling authorization <strong>failed</strong> to complete."
 msgstr "Het annuleren van de autorisatie <strong>is niet</strong> afgerond."
 
 #. translators: %1: transaction ID of the payment, %2: transaction details URL
-#: includes/class-wc-payments-order-service.php:2334
+#: includes/class-wc-payments-order-service.php:2861
 msgid "Payment authorization was successfully <strong>cancelled</strong> (<a>%1$s</a>)."
 msgstr "Betalingsautorisatie is met succes <strong>geannuleerd</strong> (<a>%1$s</a>)."

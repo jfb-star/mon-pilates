@@ -1,15 +1,277 @@
-# Translation of Plugins - Limit Login Attempts Security – Brute Force Protection, 2FA, Firewall &amp; Login Security - Stable (latest release) in Dutch
-# This file is distributed under the same license as the Plugins - Limit Login Attempts Security – Brute Force Protection, 2FA, Firewall &amp; Login Security - Stable (latest release) package.
+# Translation of Plugins - Limit Login Attempts Security &#8211; Login Security, 2FA, Firewall, Brute Force Prevention - Stable (latest release) in Dutch
+# This file is distributed under the same license as the Plugins - Limit Login Attempts Security &#8211; Login Security, 2FA, Firewall, Brute Force Prevention - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-09-24 21:25:00+0000\n"
+"PO-Revision-Date: 2026-11-30 15:01:25+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: GlotPress/4.1.0\n"
 "Language: nl\n"
-"Project-Id-Version: Plugins - Limit Login Attempts Security – Brute Force Protection, 2FA, Firewall &amp; Login Security - Stable (latest release)\n"
+"Project-Id-Version: Plugins - Limit Login Attempts Security &#8211; Login Security, 2FA, Firewall, Brute Force Prevention - Stable (latest release)\n"
+
+#. translators: %d: trial length in days.
+#: core/TrialStartPopup.php:100
+msgid "Try Premium Free for %d Days"
+msgstr "Premium Free voor %d dagen proberen"
+
+#: core/LimitLoginAttempts.php:1547
+msgid "Try Premium Free"
+msgstr "Premium Free proberen"
+
+#: core/PremiumPlansPresenter.php:31 core/PremiumPlansPresenter.php:42
+msgid "Save 75%"
+msgstr "Bespaar 75%"
+
+#: core/PremiumPlansPresenter.php:30 core/PremiumPlansPresenter.php:41
+msgid "Multi-year billing"
+msgstr "Meerjarige facturering"
+
+#: core/LocalLogsPresenter.php:107
+msgid "A username in this list does not also cover that account's email. To cover both, add the username and the email on separate lines. Each line is checked on its own, which avoids extra database lookups during attacks, works better with other plugins, and keeps the result predictable."
+msgstr "Een gebruikersnaam in deze lijst geldt niet ook voor het e-mailadres van dat account. Om beide te dekken, voeg je de gebruikersnaam en het e-mailadres op aparte regels toe. Elke regel wordt apart gecontroleerd, wat extra database-opzoekingen tijdens aanvallen voorkomt, beter werkt met andere plugins en het resultaat voorspelbaar houdt."
+
+#: views/tab-extensions.php:95
+msgid "Info"
+msgstr "Info"
+
+#: views/tab-extensions.php:51
+msgid "Discover more plugins developed or handpicked by our team. From security enhancements to other useful tools, these are solutions we trust and recommend to make your WordPress experience even better."
+msgstr "Ontdek meer plugins die door ons team zijn ontwikkeld of zorgvuldig zijn uitgekozen. Van beveiligingsverbeteringen tot andere handige tools: dit zijn oplossingen die we vertrouwen en aanbevelen om je WordPress ervaring nog beter te maken."
+
+#: resources/extensions-list.php:18
+msgid "Turns off the WordPress AI connectors for security. Works instantly with no settings — AI is fully disabled for every user role."
+msgstr "Hiermee schakel je de WordPress AI connectoren uit om veiligheidsredenen. Werkt meteen, zonder dat je enige instelling hoeft te doen - AI is volledig uitgeschakeld voor elke gebruikersrol."
+
+#: core/Ajax.php:1490 core/Ajax.php:1497
+msgid "Could not remove the existing extension files. Remove them manually, then try again."
+msgstr "De bestaande extensiebestanden konden niet worden verwijderd. Verwijder ze handmatig en probeer het daarna opnieuw."
+
+#: core/Ajax.php:1468
+msgid "The extension could not be installed. Please try again later."
+msgstr "De extensie kon niet worden geïnstalleerd. Probeer het later nog eens."
+
+#: core/Ajax.php:1442
+msgid "Could not connect to the WordPress.org plugin directory. Please try again later."
+msgstr "Er kon geen koppeling worden gemaakt met de plugin directory van WordPress.org. Probeer het later nog eens."
+
+#: core/Ajax.php:1415
+msgid "Plugin installation is disabled on this site."
+msgstr "Plugin installatie is uitgeschakeld voor deze site."
+
+#: core/Ajax.php:1409
+msgid "You do not have permission to install plugins."
+msgstr "Je hebt geen toestemming om plugins te installeren."
+
+#: core/Ajax.php:1385
+msgid "You do not have permission to activate plugins."
+msgstr "Je hebt geen toestemming om plugins te activeren."
+
+#: core/Ajax.php:1374
+msgid "The installed files do not match the WordPress.org extension. Remove them manually, then try again."
+msgstr "De geïnstalleerde bestanden komen niet overeen met de extensie van WordPress.org. Verwijder ze handmatig en probeer het daarna nog eens."
+
+#: core/Ajax.php:1337 core/Ajax.php:1345
+msgid "Unknown extension."
+msgstr "Onbekende extensie."
+
+#: core/Ajax.php:1318
+msgid "Invalid request."
+msgstr "Ongeldige aanvraag."
+
+#: core/AdminUiController.php:167 views/options-page.php:322
+#: views/tab-extensions.php:45
+msgid "Extensions"
+msgstr "Extensies"
+
+#: core/AdminUiController.php:60
+msgid "Installing..."
+msgstr "Aan het installeren..."
+
+#: views/onboarding-complete-toast.php:21
+msgid "Dismiss"
+msgstr "Negeren"
+
+#: core/OnboardingPopupPresenter.php:101
+msgid "Could not save notification settings. Please try again."
+msgstr "Melding instellingen konden niet worden opgeslagen. Probeer het opnieuw."
+
+#: core/OnboardingPopupPresenter.php:100
+msgid "Could not finish onboarding. Please try again."
+msgstr "Onboarding kon niet worden afgerond. Probeer het opnieuw."
+
+#: core/OnboardingPopupPresenter.php:91
+msgid "Continue with Basic Protection"
+msgstr "Doorgaan met basisbescherming"
+
+#. translators: %d: trial length in days.
+#: core/OnboardingPopupPresenter.php:88 core/TrialStartPopup.php:108
+msgid "After %d days, your site continues with free protection unless you choose to upgrade."
+msgstr "Na %d dagen ga je locatie door met gratis bescherming, tenzij je kiest om te upgraden."
+
+#: core/OnboardingPopupPresenter.php:85 core/TrialStartPopup.php:105
+msgid "Get Free Premium Protection"
+msgstr "Gratis Premium bescherming verkrijgen"
+
+#: core/OnboardingPopupPresenter.php:84 core/TrialStartPopup.php:104
+msgid "I agree to share my email and website domain with Limit Login Attempts Reloaded to activate cloud protection."
+msgstr "Ik ga akkoord met het delen van mijn e-mail en site domein met beperken Login Attempts Reloaded om cloud bescherming te activeren."
+
+#. translators: %d: trial length in days.
+#: core/OnboardingPopupPresenter.php:79
+msgid "Enjoy %d days of advanced cloud protection, including Login Firewall, Country Blocking, detailed login logs, and more."
+msgstr "Geniet van %d dagen geavanceerde cloud bescherming, waaronder Login Firewall, landblokkade, gedetailleerde login logs en meer."
+
+#: core/OnboardingPopupPresenter.php:76
+msgid "No commitment. No credit card required."
+msgstr "Geen verplichtingen. Geen creditcard vereist."
+
+#: core/OnboardingPopupPresenter.php:75
+msgid "Experience Premium Protection for Free"
+msgstr "Premium bescherming gratis ervaren"
+
+#: core/OnboardingPopupPresenter.php:66
+msgid "Let's get your site protected!"
+msgstr "Laten we je locatie beschermen!"
+
+#: core/OnboardingPopupPresenter.php:65
+msgid "Great choice! You're joining millions of WordPress sites that rely on Limit Login Attempts Reloaded to protect against brute-force attacks."
+msgstr "Goede keuze! Je voeg je toe aan miljoenen WordPress sites die vertrouwen op beperken Login Attempts Reloaded voor bescherming tegen brute-force aanvallen."
+
+#: core/dashboard/DashboardRiskRenderer.php:504
+msgid "You're All Set! Congratulations! You've completed the setup, and your site is now protected against brute-force attacks. You're ready to go!"
+msgstr "Je bent klaar! Gefeliciteerd! Je hebt de setup afgerond en je locatie is nu beschermd tegen brute-force aanvallen. Je bent klaar om te gaan!"
+
+#: core/dashboard/DashboardRiskRenderer.php:502
+msgid "You're All Set! Congratulations! Your free trial is now active, and your site is protected by our global threat intelligence network. You're ready to go!"
+msgstr "Je bent klaar! Gefeliciteerd! Je proefperiode is nu actief en je locatie is beschermd door ons globale netwerk voor dreigingsinformatie. Je bent klaar om te gaan!"
+
+#: core/AdminUiController.php:62
+msgid "Network error"
+msgstr "Netwerkfout"
+
+#: core/CloudApp.php:155
+msgid "The Setup Code points to a destination this site cannot contact. Setup codes are issued by your app provider and always point to a public HTTPS address."
+msgstr "De Setup Code verwijst naar een bestemming die deze locatie niet kan bereiken. Setup codes worden uitgegeven door je app provider en verwijzen altijd naar een openbaar HTTPS adres."
+
+#: core/mfa-flow/MfaFlowLoginHandler.php:182
+msgid "<strong>ERROR</strong>: Two-factor verification is required for this account and cannot be completed over XML-RPC."
+msgstr "<strong>FOUT</strong>: tweefactor-verificatie is vereist voor dit account en kan niet worden afgerond via XML RPC."
+
+#: core/mfa-flow/MfaFlowLoginHandler.php:106
+msgid "<strong>ERROR</strong>: Two-factor verification is required for this account and could not be completed. Please try again."
+msgstr "<strong>FOUT</strong>: tweefactor-verificatie is vereist voor dit account en kon niet worden afgerond. Probeer het opnieuw."
+
+#. translators: %s: current PHP version, e.g. 8.2.29
+#: core/AdminNoticesController.php:176
+msgid "Warning! Your server reports PHP %s, which is below the upstream release that fixes critical PHP vulnerabilities (remote code execution). This is a server-level PHP issue, not a WordPress or plugin vulnerability. The check only sees the version number PHP reports. Hosting providers and Linux distributions often install that fix without changing the number, so this notice can appear on an already patched server. If your host has been applying PHP security updates, dismiss this notice. Do not open a support ticket because of the version number alone. Contact your host only if you know PHP security updates are not installed."
+msgstr "Waarschuwing! Je server rapporteert PHP %s, wat lager is dan de upstream release die kritieke PHP kwetsbaarheden (remote code execution) oplost. Dit is een server-niveau PHP probleem, geen WordPress of plugin kwetsbaarheid. De controle ziet alleen het versienummer dat PHP rapporteert. Hostingproviders en Linux distributies installeren die oplossing vaak zonder het nummer te wijzigen, dus dit bericht kan verschijnen op een al gepatchte server. Als je host PHP security updates heeft toegepast, negeer dit bericht. Open geen ondersteuning ticket alleen vanwege het versienummer. Neem alleen contact op met je host als je weet dat PHP security updates niet zijn geïnstalleerd."
+
+#: core/AdminNoticesController.php:59
+msgid "Two-factor authentication is enabled, but the MFA API endpoint (LLA_MFA_API_BASE_URL) is missing or not an absolute http(s) URL. Logins for 2FA-protected accounts will be refused until this is fixed."
+msgstr "Tweefactor-authenticatie is ingeschakeld, maar het MFA API endpoint (LLA_MFA_API_BASE_URL) ontbreekt of is geen absolute HTTP(s) URL. Logins voor 2FA gebeschermde accounts worden geweigerd totdat dit is opgelost."
+
+#. translators: %d: trial length in days.
+#: views/tab-premium.php:84
+msgid "You are currently using the %d day free trial, which provides access to the premium cloud app on a limited basis. To prevent interruption, upgrade to one of our paid plans below."
+msgstr "Je gebruikt nu de %d dagen proefperiode, die beperkte toegang biedt tot de Premium cloud app. Om onderbreking te voorkomen, upgrade naar een van onze betaalde abonnementen hieronder."
+
+#: views/tab-premium.php:45
+msgid "Limit Login Attempts Reloaded <strong>Free Trial</strong>"
+msgstr "Beperken Login Attempts Reloaded <strong>Gratis proefperiode</strong>"
+
+#: views/tab-logs-custom.php:29
+msgid "Your %d day free trial has exhausted its requests, which is required to operate the Login Firewall."
+msgstr "Je %d dagen proefperiode heeft zijn aanvragen opgebruikt, wat vereist is om de Login Firewall te laten werken."
+
+#. translators: 1: trial label, 2: requests used, 3: monthly quota, 4: upgrade
+#. URL, 5: plan price
+#: views/options-page.php:102
+msgid "%1$s: %2$s of %3$s requests used this month. <a href=\"%4$s\" class=\"link__style_color_inherit\" target=\"_blank\">Upgrade to Personal for $%5$s/mo for 50k requests.</a>"
+msgstr "%1$s: %2$s van %3$s aanvragen deze maand gebruikt. <a href=\"%4$s\" class=\"link__style_color_inherit\" target=\"_blank\">Naar Personal upgraden voor $%5$s/mnd voor 50k aanvragen.</a>"
+
+#. translators: 1: trial label, 2: requests used, 3: monthly quota
+#: views/options-page.php:79
+msgid "%1$s: %2$s of %3$s requests used - cloud protection pauses at %3$s."
+msgstr "%1$s: %2$s van %3$s aanvragen gebruikt - Cloud bescherming pauzeert bij %3$s."
+
+#: core/AdminUiController.php:61 resources/compare-plans-data.php:49
+#: views/tab-extensions.php:103
+msgid "Active"
+msgstr "Actief"
+
+#: core/TrialStartPopup.php:111
+msgid "Close"
+msgstr "Sluiten"
+
+#: core/TrialLanding.php:293
+msgid "The link you're using to activate your trial period is invalid or has expired. You can still start the trial manually: copy the setup code from the email and enter it in Settings → App → Setup Code."
+msgstr "De link die je gebruikt om je proefperiode te activeren is ongeldig of verlopen. Je kunt de proefperiode nog steeds handmatig starten: kopieer de setup code uit de e-mail en voer deze in onder Instellingen → App → Setup Code."
+
+#: core/OnboardingPopupPresenter.php:68 core/OnboardingPopupPresenter.php:82
+msgid "Your Email"
+msgstr "Je e-mail"
+
+#: core/MicroCloudModalPresenter.php:78
+msgid "Try again"
+msgstr "Opnieuw proberen"
+
+#: core/MicroCloudModalPresenter.php:77
+msgid "Great!"
+msgstr "Geweldig!"
+
+#: core/MicroCloudModalPresenter.php:76
+msgid "Your free trial has been activated!"
+msgstr "Je proefperiode is geactiveerd!"
+
+#: core/MicroCloudModalPresenter.php:74
+msgid "Activating your free trial…"
+msgstr "Je gratis proefperiode activeren…"
+
+#: core/MicroCloudModalPresenter.php:73
+msgid "How To Activate Your Free Trial"
+msgstr "Hoe je gratis proefperiode te activeren"
+
+#. translators: %d: trial length in days.
+#: core/MicroCloudModalPresenter.php:70
+msgid "When your %d day free trial ends, the app automatically reverts to the free version. You may upgrade to one of our premium plans at any time to keep cloud protection."
+msgstr "Wanneer je %d dagen proefperiode eindigt, keert de app automatisch terug naar de gratis versie. Je kunt op elk moment upgraden naar een van onze Premium abonnementen om cloud bescherming te behouden."
+
+#: core/MicroCloudModalPresenter.php:67
+msgid "Unlock full access to our premium features including our login firewall, IP Intelligence, and performance optimizer. No credit card required."
+msgstr "Ontgrendel volledige toegang tot onze Premium functies, waaronder onze login firewall, IP Intelligence en prestatieoptimalisator. Geen creditcard vereist."
+
+#. translators: %d: trial length in days.
+#: core/MicroCloudModalPresenter.php:64
+msgid "Start your %d day free trial"
+msgstr "Start je %d dag gratis proefperiode"
+
+#: core/dashboard/DashboardRiskRenderer.php:453
+msgid "Stop brute force attacks before they reach your database with one of the strongest login protection systems for WordPress"
+msgstr "Stop brute force-aanvallen voordat ze je database bereiken met een van de sterkste loginbeschermingssystemen voor WordPress"
+
+#: core/dashboard/DashboardRiskRenderer.php:452
+msgid "Unlock advanced security features including Cloud Protection, Block by Country, Login Firewall, and Successful Login Logs"
+msgstr "Ontgrendel geavanceerde beveiligingsfuncties, waaronder Cloud Protection, Blokkeren per Land, Login Firewall en Successful Login Logs"
+
+#: core/dashboard/DashboardRiskRenderer.php:451
+msgid "No credit card required. Automatically revert to the free version when the trial is complete."
+msgstr "Geen creditcard vereist. Terugkeren automatisch naar de gratis versie wanneer de proefperiode is afgerond."
+
+#. translators: %d: trial length in days.
+#: core/dashboard/DashboardRiskRenderer.php:447
+msgid "Experience Premium Free for %d Days"
+msgstr "Premium gratis ervaren voor %d dagen"
+
+#: core/dashboard/DashboardRiskRenderer.php:177
+msgid "Based on your level of brute force activity, we recommend <a href=\"%1$s\" class=\"llar_orange llar-trial-start-cta\">starting a free %2$d day trial</a> to access features to reduce failed logins and improve site performance."
+msgstr "Op basis van je niveau van brute force activiteit, raden we aan om een gratis <a href=\"%1$s\" class=\"llar_orange llar-trial-start-cta\">%2$d dag proefperiode te starten</a> om toegang te krijgen tot functies om mislukte logins te verminderen en locatie prestaties te verbeteren."
+
+#: core/dashboard/DashboardRiskRenderer.php:134
+#: core/LimitLoginAttempts.php:1556
+msgid "Free Trial"
+msgstr "Gratis proefversie"
 
 #: views/tab-debug.php:98 views/tab-debug.php:110
 msgid "Compatible in Cloud mode only"
@@ -65,7 +327,7 @@ msgid "Limit Login Attempts Reloaded:"
 msgstr "Limit Login Attempts Reloaded:"
 
 #. translators: 1: site domain, 2: IP address
-#: core/LockoutNotificationService.php:113
+#: core/LockoutNotificationService.php:118
 msgid "%1$s - Login blocked from %2$s"
 msgstr "%1$s - Login geblokkeerd vanaf %2$s"
 
@@ -140,18 +402,20 @@ msgid "Limit Login Attempts Reloaded temporarily blocked this IP after unsuccess
 msgstr "Limit Login Attempts Reloaded heeft dit IP tijdelijk geblokkeerd na mislukte loginpogingen."
 
 #: views/tab-premium.php:67
-msgid "Upgrade to Personal – $1.25/mo"
-msgstr "Upgraden naar personal - $1.25/mnd"
+msgid "Upgrade to Personal – $%s/mo"
+msgstr "Upgrade naar Personal – $%s/mnd"
 
-#. translators: 1: requests used, 2: monthly quota, 3: upgrade URL
-#: views/options-page.php:165
-msgid "Micro Cloud: %1$s of %2$s requests used this month. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Upgrade to Personal for $1.25/mo for 50k requests.</a>"
-msgstr "Micro cloud: %1$s van %2$s aanvragen gebruikt deze maand. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Upgraden naar personal voor $1.25/mnd voor 50k aanvragen.</a>"
+#. translators: 1: requests used, 2: monthly quota, 3: upgrade URL, 4: plan
+#. price
+#: views/options-page.php:167
+msgid "Micro Cloud: %1$s of %2$s requests used this month. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Upgrade to Personal for $%4$s/mo for 50k requests.</a>"
+msgstr "Micro Cloud: %1$s van %2$s aanvragen deze maand gebruikt. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Naar Personal upgraden voor $%4$s/mnd voor 50k aanvragen.</a>"
 
-#. translators: 1: requests used, 2: monthly quota, 3: upgrade URL
-#: views/options-page.php:123
-msgid "Micro Cloud: %1$s of %2$s requests used - cloud protection pauses at %2$s. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Keep it running for $1.25/mo →</a>"
-msgstr "Micro cloud: %1$s van %2$s aanvragen gebruikt - Cloudbescherming pauzeert bij %2$s. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Uitgevoerd houden voor $1.25/mnd →</a>"
+#. translators: 1: requests used, 2: monthly quota, 3: upgrade URL, 4: plan
+#. price
+#: views/options-page.php:124
+msgid "Micro Cloud: %1$s of %2$s requests used - cloud protection pauses at %2$s. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Keep it running for $%4$s/mo →</a>"
+msgstr "Micro cloud: %1$s van %2$s aanvragen gebruikt - cloud bescherming pauzeert bij %2$s. <a href=\"%3$s\" class=\"link__style_color_inherit\" target=\"_blank\">Laat het uitgevoerd worden voor $%4$s/mnd →</a>"
 
 #: core/PremiumPlansPresenter.php:46
 msgid "Block whole countries and 500,000 known attackers automatically."
@@ -177,14 +441,6 @@ msgstr "Voor sites waar een inbraak een kopzorg is, geen zakelijk verlies."
 msgid "Personal blogs, portfolios, and side projects."
 msgstr "Persoonlijke blogs, portfolios en bijprojecten."
 
-#: core/PremiumPlansPresenter.php:31 core/PremiumPlansPresenter.php:42
-msgid "Save 50%"
-msgstr "Bespaar 50%"
-
-#: core/PremiumPlansPresenter.php:30 core/PremiumPlansPresenter.php:41
-msgid "Billed Annually"
-msgstr "Jaarlijks gefactureerd"
-
 #. translators: %s: username
 #: core/LockoutEmailPresenter.php:106
 msgid "Username attempted: <strong>%s</strong>"
@@ -195,11 +451,11 @@ msgid "50k requests per month"
 msgstr "50k aanvragen per maand"
 
 #. translators: %s: comma-separated list of missing config fields.
-#: core/CloudApp.php:409
+#: core/CloudApp.php:403
 msgid "The Cloud App configuration is incomplete (missing field(s): %s). Please re-enter your Setup Code on the Settings tab to re-import the app configuration."
 msgstr "De cloud app configuratie is onvolledig (ontbrekende veld(en): %s). Voer je setup code opnieuw in op de instellingen tab om de app configuratie opnieuw te importeren."
 
-#: core/CloudApp.php:246
+#: core/CloudApp.php:248
 msgid "The settings could not be saved due to an error on this site. Possible causes include a corrupted database or a PHP error. Please check the error logs, verify the database integrity, fix any issues found, and then try again."
 msgstr "De instellingen konden niet worden opgeslagen door een fout op deze site. Mogelijke oorzaken zijn een beschadigde database of een PHP fout. Controleer de foutlogs, verifieer de database integriteit, los eventuele problemen op en probeer het opnieuw."
 
@@ -339,7 +595,7 @@ msgstr "van Limit Login Attempts Security voor"
 msgid "Hello"
 msgstr "Hallo"
 
-#: core/AdminUiController.php:826
+#: core/AdminUiController.php:857
 msgid "Please enter a valid admin notification email."
 msgstr "Voer een geldig beheer melding e-mail in."
 
@@ -362,15 +618,15 @@ msgstr "Login beveiligingsoverzicht - %s"
 msgid "Login Security Summary - %1$s to %2$s"
 msgstr "Login beveiligingsoverzicht - %1$s tot %2$s"
 
-#: core/mfa/MfaEndpoint.php:247
+#: core/mfa/MfaEndpoint.php:257
 msgid "Click to continue"
 msgstr "Klik om door te gaan"
 
-#: core/mfa/MfaEndpoint.php:243
+#: core/mfa/MfaEndpoint.php:253
 msgid "This will disable 2FA on your website for one hour."
 msgstr "Dit schakelt 2FA uit op je site voor één uur."
 
-#: core/AdminNoticesController.php:162 views/admin-dashboard-widgets.php:43
+#: core/AdminNoticesController.php:168 views/admin-dashboard-widgets.php:43
 msgid "⚠️ Action required: Your existing 2FA recovery links are no longer valid. On the <a href=\"%s\">2FA settings page</a>, turn 2FA off and then back on, then follow the prompts to download the new recovery links."
 msgstr "⚠️ Vereist actie: Je bestaande 2FA herstel links zijn niet langer geldig. Klik op de <a href=\"%s\">2FA-instellingen pagina</a> , schakel 2FA uit en vervolgens weer in, volg vervolgens de aanwijzingen om de nieuwe herstel links te downloaden."
 
@@ -382,7 +638,7 @@ msgstr "Op basis van je niveau van brute force activiteit, bevelen we <a href=\"
 msgid "Your site is currently at a low risk for brute force activity."
 msgstr "Je site loopt momenteel een laag risico op brute force activiteit."
 
-#: core/integrations/WooCommerceIntegration.php:244
+#: core/integrations/WooCommerceIntegration.php:278
 #: core/RegistrationLimiter.php:105
 msgid "Registration is currently disabled."
 msgstr "Registreren is momenteel niet mogelijk."
@@ -392,20 +648,20 @@ msgid "Your site has experienced %d+ failed login attempts in the past 24 hours.
 msgstr "Je site heeft de afgelopen 24 uur %d+ mislukte loginpogingen gehad."
 
 #. translators: %s: technical error reason.
-#: core/CloudApp.php:434
+#: core/CloudApp.php:427
 msgid "Reason: %s"
 msgstr "Reden: %s"
 
 #. translators: %d: HTTP response code.
-#: core/CloudApp.php:426
+#: core/CloudApp.php:419
 msgid "Code: %d"
 msgstr "Code: %d"
 
-#: core/AdminNoticesController.php:103
+#: core/AdminNoticesController.php:109
 msgid "View details"
 msgstr "Details bekijken"
 
-#: core/AdminNoticesController.php:61
+#: core/AdminNoticesController.php:67
 msgid "These plugins register additional callbacks on the authenticate filter and may affect LLAR login protection."
 msgstr "Deze plugins registreren extra callbacks op het authenticate-filter en kunnen de LLAR loginbeveiliging beïnvloeden."
 
@@ -672,51 +928,51 @@ msgstr "2FA kan niet worden ingeschakeld: WordPress salt (AUTH_SALT of NONCE_SAL
 msgid "SSL/HTTPS is required for 2FA functionality. Please enable SSL on your site."
 msgstr "SSL/HTTPS is vereist voor 2FA functionaliteit. Schakel SSL in op je site."
 
-#: core/mfa/MfaManager.php:500
+#: core/mfa/MfaManager.php:506
 msgid "Multi-factor authentication has been temporarily disabled."
 msgstr "Multi-factor authenticatie is tijdelijk uitgeschakeld."
 
-#: core/mfa/MfaManager.php:464
+#: core/mfa/MfaManager.php:470
 msgid "Failed to generate PDF content: "
 msgstr "PDF inhoud kon niet worden gegenereerd: "
 
-#: core/mfa/MfaManager.php:422
+#: core/mfa/MfaManager.php:428
 msgid "Failed to hash rescue codes. Please try again."
 msgstr "Het is niet gelukt om reddingscodes te hashen. Probeer het opnieuw."
 
-#: core/mfa/MfaManager.php:415 views/tab-mfa.php:341
+#: core/mfa/MfaManager.php:421 views/tab-mfa.php:341
 msgid "Failed to generate rescue codes. Please try again."
 msgstr "Het genereren van reddingscodes is mislukt. Probeer het opnieuw."
 
-#: core/mfa/MfaManager.php:411
+#: core/mfa/MfaManager.php:417
 msgid "Failed to generate codes: "
 msgstr "Het genereren van codes is mislukt: "
 
-#: core/mfa/MfaManager.php:391
+#: core/mfa/MfaManager.php:397
 msgid "Too many generations. Please try again in a minute."
 msgstr "Te veel generaties. Probeer het zo nog eens."
 
-#: core/mfa/MfaManager.php:382
+#: core/mfa/MfaManager.php:388
 msgid "Security check failed. Please refresh the page and try again."
 msgstr "Beveiligingscontrole mislukt. De pagina verversen en opnieuw proberen."
 
-#: core/mfa/MfaManager.php:379
+#: core/mfa/MfaManager.php:385
 msgid "Insufficient permissions"
 msgstr "Onvoldoende machtigingen"
 
-#: core/mfa/MfaManager.php:305
+#: core/mfa/MfaManager.php:311
 msgid "2FA Unavailable"
 msgstr "2FA niet beschikbaar"
 
-#: core/mfa/MfaManager.php:299
+#: core/mfa/MfaManager.php:305
 msgid "You do not have sufficient permissions to access this page."
 msgstr "Je hebt niet voldoende rechten om deze pagina te bezoeken."
 
-#: core/mfa/MfaBackupCodes.php:270
+#: core/mfa/MfaBackupCodes.php:271
 msgid "Invalid file path for PDF template."
 msgstr "Ongeldig bestandspad voor PDF template."
 
-#: core/mfa/MfaBackupCodes.php:249 core/mfa/MfaManager.php:436
+#: core/mfa/MfaBackupCodes.php:249 core/mfa/MfaManager.php:442
 msgid "Encryption unavailable. OpenSSL is required for rescue links."
 msgstr "Encryptie niet beschikbaar. OpenSSL is vereist voor reddingslinks."
 
@@ -730,7 +986,7 @@ msgstr "Verifieer je login"
 msgid "External app (LLAR MFA API)"
 msgstr "Externe app (LLAR MFA API)"
 
-#: core/AdminUiController.php:122 views/options-page.php:288
+#: core/AdminUiController.php:139 views/options-page.php:296
 #: views/tab-debug.php:79
 msgid "2FA"
 msgstr "2FA"
@@ -743,11 +999,11 @@ msgstr "Voordat je 2FA/MFA inschakelt, raden wij je ten zeerste aan ervoor te zo
 msgid "Your site is not using HTTPS. Enabling HTTPS is recommended for better security."
 msgstr "Je site gebruikt geen HTTPS. Het inschakelen van HTTPS wordt aanbevolen voor een betere beveiliging."
 
-#: core/CloudApp.php:445
+#: core/CloudApp.php:438
 msgid "Click here to refresh the page"
 msgstr "Klik hier om de pagina te verversen"
 
-#: core/CloudApp.php:439
+#: core/CloudApp.php:432
 msgid "Oops, it looks like the site is having a temporary network issue."
 msgstr "Het lijkt erop dat de site een tijdelijk netwerkprobleem heeft."
 
@@ -791,55 +1047,14 @@ msgstr "Onze missie"
 msgid "When submitting a support ticket, please include the contents of the window shown above."
 msgstr "Vermeld bij het indienen van een ondersteuning ticket de inhoud van het bovenstaande venster."
 
-#: views/options-page.php:262
+#: views/options-page.php:270
 msgid "Customer ID:"
 msgstr "Klant ID:"
 
 #. translators: %1$s: opening link tag, %2$s: closing link tag
-#: core/OnboardingPopupPresenter.php:117
+#: core/OnboardingPopupPresenter.php:94
 msgid "We'll send you instructions via email to complete setup. You may opt-out of this program at any time. You accept our %1$s terms of service %2$s by participating in this program."
 msgstr "We sturen je instructies per e-mail om de setup te voltooien. Je kunt je op elk moment afmelden voor dit programma. Je accepteert onze %1$s dienstvoorwaarden %2$s door deel te nemen aan dit programma."
-
-#: core/OnboardingPopupPresenter.php:77
-msgid "Powerful login security from just $0.10/day - built for sites of all sizes"
-msgstr "Krachtige beveiliging voor login vanaf slechts $0,10/dag - gemaakt voor sites van alle groottes"
-
-#: core/OnboardingPopupPresenter.php:76
-msgid "Country & IP controls for greater control"
-msgstr "Land- & IP-controles voor meer controle"
-
-#: core/OnboardingPopupPresenter.php:75
-msgid "Real-time threat updates powered by our global network"
-msgstr "Realtime bedreigingsupdates Aangedreven door ons globale netwerk"
-
-#: core/OnboardingPopupPresenter.php:74
-msgid "97% of brute force attacks blocked before they begin"
-msgstr "97% van de brute kracht aanvallen blok voordat ze beginnen"
-
-#: core/OnboardingPopupPresenter.php:73
-msgid "Cloud-based login protection with dynamic IP blocklists"
-msgstr "Cloudgebaseerde bescherming tegen login met dynamische IP-blokkeringslijsten"
-
-#. translators: %1$s: opening span tag, %2$s: closing span tag
-#: core/OnboardingPopupPresenter.php:68
-msgid "With Premium, your site becomes part of a powerful, real-time threat intelligence network built on the data of %1$s over 80,000 WordPress sites. %2$s That means you're not just blocking attackers after they strike — you're %1$s preventing them from making legitimate login attempts. %2$s"
-msgstr "Met Premium wordt je site onderdeel van een krachtig, realtime bedreigingsinformatienetwerk dat is gebaseerd op de gegevens van %1$s meer dan 80.000 WordPress sites. %2$s Dat betekent dat je aanvallers niet alleen blokkeert nadat ze hebben toegeslagen - je voorkomt %1$s dat ze legitieme pogingen doen om in te loggen. %2$s"
-
-#: core/OnboardingPopupPresenter.php:65
-msgid "Not using Premium yet?"
-msgstr "Gebruik je nog geen Premium?"
-
-#: core/OnboardingPopupPresenter.php:64
-msgid "The Setup Code can be found in your email confirmation."
-msgstr "De setup code staat in de bevestiging van je e-mail."
-
-#: core/OnboardingPopupPresenter.php:61
-msgid "Already using Premium? Add your Setup Code"
-msgstr "Gebruik je al Premium? Voeg je setup code toe"
-
-#: core/OnboardingPopupPresenter.php:60
-msgid "Before you start using the plugin, please complete onboarding (It only takes a minute)."
-msgstr "Voordat je de plugin gaat gebruiken, moet je de onboarding voltooien (dit duurt maar een minuutje)."
 
 #: views/tab-settings.php:662
 msgid "Custom Login Error Message"
@@ -861,7 +1076,7 @@ msgstr "Limit Login Attempts Reloaded Cloud App"
 msgid "To block all countries but your own add your country as Allow Only rule"
 msgstr "Om alle landen te blokkeren behalve je eigen land voeg je land toe als alleen toestaan regel"
 
-#: views/options-page.php:252
+#: views/options-page.php:260
 msgid "Account Login"
 msgstr "Account login"
 
@@ -894,20 +1109,20 @@ msgstr "Cloud app (Premium versie)"
 msgid "Local (Free version)"
 msgstr "Lokaal (gratis versie)"
 
-#: core/dashboard/DashboardRiskRenderer.php:429
+#: core/dashboard/DashboardRiskRenderer.php:427
 msgid "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">Upgrade to our premium</a> version for advanced protection."
 msgstr "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">Upgrade naar onze premium</a> versie voor geavanceerde bescherming."
 
-#: core/dashboard/DashboardRiskRenderer.php:365
+#: core/dashboard/DashboardRiskRenderer.php:363
 msgid "Deny/Allow countries"
 msgstr "Landen weigeren/toestaan"
 
-#: core/dashboard/DashboardRiskRenderer.php:391
-#: core/dashboard/DashboardRiskRenderer.php:402
+#: core/dashboard/DashboardRiskRenderer.php:389
+#: core/dashboard/DashboardRiskRenderer.php:400
 msgid "Check when done."
 msgstr "Controleer wanneer je klaar bent."
 
-#: core/dashboard/DashboardRiskRenderer.php:379
+#: core/dashboard/DashboardRiskRenderer.php:377
 msgid "Enable Email Notifications"
 msgstr "Inschakelen e-mailmeldingen"
 
@@ -967,51 +1182,51 @@ msgstr "Azië"
 msgid "Ensure the security and integrity of your website by logging your successful logins."
 msgstr "Zorg voor de beveiliging en integriteit van je site door je succesvolle logins te loggen."
 
-#: core/Ajax.php:708
+#: core/Ajax.php:744
 msgid "Connection Type: "
 msgstr "Verbindingstype: "
 
-#: core/Ajax.php:701
+#: core/Ajax.php:737
 msgid "Internet Provider: "
 msgstr "Internetprovider: "
 
-#: core/Ajax.php:671
+#: core/Ajax.php:707
 msgid "Timezone: "
 msgstr "Tijdzone: "
 
-#: core/Ajax.php:651
+#: core/Ajax.php:687
 msgid "Latitude, Longitude: "
 msgstr "Breedtegraad, lengtegraad: "
 
-#: core/Ajax.php:645
+#: core/Ajax.php:681
 msgid "Zipcode: "
 msgstr "Postcode: "
 
-#: core/Ajax.php:639
+#: core/Ajax.php:675
 msgid "City: "
 msgstr "Stad: "
 
-#: core/Ajax.php:633
+#: core/Ajax.php:669
 msgid "District: "
 msgstr "District "
 
-#: core/Ajax.php:627
+#: core/Ajax.php:663
 msgid "State/Province: "
 msgstr "Staat/provincie: "
 
-#: core/Ajax.php:621
+#: core/Ajax.php:657
 msgid "Country: "
 msgstr "Land: "
 
-#: core/Ajax.php:611
+#: core/Ajax.php:647
 msgid "Continent: "
 msgstr "Continent: "
 
-#: core/Ajax.php:599
+#: core/Ajax.php:635
 msgid "Login details could not be populated due to insufficient cloud resources.<br>Please <a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">upgrade to Premium</a> to access this data."
 msgstr "Login gegevens konden niet worden ingevuld vanwege onvoldoende cloud bronnen.<br><a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">upgrade naar Premium</a> om toegang te krijgen tot deze gegevens."
 
-#: core/Ajax.php:507
+#: core/Ajax.php:543
 msgid "Today at "
 msgstr "Vandaag om "
 
@@ -1031,7 +1246,7 @@ msgstr "Je Micro Cloud abonnement heeft zijn aanvragen voor de maand uitgeput, w
 msgid "Based on your level of brute force activity, we recommend <a href=\"%s\" class=\"llar_orange\">upgrading to premium</a> to access features to reduce failed logins and improve site performance."
 msgstr "Op basis van je niveau van brute force-activiteiten raden we aan om <a href=\"%s\" class=\"llar_orange\">te upgraden naar premium</a> om functies te krijgen waarmee je mislukte logins kunt verminderen en de prestaties van je site kunt verbeteren."
 
-#: views/options-page.php:147
+#: views/options-page.php:149
 msgid "You have exhausted your monthly quota of free Micro Cloud requests. The plugin has now reverted to the free version. <a href=\"%s\" class=\"link__style_color_inherit\" target=\"_blank\">Upgrade to the premium</a> version today to maintain cloud protection and advanced features."
 msgstr "Je hebt je maandelijkse quotum van gratis Micro Cloud aanvragen opgebruikt. De plugin heeft nu weer de gratis versie. <a href=\"%s\" class=\"link__style_color_inherit\" target=\"_blank\">Upgrade vandaag nog naar de premium versie</a> om cloud bescherming en geavanceerde functies te behouden."
 
@@ -2071,51 +2286,51 @@ msgstr "Je gebruikt nu Micro Cloud, dat op beperkte basis toegang biedt tot prem
 msgid "Limit Login Attempts Reloaded <strong>Micro Cloud</strong>"
 msgstr "Limit Login Attempts Reloaded <strong>Micro Cloud</strong>"
 
-#: views/tab-logs-local.php:289
+#: core/LocalLogsPresenter.php:139
 msgid "Unblock The Blocked Admins Effortlessly"
 msgstr "Moeiteloos de geblokkeerde beheerders deblokkeren"
 
-#: views/tab-logs-local.php:283
+#: core/LocalLogsPresenter.php:138
 msgid "Automatically Add Malicious IPs To Your Deny List"
 msgstr "Automatisch schadelijke ip's toevoegen aan Je lijst met geweigerde ip's"
 
-#: views/tab-logs-local.php:277
+#: core/LocalLogsPresenter.php:137
 msgid "Identify & Counter New Threats With Ease"
 msgstr "Identificeer en bestrijd nieuwe bedreigingen met gemak"
 
-#: views/tab-logs-local.php:271
+#: core/LocalLogsPresenter.php:136
 msgid "Enhanced Logs Tell You Exactly Which IPs Are Attempting Logins"
 msgstr "Verbeterde logs vertellen je precies welke IP's proberen in te loggen"
 
-#: views/tab-logs-local.php:259
+#: core/LocalLogsPresenter.php:135
 msgid "Upgrade Today For Enhanced Logs & IP Intelligence"
 msgstr "Upgrade vandaag nog voor verbeterde Logs & IP Intelligentie"
 
-#: views/tab-logs-local.php:206
+#: core/LocalLogsPresenter.php:124
 msgid "<a href=\"%s\" class=\"unlink link__style_unlink\" target=\"_blank\">Upgrade today</a> to optimize or unload your DB by moving logs to the cloud."
 msgstr "<a href=\"%s\" class=\"unlink link__style_unlink\" target=\"_blank\">Upgrade vandaag</a> om je DB te optimaliseren of te ontladen door logs naar de cloud te verplaatsen."
 
-#: views/tab-logs-local.php:179
+#: core/LocalLogsPresenter.php:120
 msgid "Deny IPs By Country"
 msgstr "IP's per land weigeren"
 
-#: views/tab-logs-local.php:173
+#: core/LocalLogsPresenter.php:119
 msgid "Unblock The Blocked Admin With Ease"
 msgstr "Deblokkeer het geblokkeerde beheer met gemak"
 
-#: views/tab-logs-local.php:167
+#: core/LocalLogsPresenter.php:118
 msgid "Access Active Databases Of Malicious IPs To Bolster Defenses"
 msgstr "Toegang tot actieve databases met schadelijke IP's om de verdediging te versterken"
 
-#: views/tab-logs-local.php:161
+#: core/LocalLogsPresenter.php:117
 msgid "Identify & Counter New Threats With IP Intelligence"
 msgstr "Identificeer & bestrijd nieuwe bedreigingen met IP Intelligence"
 
-#: views/tab-logs-local.php:149
+#: core/LocalLogsPresenter.php:116
 msgid "Upgrade To Premium For Our Login Firewall"
 msgstr "Upgrade naar Premium voor onze login firewall"
 
-#: views/tab-logs-local.php:130
+#: core/LocalLogsPresenter.php:112
 msgid "Automate your denylist with IP intelligence when you <a href=\"%s\" class=\"unlink link__style_unlink\" target=\"_blank\">upgrade to premium</a>."
 msgstr "Automatiseer je denylist met IP intelligentie wanneer je <a href=\"%s\" class=\"unlink link__style_unlink\" target=\"_blank\">upgrade naar premium</a>."
 
@@ -2147,47 +2362,47 @@ msgstr "Je kunt het inwerkproces opnieuw starten door op deze knop te klikken. A
 msgid "Start Over"
 msgstr "Begin opnieuw"
 
-#: core/dashboard/DashboardRiskRenderer.php:427
+#: core/dashboard/DashboardRiskRenderer.php:425
 msgid "Upgrade to our premium version for advanced protection."
 msgstr "Upgrade naar onze premium versie voor geavanceerde bescherming."
 
-#: core/dashboard/DashboardRiskRenderer.php:418
+#: core/dashboard/DashboardRiskRenderer.php:416
 msgid "<a class=\"link__style_unlink llar_turquoise\" href=\"#llar_auto_update_choice\">Enable automatic updates</a> to ensure that the plugin stays current with the latest software patches and features."
 msgstr "<a class=\"link__style_unlink llar_turquoise\" href=\"#llar_auto_update_choice\">inschakelen automatische updates</a> om ervoor te zorgen dat de plugin up-to-date blijft met de nieuwste softwarepatches en functies."
 
-#: core/dashboard/DashboardRiskRenderer.php:417
+#: core/dashboard/DashboardRiskRenderer.php:415
 msgid "Enable automatic updates to ensure that the plugin stays current with the latest software patches and features."
 msgstr "Schakel automatische updates in om ervoor te zorgen dat de plugin up-to-date blijft met de nieuwste softwarepatches en functies."
 
-#: core/dashboard/DashboardRiskRenderer.php:414
+#: core/dashboard/DashboardRiskRenderer.php:412
 msgid "Turn on plugin auto-updates"
 msgstr "Plugin automatisch updaten inschakelen"
 
-#: core/dashboard/DashboardRiskRenderer.php:404
+#: core/dashboard/DashboardRiskRenderer.php:402
 msgid "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">Allow or Deny countries</a> to ensure only legitimate users login."
 msgstr "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">Landen toestaan of weigeren</a> om ervoor te zorgen dat alleen legitieme gebruikers inloggen."
 
-#: core/dashboard/DashboardRiskRenderer.php:367
+#: core/dashboard/DashboardRiskRenderer.php:365
 msgid "Deny/Allow countries (Premium+ Users)"
 msgstr "Landen weigeren/toestaan (Premium+ gebruikers)"
 
-#: core/dashboard/DashboardRiskRenderer.php:393
+#: core/dashboard/DashboardRiskRenderer.php:391
 msgid "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">Read our guide</a> on implementing and enforcing strong password policies in your organization."
 msgstr "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\" target=\"_blank\">Lees onze gids</a> over het implementeren en afdwingen van een sterk wachtwoordbeleid in je organisatie."
 
-#: core/dashboard/DashboardRiskRenderer.php:390
+#: core/dashboard/DashboardRiskRenderer.php:388
 msgid "Implement strong account policies"
 msgstr "Een sterk accountbeleid implementeren"
 
-#: core/dashboard/DashboardRiskRenderer.php:382
+#: core/dashboard/DashboardRiskRenderer.php:380
 msgid "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\">Enable email notifications</a> to receive timely alerts and updates via email."
 msgstr "<a class=\"link__style_unlink llar_turquoise\" href=\"%s\">Meldingen per e-mail inschakelen</a> om tijdige meldingen en updates via e-mail te ontvangen"
 
-#: core/dashboard/DashboardRiskRenderer.php:372
+#: core/dashboard/DashboardRiskRenderer.php:370
 msgid "Recommended tasks to greatly improve the security of your website."
 msgstr "Aanbevolen taken om de beveiliging van je site sterk te verbeteren."
 
-#: core/dashboard/DashboardRiskRenderer.php:371
+#: core/dashboard/DashboardRiskRenderer.php:369
 msgid "Login Security Checklist"
 msgstr "Login beveiliging checklist"
 
@@ -2195,60 +2410,36 @@ msgstr "Login beveiliging checklist"
 msgid "Get Started"
 msgstr "Ga aan de slag"
 
-#: views/options-page.php:324
+#: views/options-page.php:336
 msgid "Automatic switch to free version when premium stops working (usually due to non-payment or exceeding monthly resource budget)."
 msgstr "Automatische overschakeling naar gratis versie als premium niet meer werkt (meestal door wanbetaling of overschrijding van het maandelijkse budget voor gegevensbronnen)."
 
-#: core/OnboardingPopupPresenter.php:123
-msgid "Thank you for completing the setup"
-msgstr "Bedankt voor het invullen van de instelling"
-
-#: core/OnboardingPopupPresenter.php:88
+#: core/OnboardingPopupPresenter.php:71
 msgid "Sign me up for the LLAR newsletter to receive important security alerts, plugin updates, and helpful guides."
 msgstr "Meld me aan voor de LLAR nieuwsbrief om belangrijke beveiligingswaarschuwingen, plugin updates en handige gidsen te ontvangen."
 
-#: core/OnboardingPopupPresenter.php:87
+#: core/OnboardingPopupPresenter.php:70
 msgid "This email will receive notifications of unauthorized access to your website. You may turn this off in your settings."
 msgstr "Deze e-mail ontvangt meldingen van ongeautoriseerde toegang tot je site. Je kunt dit uitschakelen in je instellingen."
 
-#: core/OnboardingPopupPresenter.php:84
+#: core/OnboardingPopupPresenter.php:67
 msgid "Notification Settings"
 msgstr "Meldingsinstellingen"
 
-#: core/OnboardingPopupPresenter.php:90 core/OnboardingPopupPresenter.php:114
-msgid "Skip"
-msgstr "Overslaan"
-
-#: core/OnboardingPopupPresenter.php:80
-msgid "Yes, show me plan options"
-msgstr "Ja, laat me de abonnement opties zien"
-
-#: core/OnboardingPopupPresenter.php:63
-msgid "Activate"
-msgstr "Activeren"
-
-#: core/OnboardingPopupPresenter.php:62
-msgid "Your Setup Code"
-msgstr "Je setup code"
-
-#: core/OnboardingPopupPresenter.php:56
+#: core/OnboardingPopupPresenter.php:58
 msgid "Completion"
 msgstr "Afronding"
 
-#: core/OnboardingPopupPresenter.php:53 core/OnboardingPopupPresenter.php:59
+#: core/OnboardingPopupPresenter.php:57 core/OnboardingPopupPresenter.php:62
 msgid "Welcome"
 msgstr "Welkom"
-
-#: core/OnboardingPopupPresenter.php:124
-msgid "Go To Dashboard"
-msgstr "Naar het dashboard"
 
 #: core/MicroCloudModalPresenter.php:75
 msgid "The server is not working, try again later"
 msgstr "De server werkt niet, probeer het later opnieuw"
 
-#: core/OnboardingPopupPresenter.php:86 core/OnboardingPopupPresenter.php:111
-#: core/TrialStartPopup.php:108 views/tab-settings.php:589
+#: core/OnboardingPopupPresenter.php:69 core/OnboardingPopupPresenter.php:83
+#: core/TrialStartPopup.php:103 views/tab-settings.php:589
 msgid "Your email"
 msgstr "Je e-mail"
 
@@ -2266,11 +2457,11 @@ msgstr "Ontvang 1 op 1 technische ondersteuning via e-mail voor alle problemen. 
 msgid "Secure your login page with our cutting-edge login firewall, defending against unauthorized access attempts and protecting your users' accounts and sensitive information."
 msgstr "Beveilig je inlogpagina met onze geavanceerde inlog-firewall, die bescherming biedt tegen pogingen tot onbevoegde toegang en de accounts en gevoelige informatie van je gebruikers beschermt."
 
-#: core/AdminUiController.php:154 core/LimitLoginAttempts.php:906
+#: core/LimitLoginAttempts.php:915
 msgid "Free Upgrade"
 msgstr "Gratis upgrade"
 
-#: core/Ajax.php:1201 views/emails/test-notification-content.php:6
+#: core/Ajax.php:1227 views/emails/test-notification-content.php:6
 msgid "LLAR Security Notifications [TEST]"
 msgstr "LLAR Beveiligingsmeldingen [TEST]"
 
@@ -2304,23 +2495,19 @@ msgstr "De LLAR plugin toont zijn item in het bovenkant navigatiemenu, dat een s
 msgid "Display top menu item"
 msgstr "Toon bovenkant menu-item"
 
-#: views/tab-logs-local.php:245
+#: core/LocalLogsPresenter.php:134
 msgid "Unlocked"
 msgstr "Ontgrendeld"
 
-#: views/tab-logs-local.php:242
+#: core/LocalLogsPresenter.php:133
 msgid "Unlock"
 msgstr "Ontgrendelen"
 
-#: views/tab-logs-local.php:233
-msgid " lockouts"
-msgstr " vergrendelingen"
-
-#: views/tab-logs-local.php:226
+#: core/LocalLogsPresenter.php:131
 msgid "F d, Y H:i"
 msgstr "F d, Y H:i"
 
-#: core/AdminUiController.php:234
+#: core/AdminUiController.php:264
 msgid "LLAR"
 msgstr "LLAR"
 
@@ -2380,7 +2567,7 @@ msgstr "E-mailadres waarnaar uitsluiting meldingen worden verzonden."
 msgid "This message will appear at the bottom of the login page."
 msgstr "Dit bericht verschijnt aan de onderkant van de login pagina."
 
-#: views/tab-logs-local.php:109
+#: core/LocalLogsPresenter.php:103
 msgid "Denylist"
 msgstr "Lijst verboden"
 
@@ -2388,12 +2575,12 @@ msgstr "Lijst verboden"
 msgid "Server variables containing IP addresses."
 msgstr "Server variabelen die IP-adressen bevatten."
 
-#: core/AdminUiController.php:128 resources/compare-plans-data.php:111
-#: views/options-page.php:294
+#: core/AdminUiController.php:145 resources/compare-plans-data.php:111
+#: views/options-page.php:302
 msgid "Login Firewall"
 msgstr "Login firewall"
 
-#: core/Ajax.php:1196
+#: core/Ajax.php:1222
 msgid "Wrong email format."
 msgstr "Verkeerde e-mail format."
 
@@ -2466,7 +2653,7 @@ msgstr "Nul mislukte login pogingen (afgelopen 24 uur)"
 msgid "No contract - cancel anytime"
 msgstr "Geen contract - op elk moment annuleren"
 
-#: core/AdminUiController.php:771
+#: core/AdminUiController.php:802
 msgid "The %s IP range is invalid"
 msgstr "Het %s IP bereik is ongeldig"
 
@@ -2550,7 +2737,8 @@ msgstr "Beperk het aantal pogingen tot herkansing"
 msgid "Installed"
 msgstr "Geïnstalleerd"
 
-#: core/AdminUiController.php:154 views/emails/digest-next-steps.php:9
+#: core/AdminUiController.php:174 views/emails/digest-next-steps.php:9
+#: views/options-page.php:326
 msgid "Premium"
 msgstr "Premium"
 
@@ -2688,10 +2876,6 @@ msgstr "Versie"
 msgid "Attempts"
 msgstr "Pogingen"
 
-#: views/options-page.php:314
-msgid "Premium / Extensions"
-msgstr "Premium/uitbreidingen"
-
 #: core/AdminNoticesController.php:35
 msgid "Yes, enable auto-update"
 msgstr "Ja, auto-update inschakelen"
@@ -2712,7 +2896,7 @@ msgstr "Oudere gebeurtenissen laden"
 msgid "Your site is currently at a medium risk for brute force activity."
 msgstr "Je site loopt momenteel een medium risico op brute force activiteit"
 
-#: core/OnboardingPopupPresenter.php:89
+#: core/OnboardingPopupPresenter.php:72
 msgid "Continue"
 msgstr "Ga verder"
 
@@ -2727,6 +2911,10 @@ msgstr "Upgrade naar Premium"
 #: views/tab-logs-custom.php:40
 msgid "Or"
 msgstr "Of"
+
+#: views/tab-extensions.php:104
+msgid "Install"
+msgstr "Installeer"
 
 #: views/app-widgets/active-lockouts.php:13
 msgid "Reload"
@@ -2770,7 +2958,7 @@ msgstr "deze landen:"
 msgid "Country Access Rules"
 msgstr "Landelijke toegangsregels"
 
-#: core/Config.php:117
+#: core/Config.php:123
 msgid "By proceeding you understand and give your consent that your IP address and browser information might be processed by the security plugins installed on this site."
 msgstr "Door verder te gaan begrijp je en geef je je toestemming dat je IP-adres en browserinformatie verwerkt kunnen worden door de beveiligingsplugins die op deze site geïnstalleerd zijn."
 
@@ -2788,49 +2976,49 @@ msgstr "Mislukte aanmeldingspogingen"
 msgid "Failed Login Attempts Today"
 msgstr "Mislukte inlogpogingen vandaag"
 
-#: core/dashboard/DashboardRiskRenderer.php:486
+#: core/dashboard/DashboardRiskRenderer.php:485
 msgid "Many options such as notifications, alerts, premium status, and more."
 msgstr "Veel opties zoals meldingen, waarschuwingen, premiumstatus en meer."
 
-#: core/dashboard/DashboardRiskRenderer.php:485
+#: core/dashboard/DashboardRiskRenderer.php:484
 msgid "Global Options"
 msgstr "Globale opties"
 
-#: core/dashboard/DashboardRiskRenderer.php:479
+#: core/dashboard/DashboardRiskRenderer.php:478
 msgid "Find the documentation and help you need."
 msgstr "Vind de documentatie en hulp die je nodig hebt ."
 
-#: core/AdminUiController.php:143 core/dashboard/DashboardRiskRenderer.php:478
-#: views/options-page.php:310
+#: core/AdminUiController.php:160 core/dashboard/DashboardRiskRenderer.php:477
+#: views/options-page.php:318
 msgid "Help"
 msgstr "Hulp"
 
-#: core/dashboard/DashboardRiskRenderer.php:472
+#: core/dashboard/DashboardRiskRenderer.php:471
 msgid "View lockouts logs, block or whitelist usernames or IPs, and more."
 msgstr "Bekijk lockout-logs, blokkeer of zet gebruikersnamen of IP's op de witte lijst, en meer."
 
-#: core/dashboard/DashboardRiskRenderer.php:471
+#: core/dashboard/DashboardRiskRenderer.php:470
 msgid "Tools"
 msgstr "Tools"
 
-#: core/OnboardingPopupPresenter.php:54
-msgid "Notifications"
-msgstr "Meldingen"
+#: core/AdminNoticesController.php:183
+msgid "Learn more"
+msgstr "Lees verder"
 
-#: core/dashboard/DashboardRiskRenderer.php:424
-#: core/dashboard/DashboardRiskRenderer.php:464 core/LimitLoginAttempts.php:916
+#: core/dashboard/DashboardRiskRenderer.php:422
+#: core/dashboard/DashboardRiskRenderer.php:463 core/LimitLoginAttempts.php:925
 msgid "Upgrade to Premium"
 msgstr "Upgrade naar premium"
 
-#: core/dashboard/DashboardRiskRenderer.php:461
+#: core/dashboard/DashboardRiskRenderer.php:460
 msgid "As a free user, your local server is absorbing the traffic brought on by brute force attacks, potentially slowing down your website. Upgrade to Premium today to outsource these attacks through our cloud app, and slow down future attacks with advanced throttling."
 msgstr "Als gratis gebruiker absorbeert je lokale server het verkeer dat wordt veroorzaakt door brute force aanvallen, waardoor je site mogelijk wordt vertraagd. Upgrade vandaag nog naar Premium om deze aanvallen uit te besteden via onze cloud app, en vertraag toekomstige aanvallen met geavanceerde throttling."
 
-#: core/dashboard/DashboardRiskRenderer.php:460
+#: core/dashboard/DashboardRiskRenderer.php:459
 msgid "Premium Protection Disabled"
 msgstr "Premium bescherming uitgeschakeld"
 
-#: views/tab-logs-local.php:86
+#: core/LocalLogsPresenter.php:102
 msgid "Safelist"
 msgstr "Safelist"
 
@@ -2841,6 +3029,10 @@ msgstr "Upgrade nu"
 #: resources/compare-plans-data.php:114
 msgid "Performance Optimizer"
 msgstr "Prestatie verbeteraar"
+
+#: core/OnboardingPopupPresenter.php:64
+msgid "Welcome to Limit Login Attempts Reloaded!"
+msgstr "Welkom bij Limit Login Attempts Reloaded!"
 
 #: views/app-widgets/active-lockouts.php:8
 msgid "Active Lockouts"
@@ -2865,11 +3057,11 @@ msgstr[1] "[%d] mislukte login pogingen "
 msgid "Premium Support"
 msgstr "Premium ondersteuning"
 
-#: views/options-page.php:319
+#: views/options-page.php:331
 msgid "Failover"
 msgstr "Failover"
 
-#: core/AdminUiController.php:133 views/options-page.php:300
+#: core/AdminUiController.php:150 views/options-page.php:308
 msgid "Logs"
 msgstr "Logs"
 
@@ -2935,11 +3127,11 @@ msgstr "Gebeurtenis log"
 msgid "Lockouts"
 msgstr "Uitsluitingen"
 
-#: core/CloudApp.php:175 core/CloudApp.php:184
+#: core/CloudApp.php:178 core/CloudApp.php:187
 msgid "The endpoint is not responding. Please contact your app provider to settle that."
 msgstr "Het endpoint reageert niet. Neem contact op met je app provider om dat te regelen."
 
-#: core/Ajax.php:859
+#: core/Ajax.php:879
 msgid "No rules yet."
 msgstr "Nog geen regels."
 
@@ -2965,11 +3157,12 @@ msgstr "Weigeren"
 msgid "Action"
 msgstr "Actie"
 
-#: core/Ajax.php:802
+#: core/Ajax.php:822
 msgid "Meanwhile, the app falls over to the <a href=\"%s\">default functionality</a>."
 msgstr "Ondertussen gaat de app over op de <a href=\"%s\">standaardfunctionaliteit</a>."
 
-#: core/Ajax.php:781
+#: views/app-widgets/active-lockouts-rows.php:18
+#: views/app-widgets/active-lockouts.php:47
 msgid "No lockouts yet."
 msgstr "Nog geen uitsluitingen."
 
@@ -2981,7 +3174,7 @@ msgstr "Vervalt in (minuten)"
 msgid "Count"
 msgstr "Tellen"
 
-#: core/Ajax.php:403 core/Ajax.php:727
+#: core/Ajax.php:439 core/Ajax.php:763
 msgid "No events yet."
 msgstr "Nog geen evenementen."
 
@@ -3026,11 +3219,11 @@ msgstr "IP"
 msgid "Time"
 msgstr "Tijd"
 
-#: core/Ajax.php:191
+#: core/Ajax.php:227
 msgid "Please specify the Setup Code"
 msgstr "Geef de instelling code op"
 
-#: core/CloudApp.php:256
+#: core/CloudApp.php:258
 msgid "The app has been successfully imported."
 msgstr "De app is met succes geïmporteerd."
 
@@ -3039,12 +3232,12 @@ msgstr "De app is met succes geïmporteerd."
 msgid "https://www.limitloginattempts.com/"
 msgstr "https://www.limitloginattempts.com/"
 
-#: core/AdminUiController.php:112 core/LimitLoginAttempts.php:890
-#: views/options-page.php:280
+#: core/AdminUiController.php:129 core/LimitLoginAttempts.php:899
+#: views/options-page.php:288
 msgid "Dashboard"
 msgstr "Dashboard"
 
-#: views/tab-logs-local.php:140 views/tab-mfa.php:177
+#: core/LocalLogsPresenter.php:115 views/tab-mfa.php:177
 #: views/tab-settings.php:494 views/tab-settings.php:828
 msgid "Save Settings"
 msgstr "Instellingen opslaan"
@@ -3057,8 +3250,8 @@ msgstr "De apps nemen de hoofd load op veroorzaakt door brute-force aanvallen, a
 msgid "General Settings"
 msgstr "Algemene instellingen"
 
-#: core/AdminUiController.php:798 core/AdminUiController.php:878
-#: core/AdminUiController.php:889
+#: core/AdminUiController.php:829 core/AdminUiController.php:909
+#: core/AdminUiController.php:920
 msgid "Settings saved."
 msgstr "Instellingen opgeslagen."
 
@@ -3074,12 +3267,12 @@ msgstr "Misschien later"
 msgid "Don't show again"
 msgstr "Niet opnieuw tonen"
 
-#: core/AdminUiController.php:138 views/options-page.php:306
+#: core/AdminUiController.php:155 views/options-page.php:314
 msgid "Debug"
 msgstr "Debug"
 
-#: core/AdminUiController.php:117 core/LimitLoginAttempts.php:891
-#: views/options-page.php:284
+#: core/AdminUiController.php:134 core/LimitLoginAttempts.php:900
+#: views/options-page.php:292
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -3103,7 +3296,7 @@ msgstr "na"
 msgid "Email to"
 msgstr "Stuur e-mail naar"
 
-#: core/LoginErrorPresenter.php:187
+#: core/LoginErrorPresenter.php:238
 msgid "<strong>ERROR</strong>: Incorrect email address or password."
 msgstr "<strong>FOUT</strong>: Ongeldig e-mailadres of wachtwoord."
 
@@ -3111,49 +3304,50 @@ msgstr "<strong>FOUT</strong>: Ongeldig e-mailadres of wachtwoord."
 msgid "GDPR compliance"
 msgstr "Naleving AVG/GDPR"
 
-#: views/tab-logs-local.php:91 views/tab-logs-local.php:114
+#: core/LocalLogsPresenter.php:104
 msgid "One IP or IP range (1.2.3.4-5.6.7.8) per line"
 msgstr "Eén IP-adres of IP-reeks (1.2.3.4-5.6.7.8) per regel"
 
 #. Plugin Name of the plugin
 #. Author of the plugin
-#: limit-login-attempts-reloaded.php core/LimitLoginAttempts.php:515
+#: limit-login-attempts-reloaded.php core/LimitLoginAttempts.php:517
 #: views/emails/footer.php:9 views/emails/header.php:37
 msgid "Limit Login Attempts Reloaded"
 msgstr "Limit Login Attempts Reloaded"
 
-#: views/app-widgets/event-log.php:39 views/emails/digest-daily-content.php:33
+#: core/LocalLogsPresenter.php:130 views/app-widgets/event-log.php:39
+#: views/emails/digest-daily-content.php:33
 #: views/emails/digest-monthly-content.php:33
-#: views/emails/digest-weekly-content.php:33 views/tab-logs-local.php:220
+#: views/emails/digest-weekly-content.php:33
 msgid "Gateway"
 msgstr "Gateway"
 
-#: views/tab-logs-local.php:219
+#: core/LocalLogsPresenter.php:129
 msgid "Tried to log in as"
 msgstr "Geprobeerd in te loggen als"
 
-#: views/tab-logs-local.php:218
+#: core/LocalLogsPresenter.php:128
 msgctxt "Internet address"
 msgid "IP"
 msgstr "IP"
 
-#: views/tab-logs-local.php:217
+#: core/LocalLogsPresenter.php:127
 msgid "Date"
 msgstr "Datum"
 
-#: views/tab-logs-local.php:202
+#: core/LocalLogsPresenter.php:122
 msgid "Clear Log"
 msgstr "Log wissen"
 
-#: views/tab-logs-local.php:99 views/tab-logs-local.php:122
+#: core/LocalLogsPresenter.php:105
 msgid "One Username per line"
 msgstr "Eén gebruikersnaam per regel"
 
-#: views/tab-settings.php:127
+#: core/LocalLogsPresenter.php:132 views/tab-settings.php:127
 msgid "lockouts"
 msgstr "uitsluitingen"
 
-#: views/tab-logs-local.php:194
+#: core/LocalLogsPresenter.php:121
 msgid "Lockout log"
 msgstr "Log uitsluitingen"
 
@@ -3197,70 +3391,71 @@ msgstr "Indien uitgeschakeld, worden de globale instellingen toegepast op alle s
 msgid "Let network sites use their own settings"
 msgstr "Sites in netwerk toestaan eigen instellingen te gebruiken"
 
-#: views/tab-logs-local.php:69
+#: core/LocalLogsPresenter.php:99
 msgid "%d IP is currently blocked from trying to log in"
 msgstr "%d IP momenteel geblokkeerd voor inloggen"
 
-#: views/tab-logs-local.php:66
+#: core/LocalLogsPresenter.php:97
 msgid "Restore Lockouts"
 msgstr "Uitsluitingen herstellen"
 
-#: views/tab-logs-local.php:62
+#: core/LocalLogsPresenter.php:96
 msgid "Active lockouts"
 msgstr "Actieve uitsluitingen"
 
-#: views/tab-logs-local.php:55
+#: core/LocalLogsPresenter.php:95
 msgid "No lockouts yet"
 msgstr "Nog geen uitsluitingen"
 
-#: views/tab-logs-local.php:51
+#: core/LocalLogsPresenter.php:87
 msgid "%d lockout since last reset"
 msgid_plural "%d lockouts since last reset"
 msgstr[0] "%d uitsluiting sinds laatste reset"
 msgstr[1] "%d uitsluitingen sinds laatste reset"
 
-#: views/tab-logs-local.php:48
+#: core/LocalLogsPresenter.php:85
 msgid "Reset Counter"
 msgstr "Teller terugzetten"
 
-#: views/tab-logs-local.php:43
+#: core/LocalLogsPresenter.php:84
 msgid "Total lockouts"
 msgstr "Totaal aantal uitsluitingen"
 
-#: views/tab-logs-local.php:33
+#: core/LocalLogsPresenter.php:83
 msgid "Statistics"
 msgstr "Statistieken"
 
-#: core/AdminUiController.php:726
+#: core/AdminUiController.php:757
 msgid "Cleared current lockouts"
 msgstr "Huidige uitsluitingen gewist"
 
-#: core/AdminUiController.php:719
+#: core/AdminUiController.php:750
 msgid "Reset lockout count"
 msgstr "Teller uitsluiting terugzetten"
 
-#: core/AdminUiController.php:712
+#: core/AdminUiController.php:743
 msgid "Cleared IP log"
 msgstr "IP log gewist"
 
-#: core/LoginErrorPresenter.php:214
+#: core/LoginErrorPresenter.php:265
 msgid "WC Error"
 msgstr "WC Fout"
 
-#: core/LimitLoginAttempts.php:790 core/LoginErrorPresenter.php:141
-#: core/LoginErrorPresenter.php:190 core/LoginErrorPresenter.php:195
+#: core/LoginErrorPresenter.php:241
 msgid "<strong>ERROR</strong>: Incorrect username or password."
 msgstr "<strong>FOUT</strong>: Ongeldige gebruikersnaam of wachtwoord."
 
-#: core/LocalLockoutManager.php:318 core/LoginErrorPresenter.php:39
-#: core/LoginErrorPresenter.php:119
+#. translators: %d: minutes until lockout ends
+#: core/LocalLockoutManager.php:376 core/LoginErrorPresenter.php:39
+#: core/LoginErrorPresenter.php:121
 msgid "Please try again in %d minute."
 msgid_plural "Please try again in %d minutes."
 msgstr[0] "Probeer het opnieuw over %d minuut."
 msgstr[1] "Probeer het opnieuw over %d minuten."
 
-#: core/LocalLockoutManager.php:316 core/LoginErrorPresenter.php:37
-#: core/LoginErrorPresenter.php:116
+#. translators: %d: hours until lockout ends
+#: core/LocalLockoutManager.php:374 core/LoginErrorPresenter.php:37
+#: core/LoginErrorPresenter.php:117
 msgid "Please try again in %d hour."
 msgid_plural "Please try again in %d hours."
 msgstr[0] "Probeer het opnieuw over %d uur."
@@ -3270,24 +3465,26 @@ msgstr[1] "Probeer het opnieuw over %d uren."
 msgid "Please try again later."
 msgstr "Probeer het later opnieuw."
 
-#: core/LocalLockoutManager.php:310 core/LoginAuthenticationHandler.php:295
-#: core/LoginErrorPresenter.php:32 core/LoginErrorPresenter.php:96
+#: core/LocalLockoutManager.php:368 core/LoginAuthenticationHandler.php:298
+#: core/LoginErrorPresenter.php:32 core/LoginErrorPresenter.php:100
 msgid "<strong>ERROR</strong>: Too many failed login attempts."
 msgstr "<strong>FOUT</strong>: Te veel mislukte inlogpogingen."
 
-#: core/LockoutNotificationService.php:100
+#. translators: %d: number of minutes
+#: core/LockoutNotificationService.php:105
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] "%d minuut"
 msgstr[1] "%d minuten"
 
-#: core/LockoutNotificationService.php:95
+#. translators: %d: number of hours
+#: core/LockoutNotificationService.php:100
 msgid "%d hour"
 msgid_plural "%d hours"
 msgstr[0] "%d uur"
 msgstr[1] "%d uren"
 
-#: core/Ajax.php:1108
+#: core/Ajax.php:1133
 msgid "<strong>%d</strong> attempt remaining."
 msgid_plural "<strong>%d</strong> attempts remaining."
 msgstr[0] "nog <strong>%d</strong> poging over."

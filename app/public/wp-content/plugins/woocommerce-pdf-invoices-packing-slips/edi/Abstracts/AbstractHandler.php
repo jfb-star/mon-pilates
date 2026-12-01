@@ -39,28 +39,31 @@ abstract class AbstractHandler implements HandlerInterface {
 	 * @return string
 	 */
 	protected function get_supplier_identifiers_data( string $key ): string {
-		$general_settings = WPO_WCPDF()->settings->general;
-		$language         = wpo_ips_edi_get_settings( 'supplier_identifiers_language' );
+		$general_settings_instance = WPO_WCPDF()->get_instance( 'settings' )->get_instance( 'general' );
+		$language                  = wpo_ips_edi_get_settings( 'supplier_identifiers_language' );
 
 		if ( empty( $language ) ) {
 			$language = 'default';
 		}
 
-		$value   = $general_settings->get_setting( $key, $language ) ?: '';
-		$country = $general_settings->get_setting( 'shop_address_country', $language ) ?: '';
+		$value = $general_settings_instance->get_setting( $key, $language ) ?: '';
 
-		if ( 'vat_number' === $key && '' !== $value ) {
-			$value = wpo_ips_edi_format_vat_number(
-				(string) $value,
-				(string) $country
-			);
-		}
+		if ( in_array( $key, array( 'vat_number', 'coc_number' ), true ) && '' !== $value ) {
+			$country = $general_settings_instance->get_setting( 'shop_address_country', $language ) ?: '';
 
-		if ( 'coc_number' === $key && '' !== $value ) {
-			$value = wpo_ips_edi_format_registration_number(
-				(string) $value,
-				(string) $country
-			);
+			if ( 'vat_number' === $key ) {
+				$value = wpo_ips_edi_format_vat_number(
+					(string) $value,
+					(string) $country
+				);
+			}
+
+			if ( 'coc_number' === $key ) {
+				$value = wpo_ips_edi_format_registration_number(
+					(string) $value,
+					(string) $country
+				);
+			}
 		}
 
 		return (string) $value;
@@ -89,7 +92,12 @@ abstract class AbstractHandler implements HandlerInterface {
 			? absint( $this->document->order_document->get_setting( 'due_date_days' ) )
 			: 0;
 
-		return apply_filters( 'wpo_ips_edi_due_date_days', $due_date_days, $this->document->order_document, $this );
+		return (int) apply_filters(
+			'wpo_ips_edi_due_date_days',
+			$due_date_days,
+			$this->document->order_document,
+			$this
+		);
 	}
 
 	/**
@@ -182,7 +190,13 @@ abstract class AbstractHandler implements HandlerInterface {
 				break;
 		}
 
-		return apply_filters( 'wpo_ips_edi_payment_means_data', $data, $method_id, $order, $this );
+		return (array) apply_filters(
+			'wpo_ips_edi_payment_means_data',
+			$data,
+			$method_id,
+			$order,
+			$this
+		);
 	}
 
 	/**
@@ -566,7 +580,12 @@ abstract class AbstractHandler implements HandlerInterface {
 			'lines_net'
 		);
 
-		return apply_filters( 'wpo_ips_edi_order_payment_totals', $totals, $order, $this );
+		return (array) apply_filters(
+			'wpo_ips_edi_order_payment_totals',
+			$totals,
+			$order,
+			$this
+		);
 	}
 
 	/**
@@ -816,6 +835,7 @@ abstract class AbstractHandler implements HandlerInterface {
 	 */
 	protected function get_item_tax_candidates( \WC_Order_Item $item ): array {
 		$candidates = array();
+		$zero_meta  = $this->get_preferred_zero_tax_meta( $item );
 
 		foreach ( $this->get_item_tax_rows( $item ) as $tax_id => $tax_amt ) {
 			if ( ! is_numeric( $tax_amt ) ) {
@@ -824,12 +844,31 @@ abstract class AbstractHandler implements HandlerInterface {
 
 			$row = $this->document->order_tax_data[ $tax_id ] ?? array();
 
+			$scheme     = strtoupper( trim( (string) ( $row['scheme'] ?? 'VAT' ) ) );
+			$category   = strtoupper( trim( (string) ( $row['category'] ?? 'Z' ) ) );
+			$percentage = (float) ( $row['percentage'] ?? 0 );
+			$reason     = strtoupper( trim( (string) ( $row['reason'] ?? 'NONE' ) ) );
+
+			if ( '' === $scheme || 'DEFAULT' === $scheme ) {
+				$scheme = 'VAT';
+			}
+
+			if ( '' === $category || 'DEFAULT' === $category ) {
+				$category = ( 0.0 < $percentage ) ? 'S' : $zero_meta['category'];
+			}
+
+			if ( '' === $reason || 'DEFAULT' === $reason || 'NONE' === $reason ) {
+				$reason = ( 0.0 === $percentage && $category === $zero_meta['category'] && $scheme === $zero_meta['scheme'] )
+					? $zero_meta['reason']
+					: 'NONE';
+			}
+
 			$candidates[] = array(
 				'tax_id'     => $tax_id,
-				'scheme'     => strtoupper( $row['scheme']   ?? 'VAT' ),
-				'category'   => strtoupper( $row['category'] ?? 'Z' ),
-				'percentage' => (float) ( $row['percentage'] ?? 0 ),
-				'reason'     => strtoupper( $row['reason']   ?? 'NONE' ),
+				'scheme'     => $scheme,
+				'category'   => $category,
+				'percentage' => $percentage,
+				'reason'     => $reason,
 				'tax_amount' => (float) $tax_amt,
 			);
 		}
@@ -920,7 +959,7 @@ abstract class AbstractHandler implements HandlerInterface {
 	 * @return array
 	 */
 	protected function compute_item_price_parts( $item, bool $lock_net_to_subtotal = false ): array {
-		if ( is_a( $item, 'WC_Order_Item_Product' ) ) {
+		if ( $item instanceof \WC_Order_Item_Product ) {
 			$gross_total = (float) $item->get_subtotal();                                                  // ex-VAT, before discounts
 			$net_total   = (float) ( $lock_net_to_subtotal ? $item->get_subtotal() : $item->get_total() ); // ex-VAT, after discounts
 			$qty         = max( 1, absint( $item->get_quantity() ) );
@@ -975,7 +1014,7 @@ abstract class AbstractHandler implements HandlerInterface {
 			$this
 		);
 		foreach ( (array) $skip_types as $class ) {
-			if ( is_a( $item, $class ) ) {
+			if ( is_a( $item, $class, true ) ) {
 				$rows = apply_filters( 'wpo_ips_edi_get_item_meta', array(), $item, $args, $this );
 				return is_array( $rows ) ? $rows : array();
 			}

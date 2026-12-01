@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-18 10:35:23+0000\n"
+"PO-Revision-Date: 2026-11-12 14:03:52+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,61 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: nl\n"
 "Project-Id-Version: Plugins - WooCommerce Stripe Payment Gateway - Stable (latest release)\n"
+
+#. translators: %s: order number that was already paid for this cart.
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1816
+msgid "Cancelled to avoid a duplicate charge: this cart was already paid by order #%s."
+msgstr "Geannuleerd om een dupliceren incasso te voorkomen: deze winkelwagen was al betaald via bestelling #%s."
+
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1688
+msgid "We already received a payment for this cart. Please check your email for the order confirmation."
+msgstr "We hebben al een betaling voor deze winkelwagen ontvangen. Controleer je e-mail voor de bestelbevestiging."
+
+#: includes/class-wc-stripe.php:851
+msgid "Sorry, you cannot view or change these options."
+msgstr "Je kunt deze opties niet bekijken of wijzigen."
+
+#. translators: %s: Stripe PaymentIntent ID.
+#: includes/class-wc-stripe-webhook-handler.php:2163
+msgid "Stripe PaymentIntent %s was paid or authorized after this order was cancelled, but it could not be refunded or voided automatically because it does not match the order's stored payment. Please refund or void it from the Stripe dashboard."
+msgstr "Stripe PaymentIntent %s is betaald of geautoriseerd nadat deze bestelling was geannuleerd, maar deze kon niet automatisch worden terugbetaald of geannuleerd omdat deze niet overeenkomt met de opgeslagen betaling van de bestelling. Betaal terug of annuleer deze via het Stripe dashboard."
+
+#. translators: 1) settled amount and currency 2) expected order total and
+#. currency
+#: includes/class-wc-stripe-order-helper.php:1497
+msgid "Stripe payment was not marked complete: the settled amount (%1$s) does not match the order total (%2$s). The order was placed on hold for manual review."
+msgstr "De Stripe betaling is niet als afgerond gemarkeerd: het afgeronde bedrag (%1$s) komt niet overeen met het totaalbedrag van de bestelling (%2$s). De bestelling is opgeschort voor handmatige beoordeling."
+
+#. translators: 1) PaymentIntent ID 2) payment amount and currency 3) order
+#. total and currency.
+#: includes/class-wc-stripe-order-helper.php:1399
+msgid "Stripe PaymentIntent %1$s (%2$s) does not match this order (%3$s). The order is on hold for manual review."
+msgstr "Stripe PaymentIntent %1$s (%2$s) komt niet overeen met deze bestelling (%3$s). De bestelling is opgeschort voor handmatige beoordeling."
+
+#: includes/class-wc-stripe-order-helper.php:1395
+msgid "unknown amount"
+msgstr "onbekend bedrag"
+
+#: includes/class-wc-stripe-intent-controller.php:1065
+msgid "Stripe took the payment, but a step after the charge failed. The payment was not charged again. Please review this order, and see the Stripe logs (WooCommerce > Status > Logs) for details."
+msgstr "Stripe heeft de betaling ontvangen, maar een stap na de incasso is mislukt. De betaling is niet opnieuw in rekening gebracht. Beoordeel deze bestelling en bekijk de Stripe logs (WooCommerce > Status > Logs) voor details."
+
+#: includes/class-wc-stripe-helper.php:246
+msgid "The amount is too large to process with this payment method."
+msgstr "Het bedrag is te groot om te verwerken met deze betaalmethode."
+
+#: includes/class-wc-stripe-duplicate-payment-prevention.php:264
+msgid "We already received your payment for this cart, so you were not charged again. Here are your order details."
+msgstr "We hebben al je betaling voor deze winkelwagen ontvangen, dus je bent niet opnieuw in rekening gebracht. Hier zijn je bestel details."
+
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:141
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:147
+msgid "Deprecated alias of express_checkout_button_size."
+msgstr "Verouderde alias van express_checkout_button_size."
+
+#: includes/admin/class-wc-rest-stripe-account-keys-controller.php:429
+msgid "Cannot configure webhooks: no Stripe API secret key is saved for the requested mode."
+msgstr "Kan webhooks niet configureren: er is geen geheime sleutel opgeslagen voor de gevraagde modus."
 
 #: includes/migrations/class-wc-stripe-express-checkout-password-cleanup.php:619
 msgid "No customer passwords were reset. A notice with this information is also available in the WordPress admin."
@@ -27,7 +82,7 @@ msgstr "Kan configuratie van betaalmethode niet updaten."
 msgid "No primary payment method configuration found."
 msgstr "Geen configuratie voor primaire betaalmethode gevonden."
 
-#: includes/class-wc-stripe-order-handler.php:637
+#: includes/class-wc-stripe-order-handler.php:650
 msgid "Stripe reports this payment as successful or still processing, but the payment confirmation never reached this site (e.g. a missed webhook). The order was updated from Stripe instead of being auto-cancelled as unpaid."
 msgstr "Stripe rapporteert deze betaling als geslaagd of nog in verwerking, maar de betalingsbevestiging heeft deze locatie nooit bereikt (bijv. Een gemiste webhook). De om is geüpdatet vanuit Stripe in plaats van automatisch als onbetaald te worden geannuleerd."
 
@@ -99,11 +154,11 @@ msgstr "Of winkelpers automatisch naar de winkel moeten worden omgeleid voor pro
 msgid "Whether to automatically exclude products with add-ons / configurators from the feed."
 msgstr "Of producten met add-ons / configurators automatisch van de feed moeten worden uitgesloten."
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:905
+#: includes/compat/trait-wc-stripe-subscriptions.php:916
 msgid "Stripe: abandoned renewal payment retries because the payment lock has expired."
 msgstr "Stripe: pogingen voor verlengingsbetaling afgebroken omdat de betaalvergrendeling is verlopen."
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:888
+#: includes/compat/trait-wc-stripe-subscriptions.php:899
 msgid "The payment lock has expired."
 msgstr "De betaalvergrendeling is verlopen."
 
@@ -175,15 +230,15 @@ msgstr "Uitsluiten van Agentic Commerce-synchronisatie"
 msgid "Review Stripe payment method settings"
 msgstr "Instellingen voor Stripe betaalmethode beoordelen"
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1576
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1611
 msgid "The captured state of the charge could not be determined from Stripe."
 msgstr "De vastgelegde status van de afschrijving kon niet worden bepaald via Stripe."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1300
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1335
 msgid "The refund amount must be greater than or equal to zero."
 msgstr "Het terugbetalingsbedrag moet groter dan of gelijk aan nul zijn."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3685
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3947
 msgid "Your payment details were not submitted. Please review the checkout form and try again."
 msgstr "Je betaling details zijn niet verzonden. Beoordelen het afrekenformulier en opnieuw proberen."
 
@@ -200,30 +255,30 @@ msgstr "Deze betaalmethode is nu niet beschikbaar. Proberen opnieuw of een ander
 msgid "Excluded"
 msgstr "Uitgesloten"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4856
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5131
 msgid "Paid by customer:"
 msgstr "Betaald door de klant:"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4855
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5130
 msgid "The amount the customer paid in their local currency after Adaptive Pricing conversion. Your settlement is unaffected."
 msgstr "Het bedrag dat de klant heeft betaald in hun lokale valuta na conversie via Adaptive Pricing. Je afwikkeling wordt hierdoor niet beïnvloed."
 
 #. translators: %s: Express checkout payment method title, e.g. "Apple Pay
 #. (Stripe)".
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:730
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:753
 msgid "Payment method updated to %s."
 msgstr "Betalingsmethode geüpdatet naar %s."
 
 #. translators: 1: opening checkout link, 2: closing checkout link
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:468
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:491
 msgid "Please go to the %1$scheckout page%2$s, fill in the required fields, and complete your order from there."
 msgstr "Ga naar de %1$safrekenpagina%2$s, vul de vereiste velden in en rond daar je bestelling af."
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:609
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:614
 msgid "This product cannot be added to the cart."
 msgstr "Dit product kan niet aan de winkelwagen worden toegevoegd."
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:585
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:590
 msgid "This product is not available for purchase."
 msgstr "Dit product is niet beschikbaar om te kopen."
 
@@ -242,36 +297,36 @@ msgstr "WooCommerce Stripe %s: bekijk wat er nieuw is"
 
 #. translators: 1) wallet brand e.g. "Google Pay"; 2) card brand e.g. Visa; 3)
 #. last 4 digits
-#: includes/compat/trait-wc-stripe-subscriptions.php:1493
+#: includes/compat/trait-wc-stripe-subscriptions.php:1504
 msgid "Via %1$s (%2$s) ending in %3$s"
 msgstr "Via %1$s (%2$s) eindigend op %3$s"
 
 #. translators: %s: Stripe PaymentIntent and charge IDs, linked to the Stripe
 #. dashboard.
-#: includes/class-wc-stripe-webhook-handler.php:2198
+#: includes/class-wc-stripe-webhook-handler.php:2279
 msgid "This payment was received in Stripe after the order was cancelled, so it was automatically refunded. %s"
 msgstr "Deze betaling is ontvangen in Stripe nadat de bestelling was geannuleerd, dus is deze automatisch terugbetaald. %s"
 
 #. translators: %s: Stripe PaymentIntent and charge IDs, linked to the Stripe
 #. dashboard.
-#: includes/class-wc-stripe-webhook-handler.php:2190
+#: includes/class-wc-stripe-webhook-handler.php:2271
 msgid "Stripe authorised this payment after the order was cancelled, so the authorisation was voided to release the shopper's funds. %s"
 msgstr "Stripe heeft deze betaling geautoriseerd nadat de bestelling was geannuleerd, dus de autorisatie is geannuleerd om het geld van de koper vrij te geven. %s"
 
 #. translators: %s: Stripe error message (may be empty) followed by the
 #. PaymentIntent and charge IDs linked to the Stripe dashboard.
-#: includes/class-wc-stripe-webhook-handler.php:2175
+#: includes/class-wc-stripe-webhook-handler.php:2256
 msgid "Stripe took a payment after this order was cancelled, but the automatic refund failed. Please refund it manually in the Stripe dashboard. %s"
 msgstr "Stripe heeft een betaling geïncasseerd nadat deze bestelling was geannuleerd, maar de automatische terugbetaling is mislukt. Geef de terugbetaling handmatig in het Stripe dashboard. %s"
 
 #. translators: 1: opening anchor tag for the PaymentIntent, 2: Stripe
 #. PaymentIntent ID, 3: opening anchor tag for the charge, 4: Stripe charge ID,
 #. 5: closing anchor tag.
-#: includes/class-wc-stripe-webhook-handler.php:2162
+#: includes/class-wc-stripe-webhook-handler.php:2243
 msgid "PaymentIntent: %1$s%2$s%5$s. Charge: %3$s%4$s%5$s."
 msgstr "PaymentIntent: %1$s%2$s%5$s. Betaling: %3$s%4$s%5$s."
 
-#: includes/class-wc-stripe-webhook-handler.php:2143
+#: includes/class-wc-stripe-webhook-handler.php:2224
 msgid "Payment received in Stripe after the order was cancelled by the customer. Automatically refunded."
 msgstr "Betaling ontvangen in Stripe nadat de klant de bestelling had geannuleerd. Automatisch terugbetaald."
 
@@ -334,13 +389,9 @@ msgstr "Locaties van de linkknop"
 msgid "Whether or not to immediately capture the charge. When unchecked, the charge issues an authorization and will need to be captured later. Uncaptured charges expire in 7 days. Agentic Commerce purchases follow the capture setting in your Stripe agentic commerce dashboard, not this option."
 msgstr "Of je de betaling direct wil innen of niet. Als je dit niet aanvinkt, wordt er een autorisatie uitgegeven en moet de betaling later worden ingevoerd. Niet ingevoerde betalingen verlopen na 7 dagen. Agentic Commerce-aankopen volgen de instelling voor het innen van betalingen in je Stripe Agentic Commerce-dashboard, niet deze optie."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:118
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:106
 msgid "Link by Stripe button locations that should be enabled."
 msgstr "Locaties van de link door Stripe knoppen die ingeschakeld moeten worden."
-
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:112
-msgid "Link by Stripe button size."
-msgstr "Grootte van de link-door-Stripe-knop."
 
 #: includes/admin/class-wc-rest-stripe-agentic-commerce-controller.php:323
 msgid "Feed upload succeeded, but the next feed sync was not scheduled."
@@ -352,22 +403,25 @@ msgstr "Of je winkelende klanten naar de winkel moet omleiden om af te rekenen i
 
 #. translators: 1) Checkout Session settlement amount and currency 2) expected
 #. order total and currency 3) Stripe Checkout Session ID
-#: includes/class-wc-stripe-webhook-handler.php:2445
+#: includes/class-wc-stripe-webhook-handler.php:2526
 msgid "Stripe payment was not marked complete: the Checkout Session settlement amount (%1$s) does not match the order total (%2$s). The order was placed on hold for manual review. Checkout Session: %3$s."
 msgstr "Stripe betaling is niet als afgerond gemarkeerd: het afrekeningsbedrag van de afrekenen sessie (%1$s) komt niet overeen met het bestellingstotaal (%2$s). De bestelling is in afwachting geplaatst voor handmatige beoordeling. Afrekenen sessie: %3$s."
 
 #. translators: 1) opening anchor tag linking to the Stripe dashboard, 2)
 #. Stripe PaymentIntent ID, 3) closing anchor tag
-#: includes/class-wc-stripe-webhook-handler.php:2435
+#: includes/class-wc-stripe-order-helper.php:1487
+#: includes/class-wc-stripe-webhook-handler.php:2516
 msgid "PaymentIntent: %1$s%2$s%3$s."
 msgstr "Betalingsintentie: %1$s%2$s%3$s."
 
 #. translators: 1) Stripe numeric amount, e.g. '1500'.
-#: includes/class-wc-stripe-webhook-handler.php:2423
+#: includes/class-wc-stripe-order-helper.php:1476
+#: includes/class-wc-stripe-webhook-handler.php:2504
 msgid "unknown currency; Stripe amount: %1$d"
 msgstr "onbekende valuta; Stripe bedrag: %1$d"
 
-#: includes/class-wc-stripe-webhook-handler.php:2420
+#: includes/class-wc-stripe-order-helper.php:1473
+#: includes/class-wc-stripe-webhook-handler.php:2501
 msgid "unknown"
 msgstr "onbekend"
 
@@ -381,7 +435,7 @@ msgstr "Het betalingsbedrag komt niet langer overeen met het totaalbedrag van de
 msgid "%1$s (%2$s) ending in %3$s (expires %4$s/%5$s)"
 msgstr "%1$s (%2$s) eindigend op %3$s (verloopt %4$s/%5$s)"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:592
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:599
 msgid "We're not able to save this payment method. Please try again."
 msgstr "We kunnen deze betaalmethode niet opslaan. Probeer het opnieuw."
 
@@ -404,15 +458,15 @@ msgstr "Gebruik een willekeurig 6-cijferig nummer."
 #. translators: 1) formatted amount with currency, 2) Stripe PaymentIntent ID,
 #. 3) Stripe charge ID, 4) opening anchor tag for the Stripe dashboard link, 5)
 #. closing anchor tag.
-#: includes/class-wc-stripe-webhook-handler.php:1887
+#: includes/class-wc-stripe-webhook-handler.php:1923
 msgid "Stripe captured a charge of %1$s (PaymentIntent %2$s, charge %3$s) after this order was already paid by another gateway. This unexpected charge needs to be refunded manually from the %4$sStripe dashboard%5$s."
 msgstr "Stripe heeft een charge van %1$s (PaymentIntent %2$s, charge %3$s) vastgelegd nadat deze bestelling al was betaald door een andere gateway. Deze onverwachte charge moet handmatig worden terugbetaald vanuit het %4$sStripe dashboard%5$s."
 
-#: includes/class-wc-stripe-order-handler.php:684
+#: includes/class-wc-stripe-order-handler.php:747
 msgid "This order has already been paid, but its status is still pending. The Stripe gateway prevented it from being auto-cancelled as unpaid; please review and update the order status."
 msgstr "Deze bestelling is al betaald, maar de status is nog steeds in behandeling. De Stripe gateway heeft voorkomen dat deze automatisch als onbetaald werd geannuleerd; beoordeel en update de status van de bestelling."
 
-#: includes/class-wc-stripe-api.php:323 includes/class-wc-stripe-api.php:413
+#: includes/class-wc-stripe-api.php:323 includes/class-wc-stripe-api.php:415
 msgid "The Stripe API is temporarily unavailable. Please try again in a few minutes."
 msgstr "De Stripe API is tijdelijk niet beschikbaar. Probeer het over een paar minuten opnieuw."
 
@@ -430,27 +484,27 @@ msgstr "Releaselog"
 
 #. translators: 1) Image tag 2) HTML strong open tag 3) HTML strong closing tag
 #. 4) HTML line break tag
-#: includes/admin/class-wc-stripe-admin-notices.php:765
+#: includes/admin/class-wc-stripe-admin-notices.php:774
 msgid "%1$s%2$sStripe Optimized Checkout is now active%3$s%4$sYour checkout is optimized for sales by dynamically displaying the most relevant payment methods you've enabled for each customer."
 msgstr "%1$s%2$sStripe Optimized Checkout is nu actief%3$s%4$sJe afrekenen is geoptimaliseerd voor verkoop door dynamisch de meest relevante betaalmethoden te tonen die je voor elke klant hebt ingeschakeld."
 
 #. translators: 1) Image tag 2) HTML strong open tag 3) HTML strong closing tag
 #. 4) HTML line break tag
-#: includes/admin/class-wc-stripe-admin-notices.php:752
+#: includes/admin/class-wc-stripe-admin-notices.php:761
 msgid "%1$s%2$sStripe Adaptive Pricing is now active%3$s%4$sYour checkout now shows prices in shoppers' local currency across 150+ countries, growing cross-border revenue by an average of 17.8%%. Stripe handles real-time exchange rates with no currency conversion fees.%4$s*Data is from Stripe global holdback study conducted in 2024"
 msgstr "%1$s%2$sStripe Adaptive Pricing is nu actief%3$s%4$sJe afrekenen toont nu prijzen in de lokale valuta van winkelaars in meer dan 150 landen, wat de grensoverschrijdende omzet met gemiddeld 17,8%% verhoogt. Stripe behandelt realtime wisselkoersen zonder kosten voor valutaconversie. %4$s*Gegevens zijn afkomstig van de Stripe globale holdback-studie uitgevoerd in 2024"
 
 #. translators: 1) Image tag 2) HTML strong open tag 3) HTML strong closing tag
 #. 4) HTML line break tag
-#: includes/admin/class-wc-stripe-admin-notices.php:739
+#: includes/admin/class-wc-stripe-admin-notices.php:748
 msgid "%1$s%2$sStripe Optimized Checkout Suite and Adaptive Pricing are now active%3$s%4$sYour checkout dynamically displays available payment methods most likely to drive conversions. International shoppers also see prices in their local currency, growing cross-border revenue by an average of 17.8%%.%4$s*Data is from Stripe global holdback study conducted in 2024"
 msgstr "%1$s%2$sStripe Optimized Checkout Suite en Adaptive Pricing zijn nu actief%3$s%4$sJe afrekenen toont dynamisch beschikbare betaalmethoden die het meest waarschijnlijk conversies stimuleren. Internationale winkelpers zien ook prijzen in hun lokale valuta, wat de grensoverschrijdende omzet met gemiddeld 17,8%% verhoogt.%4$s*Gegevens zijn afkomstig van de Stripe globale holdback-studie uitgevoerd in 2024"
 
-#: includes/admin/class-wc-stripe-admin-notices.php:725
+#: includes/admin/class-wc-stripe-admin-notices.php:734
 msgid "Review settings"
 msgstr "Beoordeling instellingen"
 
-#: includes/admin/class-wc-stripe-admin-notices.php:719
+#: includes/admin/class-wc-stripe-admin-notices.php:728
 msgid "Learn more ↗"
 msgstr "Lees verder ↗"
 
@@ -460,7 +514,7 @@ msgid "%1$sStripe is temporarily unreachable.%2$s Payments and account updates m
 msgstr "%1$sStripe is tijdelijk niet bereikbaar.%2$s Betalingen en accountupdates kunnen niet doorgaan totdat de verbinding is hersteld. Deze melding verdwijnt automatisch zodra aanvragen weer succesvol zijn."
 
 #. translators: %s: Stripe charge ID
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1542
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1577
 msgid "Recovered the missing Stripe charge ID (%s) from the stored payment intent so the order can be refunded."
 msgstr "Het ontbrekende Stripe doorbelasting ID (%s) hersteld vanuit de opgeslagen betalingsintentie zodat de bestelling kan worden terugbetaald."
 
@@ -731,7 +785,7 @@ msgstr "REST controller %s is niet geladen."
 
 #: includes/agentic-commerce/class-wc-stripe-agentic-commerce-product-list-table.php:237
 #: includes/agentic-commerce/class-wc-stripe-agentic-commerce-product-meta-box.php:78
-#: build/upe-settings.js:26 build/upe-settings.js:29
+#: build/upe-settings.js:26 build/upe-settings.js:30
 msgid "Agentic Commerce"
 msgstr "Agentic Commerce"
 
@@ -848,14 +902,14 @@ msgstr "%1$sTestmodus:%2$s gebruik een willekeurig getal van 6 cijfers."
 
 #. translators: %1$s Converted amount and currency. %2$s Order currency. %3$s
 #. Exchange rate and currency. %4$s Original store amount.
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1478
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1546
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1504
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1572
 msgid "Adaptive Pricing Applied: The customer opted to pay %1$s (1 %2$s = %3$s). Your settlement remains unchanged at the original store price of %4$s."
 msgstr "Adaptieve prijsstelling toegepast: de klant heeft ervoor gekozen om %1$s te betalen (1 %2$s = %3$s). Je afrekening blijft onveranderd op de oorspronkelijke winkelprijs van %4$s."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1446
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1494
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1561
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1472
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1520
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1587
 msgid "This includes a 3.8% conversion fee above the European Central Bank (ECB) interbank rate."
 msgstr "Dit is inclusief 3,8% conversiekosten boven de interbancaire waardering van de Europese Centrale Bank (ECB)."
 
@@ -863,40 +917,40 @@ msgstr "Dit is inclusief 3,8% conversiekosten boven de interbancaire waardering 
 #. Exchange rate and currency.
 #. translators: %1$s Converted amount and currency. %2$s Order currency. %3$s
 #. Exchange rate and currency.
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1440
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1488
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1555
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1466
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1514
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1581
 msgid "Currency Conversion: You chose to pay %1$s for this order at an exchange rate of 1 %2$s = %3$s."
 msgstr "Valuta omrekenen: je hebt ervoor gekozen om %1$s te betalen voor deze bestelling tegen een wisselkoers van 1 %2$s = %3$s."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:372
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:376
 msgid "Copy to clipboard"
 msgstr "Naar klembord kopiëren"
 
-#: includes/class-wc-stripe-webhook-handler.php:2771
+#: includes/class-wc-stripe-webhook-handler.php:2852
 msgid "The async payment for this checkout session has failed."
 msgstr "De async betaling voor deze afrekensessie is mislukt."
 
-#: includes/class-wc-stripe-webhook-handler.php:2835
+#: includes/class-wc-stripe-webhook-handler.php:2916
 msgid "The checkout session has expired."
 msgstr "De afrekensessie is verlopen."
 
-#: includes/class-wc-stripe-intent-controller.php:846
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2489
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2695
+#: includes/class-wc-stripe-intent-controller.php:1097
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2675
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2881
 msgid "Your payment was cancelled. Please try again or use a different payment method."
 msgstr "Je betaling is geannuleerd. Probeer het opnieuw of gebruik een andere betaalmethode."
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:217
-#: includes/class-wc-stripe-checkout-session-manager.php:309
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:226
+#: includes/class-wc-stripe-checkout-session-manager.php:368
 msgid "Cart total"
 msgstr "Winkelwagen totaal"
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:152
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:161
 msgid "Checkout Sessions update API returned an error"
 msgstr "Afrekensessie update API heeft een fout opgeleverd"
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:132
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:141
 msgid "Checkout session ID is required."
 msgstr "Afrekensessie ID is vereist."
 
@@ -928,21 +982,21 @@ msgid "%s is not available for purchase."
 msgstr "%s is niet beschikbaar voor aankoop."
 
 #. translators: 1) Error message from the exception
-#: includes/class-wc-stripe-webhook-handler.php:2601
+#: includes/class-wc-stripe-webhook-handler.php:2682
 msgid "Checkout session processing error: %s"
 msgstr "Fout bij het verwerken van de afrekensessie: %s"
 
 #. translators: 1) Error message from the exception
-#: includes/class-wc-stripe-webhook-handler.php:2593
+#: includes/class-wc-stripe-webhook-handler.php:2674
 msgid "Checkout session could not be processed. %s"
 msgstr "Afrekensessie kon niet worden verwerkt. %s"
 
 #. translators: 1) presentment currency 2) presentment amount
-#: includes/class-wc-stripe-webhook-handler.php:2501
+#: includes/class-wc-stripe-webhook-handler.php:2582
 msgid "Local currency purchase via Adaptive Pricing. Amount paid was: %1$s %2$s"
 msgstr "Aankoop in lokale valuta via adaptieve prijsstelling. Betaald bedrag was: %1$s %2$s"
 
-#: includes/class-wc-stripe-intent-controller.php:1544
+#: includes/class-wc-stripe-intent-controller.php:1879
 msgid "You do not have permission to update this subscription."
 msgstr "Je hebt geen toestemming om dit abonnement te updaten."
 
@@ -1136,51 +1190,51 @@ msgstr "CSV headers op index %d moeten een niet-lege string zijn."
 msgid "iDEAL | Wero"
 msgstr "iDEAL | Wero"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2349
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2530
 msgid "Unable to add this payment method. Please try again or use an alternative method."
 msgstr "Niet mogelijk om deze betaalmethode toe te voegen, probeer het opnieuw of probeer een alternatieve methode."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2323
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2504
 msgid "Unable to create token for the payment method."
 msgstr "Kan token voor de betaalmethode niet aanmaken."
 
-#: includes/class-wc-stripe-intent-controller.php:1557
+#: includes/class-wc-stripe-intent-controller.php:1892
 msgid "We can't process your payment method change at this time. Please try again later."
 msgstr "We kunnen je betaalmethode wijziging op dit moment niet verwerken. Probeer het later nog eens."
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:98
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:103
 msgid "Unable to create Stripe Checkout Session."
 msgstr ""
 "Kan Stripe Checkout Session niet aanmaken.\n"
 "Het lukt niet om een ​​Stripe afrekenen sessie aan te maken."
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:93
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:98
 msgid "Checkout Sessions API returned an error"
 msgstr "Afrekenen sessies API gaf een fout terug"
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:41
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:136
-#: includes/class-wc-stripe-checkout-session-manager.php:359
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:46
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:145
+#: includes/class-wc-stripe-checkout-session-manager.php:418
 msgid "Your cart is currently empty."
 msgstr "Je winkelwagen is momenteel leeg."
 
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:71
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:76
 #: includes/class-wc-stripe-checkout-session-manager.php:95
 msgid "Unable to create or retrieve Stripe customer."
 msgstr "Kan Stripe klant niet aanmaken of ophalen."
 
 #: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:37
-#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:125
+#: includes/ajax-handlers/class-wc-stripe-checkout-sessions-ajax-handler.php:130
 msgid "We're not able to process this request. Please refresh the page and try again."
 msgstr "We konden deze aanvraag niet verwerken. Ververs de pagina en probeer het opnieuw."
 
-#: includes/admin/class-wc-stripe-admin-notices.php:678
+#: includes/admin/class-wc-stripe-admin-notices.php:687
 msgid "Review Settings"
 msgstr "Beoordeling instellingen"
 
 #. translators: 1) HTML strong open tag 2) HTML strong closing tag 3) HTML line
 #. break tag
-#: includes/admin/class-wc-stripe-admin-notices.php:669
+#: includes/admin/class-wc-stripe-admin-notices.php:678
 msgid "%1$sAction Required: Review your Stripe express checkout settings.%2$s%3$sA recent update to the Stripe plugin may have unintentionally changed where Apple Pay and Google Pay buttons appear. Currently, they are active on the product and cart pages but not on the checkout page. Please review your express checkout settings to ensure your customers have the best checkout experience."
 msgstr "%1$sactie vereist: beoordeel je Stripe express afrekenen instellingen.%2$s%3$sEen recente update van de Stripe plugin heeft mogelijk onbedoeld veranderd waar de Apple Pay en Google Pay knoppen verschijnen. Momenteel zijn ze actief op de product- en winkelwagenpagina's, maar niet op de afrekenpagina. Beoordeel je express afrekenen instellingen om ervoor te zorgen dat je klanten de beste afrekenervaring hebben."
 
@@ -1188,7 +1242,7 @@ msgstr "%1$sactie vereist: beoordeel je Stripe express afrekenen instellingen.%2
 msgid "If Adaptive Pricing should be enabled."
 msgstr "Als adaptieve prijsstelling moet worden ingeschakeld."
 
-#: includes/class-wc-stripe-api.php:464
+#: includes/class-wc-stripe-api.php:466
 #: includes/class-wc-stripe-customer.php:934
 msgid "There was a problem retrieving data from the Stripe API endpoint."
 msgstr "Er is een probleem opgetreden bij het ophalen van gegevens van het Stripe API-endpoint."
@@ -1197,7 +1251,7 @@ msgstr "Er is een probleem opgetreden bij het ophalen van gegevens van het Strip
 msgid "There was a problem sending a request to the Stripe API endpoint."
 msgstr "Er is een probleem opgetreden bij het verzenden van een aanvraag naar het Stripe API-endpoint."
 
-#: includes/class-wc-stripe-api.php:888
+#: includes/class-wc-stripe-api.php:892
 msgid "A valid URL was not provided."
 msgstr "Er is geen geldige URL opgegeven."
 
@@ -1209,11 +1263,11 @@ msgstr "Als dit is ingeschakeld, kunnen terugkerende klanten uitchecken met behu
 msgid "Enable saved payment methods"
 msgstr "Opgeslagen betalingsmethoden inschakelen"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3572
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3834
 msgid "This saved payment method is no longer valid. It might be expired, removed, or broken. Please choose a different payment method."
 msgstr "Deze Opgeslagen betaalmethode is niet langer geldig. Het kan verlopen, verwijderd of kapot zijn. Kies een andere betaalmethode."
 
-#: includes/class-wc-stripe-intent-controller.php:1438
+#: includes/class-wc-stripe-intent-controller.php:1773
 msgid "Captcha verification failed. Please try again."
 msgstr "Captcha verificatie mislukt, probeer het opnieuw."
 
@@ -1237,11 +1291,11 @@ msgstr "Opgeslagen iDEAL | Wero betalingen inschakelen voor herhaalde betalingen
 msgid "SEPA Direct Debit tokens when saving iDEAL | Wero methods"
 msgstr "SEPA incasso tokens bij opslaan iDEAL | Wero methoden"
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:175
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:177
 msgid "If \"SEPA tokens for Bancontact\" should be enabled."
 msgstr "Als \"SEPA tokens voor Bancontact\" moet worden ingeschakeld."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:170
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:172
 msgid "If \"SEPA tokens for iDEAL | Wero\" should be enabled."
 msgstr "Als \"SEPA tokens voor iDEAL | Wero\" moet worden ingeschakeld."
 
@@ -1291,7 +1345,7 @@ msgstr "Geoptimaliseerde afrekenen lay-out"
 msgid "The Optimized Checkout layout (accordion or tabs)."
 msgstr "De geoptimaliseerde afreken lay-out (accordeon of tabs)."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2090
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2270
 msgid "We're not able to process this payment. This may be an error on our side. Please contact us if you need any help placing your order."
 msgstr "We kunnen deze betaling niet verwerken. Dit kan een fout aan onze kant zijn. Neem contact met ons op als je hulp nodig hebt bij het plaatsen van je bestelling."
 
@@ -1320,14 +1374,17 @@ msgstr "Optimized Checkout ingeschakeld"
 msgid "Unable to find a matching order."
 msgstr "Kan geen passende volgorde vinden."
 
-#: includes/class-wc-stripe-helper.php:2215
-#: includes/class-wc-stripe-helper.php:2231
-#: includes/class-wc-stripe-helper.php:2277
+#: includes/class-wc-stripe-helper.php:2307
+#: includes/class-wc-stripe-helper.php:2323
+#: includes/class-wc-stripe-helper.php:2369
 #: includes/class-wc-stripe-intent-controller.php:510
-#: includes/class-wc-stripe-intent-controller.php:628
-#: includes/class-wc-stripe-order-helper.php:1296
-#: includes/class-wc-stripe-order-helper.php:1312
-#: includes/class-wc-stripe-order-helper.php:1356
+#: includes/class-wc-stripe-intent-controller.php:559
+#: includes/class-wc-stripe-intent-controller.php:576
+#: includes/class-wc-stripe-intent-controller.php:588
+#: includes/class-wc-stripe-intent-controller.php:708
+#: includes/class-wc-stripe-order-helper.php:1316
+#: includes/class-wc-stripe-order-helper.php:1332
+#: includes/class-wc-stripe-order-helper.php:1376
 msgid "We're not able to process this request. Please try again later."
 msgstr "We kunnen deze aanvraag niet verwerken. Probeer het later opnieuw."
 
@@ -1339,7 +1396,8 @@ msgstr "Controleer op loskoppeling van betaalmethode"
 msgid "Determines if the OC setting is enabled."
 msgstr "Bepaalt of de OC instelling is ingeschakeld."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1846
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1673
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2019
 msgid "Your payment is already being processed. Please wait."
 msgstr "Je betaling wordt al verwerkt. Wacht."
 
@@ -1384,7 +1442,7 @@ msgid_plural "There are approximately %d webhooks pending."
 msgstr[0] "Er is ten minste %d webhook in behandeling."
 msgstr[1] "Er zijn ongeveer %d webhooks in behandeling."
 
-#: includes/admin/class-wc-stripe-admin-notices.php:855
+#: includes/admin/class-wc-stripe-admin-notices.php:864
 #: includes/class-wc-stripe-status.php:268
 msgid "No detached subscriptions found."
 msgstr "Geen vrijstaande abonnementen gevonden."
@@ -1433,34 +1491,34 @@ msgstr "Ontbrekend vereist klantveld: %1$s->%2$s"
 msgid "Missing required customer field: %s"
 msgstr "Ontbrekend vereist klantveld: %s"
 
-#: includes/admin/class-wc-stripe-admin-notices.php:842
+#: includes/admin/class-wc-stripe-admin-notices.php:851
 #: includes/class-wc-stripe-status.php:225
 msgid "List Stripe subscriptions with detached payment method"
 msgstr "Stripe abonnementen met vrijstaande betalingsmethode weergeven"
 
 #. translators: 1) HTML anchor open tag 2) HTML anchor closing tag 3) The
 #. already-translated title of the tool
-#: includes/admin/class-wc-stripe-admin-notices.php:839
+#: includes/admin/class-wc-stripe-admin-notices.php:848
 msgid "To list all your current subscriptions with payment methods detached, go to WooCommerce -> Status -> %1$sTools%2$s -> <strong>%3$s</strong>."
 msgstr "Om een lijst te krijgen van al je huidige abonnementen met vrijstaande betaalmethoden, ga je naar WooCommerce -> Status -> %1$sGereedschappen%2$s -> <strong>%3$s</strong>."
 
-#: includes/admin/class-wc-stripe-admin-notices.php:836
+#: includes/admin/class-wc-stripe-admin-notices.php:845
 msgid "2) Manually update the payment method in the subscription's billing details using a valid payment method from the customer's Stripe account: "
 msgstr "2) Update handmatig de betalingsmethode in de factureringsdetails van het abonnement met een geldige betalingsmethode van het Stripe account van de klant: "
 
-#: includes/admin/class-wc-stripe-admin-notices.php:835
+#: includes/admin/class-wc-stripe-admin-notices.php:844
 msgid " or <br />"
 msgstr " Of <br />"
 
-#: includes/admin/class-wc-stripe-admin-notices.php:834
+#: includes/admin/class-wc-stripe-admin-notices.php:843
 msgid "1) Share the payment method page link with the customer to update it: "
 msgstr "1) Deel de link van de betaalmethode pagina met de klant om deze te updaten: "
 
-#: includes/admin/class-wc-stripe-admin-notices.php:833
+#: includes/admin/class-wc-stripe-admin-notices.php:842
 msgid "To fix this, either: <br />"
 msgstr "Om dit op te lossen: <br />"
 
-#: includes/admin/class-wc-stripe-admin-notices.php:832
+#: includes/admin/class-wc-stripe-admin-notices.php:841
 msgid "The payment method for this subscription has been detached, <strong>preventing renewals</strong>. "
 msgstr "De betalingsmethode voor dit abonnement is losgekoppeld, <strong>voorkomt verlengingen</strong>. "
 
@@ -1499,7 +1557,7 @@ msgid "The refund for order %1$s from %2$s has failed. Reason:  %3$s. The custom
 msgstr "De terugbetaling voor bestelling %1$s van %2$s is mislukt. Reden:  %3$s. De klant is ook op de hoogte gesteld."
 
 #. translators: %s is the order ID
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2141
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2321
 msgid "We're not able to process this payment. The saved payment method for order %s could not be found."
 msgstr "We kunnen deze betaling niet verwerken. De opgeslagen betaalmethode voor bestelling %s kon niet worden gevonden."
 
@@ -1537,32 +1595,32 @@ msgstr "Wordt naar een klant verzonden wanneer een terugbetaling mislukt of word
 msgid "Refund failure emails are sent to the admin when an attempt to process a refund fails."
 msgstr "E-mails over mislukte terugbetalingen worden naar de beheerder verzonden als een poging om een terugbetaling te verwerken mislukt."
 
-#: includes/class-wc-stripe-helper.php:2150
-#: includes/compat/class-wc-stripe-email-failed-refund.php:102
+#: includes/class-wc-stripe-helper.php:2242
+#: includes/compat/class-wc-stripe-email-failed-refund.php:117
 msgid "Unknown reason"
 msgstr "Onbekende reden"
 
-#: includes/class-wc-stripe-helper.php:2147
+#: includes/class-wc-stripe-helper.php:2239
 msgid "We stopped processing the refund"
 msgstr "We zijn gestopt met het verwerken van de terugbetaling"
 
-#: includes/class-wc-stripe-helper.php:2145
+#: includes/class-wc-stripe-helper.php:2237
 msgid "The original payment method was lost or stolen"
 msgstr "De oorspronkelijke betaalmethode is verloren of gestolen"
 
-#: includes/class-wc-stripe-helper.php:2143
+#: includes/class-wc-stripe-helper.php:2235
 msgid "We could not process the refund at this time"
 msgstr "We konden de terugbetaling op dit moment niet verwerken"
 
-#: includes/class-wc-stripe-helper.php:2141
+#: includes/class-wc-stripe-helper.php:2233
 msgid "The original payment method has expired or was canceled"
 msgstr "De oorspronkelijke betaalmethode is verlopen of geannuleerd"
 
-#: includes/class-wc-stripe-helper.php:2139
+#: includes/class-wc-stripe-helper.php:2231
 msgid "The refund was declined"
 msgstr "De terugbetaling is geweigerd"
 
-#: includes/class-wc-stripe-helper.php:2137
+#: includes/class-wc-stripe-helper.php:2229
 msgid "The charge has been disputed"
 msgstr "De aanklacht is betwist"
 
@@ -1617,22 +1675,22 @@ msgid "Amazon Pay is a payment method that allows customers to pay with their Am
 msgstr "Amazon Pay is een betaalmethode waarmee klanten kunnen betalen met hun Amazon account."
 
 #. translators: 1) the Amazon Pay payment method's email
-#: includes/compat/trait-wc-stripe-subscriptions.php:1540
+#: includes/compat/trait-wc-stripe-subscriptions.php:1551
 msgid "Via Amazon Pay (%1$s)"
 msgstr "Via Amazon Pay (%1$s)"
 
 #. translators: 1) bank name, 2) last 4 digits of account.
-#: includes/compat/trait-wc-stripe-subscriptions.php:1531
+#: includes/compat/trait-wc-stripe-subscriptions.php:1542
 msgid "Via %1$s ending in %2$s"
 msgstr "Via %1$s eindigend op %2$s"
 
 #. translators: last 4 digits of account.
-#: includes/compat/trait-wc-stripe-subscriptions.php:1525
+#: includes/compat/trait-wc-stripe-subscriptions.php:1536
 #: includes/payment-tokens/class-wc-stripe-becs-debit-payment-token.php:48
 msgid "BECS Direct Debit ending in %s"
 msgstr "BECS Automatische Incasso eindigend op %s"
 
-#: includes/class-wc-stripe-intent-controller.php:1099
+#: includes/class-wc-stripe-intent-controller.php:1430
 msgid "Payments as per agreement"
 msgstr "Betalingen volgens afspraak"
 
@@ -1644,14 +1702,14 @@ msgstr "#%1$s: %2$s | %3$s<br/>"
 
 #. translators: this is a text for a link pointing to the customer's page on
 #. Stripe
-#: includes/admin/class-wc-stripe-admin-notices.php:829
+#: includes/admin/class-wc-stripe-admin-notices.php:838
 #: includes/compat/class-wc-stripe-subscriptions-helper.php:275
 msgid "Stripe customer page &rarr;"
 msgstr "Stripe klantenpagina &rarr;"
 
 #. translators: this is a text for a link pointing to the customer's payment
 #. method page
-#: includes/admin/class-wc-stripe-admin-notices.php:823
+#: includes/admin/class-wc-stripe-admin-notices.php:832
 #: includes/compat/class-wc-stripe-subscriptions-helper.php:269
 msgid "Payment method page &rarr;"
 msgstr "Betaalmethode pagina &rarr;"
@@ -1685,13 +1743,13 @@ msgid "Canadian Pre-Authorized Debit is a payment method that allows customers t
 msgstr "Canadian Pre-Authorized Debit is een betaalmethode waarmee klanten kunnen betalen via hun Canadese bankrekening."
 
 #. translators: 1) the Bacs Direct Debit payment method's last 4 numbers
-#: includes/compat/trait-wc-stripe-subscriptions.php:1537
+#: includes/compat/trait-wc-stripe-subscriptions.php:1548
 msgid "Via Bacs Direct Debit ending in (%1$s)"
 msgstr "Via Bacs Direct Debit eindigend op (%1$s)"
 
 #. translators: 1) account type (checking, savings), 2) last 4 digits of
 #. account.
-#: includes/compat/trait-wc-stripe-subscriptions.php:1518
+#: includes/compat/trait-wc-stripe-subscriptions.php:1529
 msgid "Via %1$s Account ending in %2$s"
 msgstr "Via %1$s account eindigend op %2$s"
 
@@ -1805,11 +1863,11 @@ msgstr "Je kunt de bestelling zo bewerken dat het totaal lager is dan of gelijk 
 msgid "Attempting to capture more than the authorized amount will fail with an error."
 msgstr "Als je meer dan het toegestane bedrag probeert vast te leggen, zal dit mislukken met een fout."
 
-#: includes/class-wc-stripe-intent-controller.php:1421
+#: includes/class-wc-stripe-intent-controller.php:1756
 msgid "You cannot add a new payment method so soon after the previous one."
 msgstr "Je kunt geen nieuwe betaalmethode toevoegen zo kort na de vorige."
 
-#: includes/class-wc-stripe-helper.php:295
+#: includes/class-wc-stripe-helper.php:352
 msgid "Your card has insufficient funds."
 msgstr "Je kaart heeft onvoldoende saldo."
 
@@ -1835,8 +1893,9 @@ msgstr "Je hebt geen toestemming om dit te doen."
 
 #. translators: %s: field name
 #. translators: %s is an input field name
+#. translators: %s is the name of a required checkout field.
 #: includes/payment-methods/class-wc-stripe-express-checkout-custom-fields.php:147
-#: build/upe-classic.js:5
+#: build/upe-classic.js:5 build/upe-classic.js:8
 msgid "%s is a required field."
 msgstr "%s is een vereist veld."
 
@@ -1876,19 +1935,19 @@ msgstr "Deze betaling is verlopen."
 msgid "A dispute was created for this order."
 msgstr "Er is een geschil ontstaan voor deze bestelling."
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:1141
+#: includes/compat/trait-wc-stripe-subscriptions.php:1152
 msgid "Invalid payment method ID. A valid \"Stripe Payment Method ID\" must begin with \"src_\", \"pm_\", or \"card_\"."
 msgstr "Ongeldige betaalmethode ID. Een geldige \"Stripe betaalmethode ID\" moet beginnen met \"src_\", \"pm_\", of \"card_\"."
 
-#: includes/class-wc-stripe-helper.php:294
+#: includes/class-wc-stripe-helper.php:351
 msgid "We are unable to authenticate your payment method. Please choose a different payment method and try again."
 msgstr "We kunnen je betaalmethode niet verifiëren. Kies een andere betaalmethode en probeer het opnieuw."
 
-#: includes/class-wc-stripe-intent-controller.php:1578
+#: includes/class-wc-stripe-intent-controller.php:1913
 msgid "Payment method updated for all your current subscriptions."
 msgstr "Betaalmethode geüpdatet voor al je huidige abonnementen."
 
-#: includes/class-wc-stripe-intent-controller.php:1560
+#: includes/class-wc-stripe-intent-controller.php:1895
 msgid "Payment method updated."
 msgstr "Betaalmethode geüpdatet."
 
@@ -1898,12 +1957,12 @@ msgid "https://stripe.com/"
 msgstr "https://stripe.com/"
 
 #. translators: 1) country.
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1554
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1583
 msgid "The Express Checkout button is not supported in %1$s because some required fields couldn't be verified. Please proceed to the checkout page and try again."
 msgstr "De expres afrekenen knop wordt niet ondersteund in %1$s omdat sommige vereiste velden niet konden worden geverifieerd. Ga naar de afreken pagina en probeer het opnieuw."
 
 #. Translators: %s is the name of the shipping method.
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:352
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:373
 msgid "Shipping (%s)"
 msgstr "Verzending (%s)"
 
@@ -1943,18 +2002,18 @@ msgstr "%1$sVoortgang: %2$s %3$s%% voltooid"
 msgid "%1$sProgress: %2$s %3$sWe are still identifying all subscriptions that require updating.%4$s"
 msgstr "%1$sVoortgang: %2$s %3$sWe zijn nog steeds bezig met het identificeren van alle abonnementen die geüpdatet moeten worden.%4$s"
 
-#: includes/admin/class-wc-stripe-admin-notices.php:714 build/upe-settings.js:5
+#: includes/admin/class-wc-stripe-admin-notices.php:723 build/upe-settings.js:5
 msgid "Stripe logo"
 msgstr "Stripe logo"
 
 #. translators: 1) email address associated with the Stripe Link payment method
-#: includes/compat/trait-wc-stripe-subscriptions.php:1514
+#: includes/compat/trait-wc-stripe-subscriptions.php:1525
 msgid "Via Stripe Link (%1$s)"
 msgstr "Via Stripe link (%1$s)"
 
-#: includes/class-wc-stripe-intent-controller.php:1533
-#: includes/class-wc-stripe-intent-controller.php:1539
-#: includes/class-wc-stripe-intent-controller.php:1550
+#: includes/class-wc-stripe-intent-controller.php:1868
+#: includes/class-wc-stripe-intent-controller.php:1874
+#: includes/class-wc-stripe-intent-controller.php:1885
 msgid "We're not able to process this subscription change payment request payment. Please try again later."
 msgstr "Wij kunnen deze aanvraag om betaling voor de wijziging van het abonnement niet verwerken. Probeer het later opnieuw."
 
@@ -1982,7 +2041,7 @@ msgstr "Stripe is bijna klaar. Om te beginnen, ga naar %1$sje instellingen%2$s e
 msgid "Stripe Gateway: The payment method used for renewals was updated from Sources to PaymentMethods."
 msgstr "Stripe gateway: de betalingsmethode gebruikt voor verlengingen was geüpdatet van Sources naar PaymentMethods."
 
-#: includes/admin/class-wc-rest-stripe-account-keys-controller.php:443
+#: includes/admin/class-wc-rest-stripe-account-keys-controller.php:451
 #: build/amazon-pay-settings.js:4 build/express-checkout-settings.js:4
 #: build/link-settings.js:4 build/payment-gateways.js:4 build/upe-settings.js:4
 msgid "Webhooks have been setup successfully."
@@ -1997,7 +2056,7 @@ msgstr "Er was een probleem met het instellen van je webhooks, probeer het later
 msgid "There was a problem setting up your webhooks. %s"
 msgstr "Er was een probleem bij het instellen van je webhooks. %s"
 
-#: includes/admin/class-wc-rest-stripe-account-keys-controller.php:427
+#: includes/admin/class-wc-rest-stripe-account-keys-controller.php:434
 msgid "Please wait at least 1 minute before trying to configure webhooks again."
 msgstr "Wacht minstens 1 minuut voordat je opnieuw probeert webhooks te configureren."
 
@@ -2025,11 +2084,11 @@ msgid "Cash App is a popular consumer app in the US that allows customers to ban
 msgstr "Cash App is een populaire consumenten app in de VS waarmee klanten kunnen bankieren, investeren, geld verzenden en ontvangen met hun digitale wallet."
 
 #. translators: 1) Cash App Cashtag
-#: includes/compat/trait-wc-stripe-subscriptions.php:1511
+#: includes/compat/trait-wc-stripe-subscriptions.php:1522
 msgid "Via Cash App Pay (%1$s)"
 msgstr "Via Cash App Pay (%1$s)"
 
-#: includes/class-wc-stripe-helper.php:293
+#: includes/class-wc-stripe-helper.php:350
 msgid "Invalid wallet payment type, please try again or use an alternative method."
 msgstr "Ongeldig wallet betalings type, probeer het opnieuw of gebruik een alternatieve methode."
 
@@ -2117,54 +2176,54 @@ msgid "Refunding unavailable"
 msgstr "Terugbetaling niet beschikbaar"
 
 #. translators: transaction id
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:756
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:785
 msgid "Stripe charge authorized (Charge ID: %s). Process order to take payment, or cancel to remove the pre-authorization. Refunding is unavailable until payment has been captured."
 msgstr "Stripe betaling geautoriseerd (Charge ID: %s). Verwerk bestelling om betaling op te nemen, of annuleer om de pre-autorisatie te verwijderen. Restitutie is niet beschikbaar totdat de betaling is vastgelegd."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4235
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4500
 msgid "This payment method type is not available in the selected country."
 msgstr "Dit betaalmethode type is niet beschikbaar in het geselecteerde land."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4209
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4474
 msgid "The selected payment method type is invalid."
 msgstr "Het geselecteerde type betaalmethode is ongeldig."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3664
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3694
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3926
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3956
 msgid "The selected payment method isn't valid."
 msgstr "De geselecteerde betaalmethode is niet geldig."
 
 #. translators: localized exception message
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2106
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2286
 msgid "Payment failed: %s"
 msgstr "Betaling mislukt: %s"
 
 #. translators: localized exception message
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2082
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2262
 msgid "There was an error processing the payment: %s"
 msgstr "Er is een fout opgetreden bij het verwerken van de betaling: %s"
 
-#: includes/class-wc-stripe-intent-controller.php:1472
+#: includes/class-wc-stripe-intent-controller.php:1807
 msgid "There was an error adding this payment method. Please refresh the page and try again"
 msgstr "Er is een fout opgetreden bij het toevoegen van deze betaalmethode. Vernieuw de pagina en probeer het opnieuw"
 
-#: includes/class-wc-stripe-intent-controller.php:1426
+#: includes/class-wc-stripe-intent-controller.php:1761
 msgid "Unable to verify your request. Please refresh the page and try again."
 msgstr "Kan je aanvraag niet verifiëren. Vernieuw de pagina en probeer het opnieuw."
 
-#: includes/class-wc-stripe-intent-controller.php:1258
+#: includes/class-wc-stripe-intent-controller.php:1589
 msgid "Please reach out to us if the problem persists."
 msgstr "Neem contact met ons op als het probleem aanhoudt."
 
-#: includes/class-wc-stripe-intent-controller.php:1232
+#: includes/class-wc-stripe-intent-controller.php:1563
 msgid "There was a problem processing the payment."
 msgstr "Er was een probleem bij het verwerken van de betaling."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:206
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:208
 msgid "The order for the payment method IDs to be saved."
 msgstr "De volgorde voor het opslaan van de betaalmethode ID's."
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:460
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:465
 msgid "The chosen subscription product is not supported."
 msgstr "Het gekozen abonnementsproduct wordt niet ondersteund."
 
@@ -2181,7 +2240,7 @@ msgstr "%1$sTestmodus actief: %2$s alle transacties worden gesimuleerd. Klanten 
 
 #: includes/class-wc-stripe-intent-controller.php:368
 #: includes/class-wc-stripe-intent-controller.php:451
-#: includes/class-wc-stripe-intent-controller.php:718
+#: includes/class-wc-stripe-intent-controller.php:943
 msgid "Unable to process your request. Please reload the page and try again."
 msgstr "Niet in staat om je aanvraag te verwerken. Herlaad de pagina en probeer het opnieuw."
 
@@ -2246,11 +2305,11 @@ msgstr "WooCommerce Stripe - We hebben onlangs wijzigingen aangebracht in Stripe
 msgid "All other general Stripe settings can be adjusted %1$shere%2$s "
 msgstr "Alle andere algemene Stripe instellingen kunnen %1$shier%2$s worden aangepast "
 
-#: includes/class-wc-stripe.php:737
+#: includes/class-wc-stripe.php:753
 msgid "Stripe Sofort"
 msgstr "Stripe Sofort"
 
-#: includes/class-wc-stripe.php:739
+#: includes/class-wc-stripe.php:755
 msgid "Stripe iDEAL"
 msgstr "Stripe iDEAL"
 
@@ -2266,76 +2325,76 @@ msgstr "OXXO is een Mexicaanse supermarktketen waarmee klanten hun rekeningen en
 msgid "Boleto is an official payment method in Brazil. Customers receive a voucher that can be paid at authorized agencies or banks, ATMs, or online bank portals."
 msgstr "Boleto is een officiële betaalmethode in Brazilië. Klanten ontvangen een voucher die kan worden betaald bij geautoriseerde instanties of banken, geldautomaten of online bankportalen."
 
-#: includes/class-wc-stripe-webhook-handler.php:1524
+#: includes/class-wc-stripe-webhook-handler.php:1560
 msgid "Payment not completed in time"
 msgstr "Betaling niet op tijd afgerond"
 
 #. translators: $1%s payment intent ID
-#: includes/class-wc-stripe-order-helper.php:1151
+#: includes/class-wc-stripe-order-helper.php:1171
 msgid "Stripe payment intent created (Payment Intent ID: %1$s)"
 msgstr "Stripe betaal intentie aangemaakt (betaal intentie ID: %1$s)"
 
-#: includes/class-wc-stripe-helper.php:292
+#: includes/class-wc-stripe-helper.php:349
 msgid "Invalid Tax Id, please try again with a valid tax id"
 msgstr "Ongeldig fiscaal nummer, probeer het opnieuw met een geldig fiscaal nummer"
 
-#: includes/class-wc-stripe-helper.php:291
+#: includes/class-wc-stripe-helper.php:348
 msgid "Invalid country code, please try again with a valid country code"
 msgstr "Ongeldige landcode, probeer het opnieuw met een geldige landcode"
 
-#: includes/class-wc-stripe-helper.php:290
+#: includes/class-wc-stripe-helper.php:347
 msgid "The order total is too low for this payment method"
 msgstr "Het totaal van de bestelling is te laag voor deze betaalmethode"
 
-#: includes/class-wc-stripe-helper.php:289
+#: includes/class-wc-stripe-helper.php:346
 msgid "The order total is too high for this payment method"
 msgstr "Het totaal van de bestelling is te hoog voor deze betaalmethode"
 
-#: includes/class-wc-stripe-helper.php:279
+#: includes/class-wc-stripe-helper.php:336
 msgid "Invalid zip code, please correct and try again"
 msgstr "Ongeldige postcode, corrigeer en probeer opnieuw"
 
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-oxxo.php:44
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "OXXO"
 msgstr "OXXO"
 
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-boleto.php:44
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "Boleto"
 msgstr "Boleto"
 
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:243
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:254
 msgid "Unknown error"
 msgstr "Onbekende fout"
 
 #. translators: %s: the error message.
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:242
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:253
 msgid "Payment capture failed to complete with the following message: %s"
 msgstr "Het vastleggen van de betaling kan niet worden afgerond met het volgende bericht: %s"
 
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:209
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:220
 msgid "WooCommerce Stripe In-Person Payments"
 msgstr "WooCommerce Stripe persoonlijke betalingen"
 
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:196
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:207
 msgid "The payment cannot be captured"
 msgstr "De betaling kan niet worden vastgelegd"
 
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:183
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:194
 msgid "Payment cannot be captured for partially or fully refunded orders."
 msgstr "Betaling kan niet worden vastgelegd voor gedeeltelijk of volledig terugbetaalde bestellingen."
 
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:127
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:138
 msgid "Invalid order status"
 msgstr "Ongeldige bestelstatus"
 
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:116
-#: includes/admin/class-wc-rest-stripe-orders-controller.php:178
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:127
+#: includes/admin/class-wc-rest-stripe-orders-controller.php:189
 msgid "Order not found"
 msgstr "Bestelling niet gevonden"
 
@@ -2343,7 +2402,7 @@ msgstr "Bestelling niet gevonden"
 msgid "Stripe API did not return a connection token."
 msgstr "Stripe API heeft geen verbindingstoken teruggestuurd."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2655
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2738
 msgid "CPF/CNPJ is a required field"
 msgstr "CPF/CNPJ is een vereist veld"
 
@@ -2357,8 +2416,9 @@ msgstr "stripe - Bestellen"
 
 #: includes/abstracts/abstract-wc-stripe-payment-gateway-voucher.php:278
 #: includes/abstracts/abstract-wc-stripe-payment-gateway-voucher.php:402
-#: includes/class-wc-stripe-intent-controller.php:648
-#: includes/class-wc-stripe-webhook-handler.php:1452
+#: includes/class-wc-stripe-intent-controller.php:728
+#: includes/class-wc-stripe-webhook-handler.php:1472
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2144
 msgid "Awaiting payment."
 msgstr "In afwachting van betaling."
 
@@ -2378,8 +2438,10 @@ msgstr "Multibanco is een interbancair netwerk dat de geldautomaten van alle gro
 msgid "Alipay is a popular wallet in China, operated by Ant Financial Services Group, a financial services provider affiliated with Alibaba."
 msgstr "Alipay is een populaire wallet in china, die wordt beheerd door Ant Financial Services Group, een financiële dienstverlener die gelieerd is aan Alibaba."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3389
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3399
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3597
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3603
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3610
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3620
 msgid "We're not able to add this payment method. Please try again later."
 msgstr "We kunnen deze betaalmethode niet toevoegen. Probeer het later opnieuw."
 
@@ -2395,15 +2457,15 @@ msgstr "Terugbetaling geannuleerd voor %1$s - Terugbetaling ID: %2$s - Reden: %3
 msgid "Refund failed for %1$s - Refund ID: %2$s - Reason: %3$s"
 msgstr "Terugbetaling mislukt voor %1$s - Terugbetaling ID: %2$s - Reden: %3$s"
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:180
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:182
 msgid "If credit card number field, expiry date field, and CVC field should be separate."
 msgstr "Het veld voor het creditcardnummer, het veld voor de vervaldatum en het CVC veld moeten gescheiden zijn."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:165
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:167
 msgid "If \"Saved cards\" should be enabled."
 msgstr "Als \"Opgeslagen kaarten\" moet worden ingeschakeld."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:160
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:162
 msgid "If manual capture of charges should be enabled."
 msgstr "Als het handmatig vastleggen van kosten moet worden ingeschakeld."
 
@@ -2420,11 +2482,11 @@ msgstr "Als Stripe moet worden ingeschakeld."
 msgid "Payment methods"
 msgstr "Betaalmethoden"
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:190
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:192
 msgid "When enabled, payment error logs will be saved to WooCommerce > Status > Logs."
 msgstr "Als deze optie is ingeschakeld, worden logs over betalingsfouten opgeslagen in WooCommerce > Status > Logs."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:185
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:187
 #: build/upe-settings.js:4
 msgid "When enabled, we'll include the order number for card and express checkout transactions."
 msgstr "Als dit is ingeschakeld, vermelden we het bestelnummer met een kaart en expres afrekenen transacties."
@@ -2442,26 +2504,26 @@ msgstr "Opgeslagen betalingsmethoden"
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-sofort.php:29
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "Sofort"
 msgstr "Sofort"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:694
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:701
 #: build/upe-settings.js:6
 msgid "Requires currency"
 msgstr "Vereist valuta"
 
 #. translators: %s: List of comma-separated currencies.
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:693
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:700
 msgid "In order to be used at checkout, the payment method requires the store currency to be set to one of: %s"
 msgstr "Om gebruikt te kunnen worden bij het afrekenen, vereist de betaalmethode dat de winkel valuta is ingesteld op een van: %s"
 
 #. translators: %1: Payment method name
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:684
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:691
 msgid "%1$s won't be visible to your customers until you provide the required information. Follow the instructions Stripe has sent to your e-mail address."
 msgstr "%1$s zal niet zichtbaar zijn voor je klanten totdat je de vereiste informatie verstrekt. Volg de instructies die Stripe naar je e-mailadres heeft verzonden."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:681
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:688
 msgid "Pending activation"
 msgstr "In afwachting van activering"
 
@@ -2523,7 +2585,7 @@ msgstr "Laat je klanten betalen met grote credit- en debitcards zonder je winkel
 msgid "Bancontact is the most popular online payment method in Belgium, with over 15 million cards in circulation."
 msgstr "Bancontact is de populairste online betaalmethode in België, met meer dan 15 miljoen kaarten in omloop."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3293
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3498
 #: build/upe-settings.js:10
 msgid "Get more payment methods"
 msgstr "Krijg meer betaalmethoden"
@@ -2534,7 +2596,7 @@ msgstr "Krijg meer betaalmethoden"
 #: includes/class-wc-stripe-status.php:145
 #: includes/class-wc-stripe-status.php:190
 #: includes/class-wc-stripe-status.php:205
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3282
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3487
 msgid "No"
 msgstr "Nee"
 
@@ -2544,51 +2606,51 @@ msgstr "Nee"
 #: includes/class-wc-stripe-status.php:145
 #: includes/class-wc-stripe-status.php:190
 #: includes/class-wc-stripe-status.php:205
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3282
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3487
 msgid "Yes"
 msgstr "Ja"
 
 #. translators: $1%s payment method label
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3271
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3476
 msgid "%1$s is not available to your customers when manual capture is enabled."
 msgstr "%1$s is niet beschikbaar voor je klanten wanneer handmatig vastleggen is ingeschakeld."
 
 #. translators: $1%s payment method ID, $2%s "enabled" or "disabled"
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3265
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3470
 msgid "The &quot;%1$s&quot; payment method is currently %2$s"
 msgstr "De &quot;%1$s&quot; betaalmethode is momenteel %2$s"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3259
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3464
 msgid "disabled"
 msgstr "uitgeschakeld"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3259
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3464
 msgid "enabled"
 msgstr "ingeschakeld"
 
 #: includes/class-wc-stripe-status.php:171
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3249
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3454
 #: build/upe-settings.js:4 build/upe-settings.js:5
 msgid "Enabled"
 msgstr "Ingeschakeld"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3248
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3453
 msgid "Method"
 msgstr "Methode"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3244
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3449
 msgid "Select payments available to customers at checkout. We'll only show your customers the most relevant payment methods based on their currency and location."
 msgstr "Selecteer betalingen die beschikbaar zijn voor klanten bij het afrekenen. Wij tonen je klanten alleen de meest relevante betaalmethoden op basis van hun valuta en locatie."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2352
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2533
 msgid "Failed to add payment method."
 msgstr "Kan geen betalingsmethode toevoegen."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2314
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2494
 msgid "Payment method successfully added."
 msgstr "Betaalmethode succesvol toegevoegd."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:601
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:608
 msgid "There was a problem processing the payment. Please check your email inbox and refresh the page to try again."
 msgstr "Er was een probleem met het verwerken van de betaling. Controleer je e-mail inbox en vernieuw de pagina om het opnieuw te proberen."
 
@@ -2599,9 +2661,9 @@ msgid_plural "%d payment methods"
 msgstr[0] "%d betaalmethode"
 msgstr[1] "%d betaalmethoden"
 
-#: includes/class-wc-stripe-intent-controller.php:671
-#: includes/class-wc-stripe-intent-controller.php:1444
-#: includes/class-wc-stripe-intent-controller.php:1451
+#: includes/class-wc-stripe-intent-controller.php:896
+#: includes/class-wc-stripe-intent-controller.php:1779
+#: includes/class-wc-stripe-intent-controller.php:1786
 msgid "We're not able to add this payment method. Please refresh the page and try again."
 msgstr "We zijn niet in staat om deze betaalmethode toe te voegen. Vernieuw de pagina en probeer het opnieuw."
 
@@ -2663,25 +2725,24 @@ msgstr "Expres afrekenen aanpassen"
 msgid "Payment method IDs that should be enabled. Other methods will be disabled."
 msgstr "Betaalmethode ID's die moeten worden ingeschakeld. Andere methoden zullen worden uitgeschakeld."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:138
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:126
 msgid "Express checkout button themes."
 msgstr "Expres afrekenen knop thema's."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:97
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:144
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:132
 msgid "Express checkout button sizes."
 msgstr "Expres afrekenknop groottes."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:132
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:120
 msgid "Express checkout button types."
 msgstr "Expres afrekenknop typen."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:103
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:151
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:97
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:153
 msgid "Express checkout locations that should be enabled."
 msgstr "Express afrekenlocaties die moeten worden ingeschakeld."
 
-#: includes/admin/class-wc-rest-stripe-settings-controller.php:127
+#: includes/admin/class-wc-rest-stripe-settings-controller.php:115
 msgid "If Stripe express checkouts should be enabled."
 msgstr "Als Stripe expres afrekenen moet worden ingeschakeld."
 
@@ -2714,30 +2775,34 @@ msgstr "Je Stripe API geheim, verkregen via je Stripe dashboard."
 msgid "Your Stripe API Publishable key, obtained from your Stripe dashboard."
 msgstr "Je Stripe API publiceerbare sleutel, verkregen van je Stripe dashboard."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3294
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3499
 msgid "You must save your changes."
 msgstr "Je moet je wijzigingen opslaan."
 
 #. translators: localized exception message
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2499
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2685
 msgid "UPE payment failed: %s"
 msgstr "UPE betaling mislukt: %s"
 
 #: includes/class-wc-stripe-intent-controller.php:131
 #: includes/class-wc-stripe-intent-controller.php:137
-#: includes/class-wc-stripe-intent-controller.php:778
-#: includes/class-wc-stripe-intent-controller.php:786
-#: includes/class-wc-stripe-intent-controller.php:916
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1617
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2751
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2760
+#: includes/class-wc-stripe-intent-controller.php:1003
+#: includes/class-wc-stripe-intent-controller.php:1011
+#: includes/class-wc-stripe-intent-controller.php:1073
+#: includes/class-wc-stripe-intent-controller.php:1236
+#: includes/class-wc-stripe-intent-controller.php:1245
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1643
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2937
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2946
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3753
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5342
 msgid "We're not able to process this payment. Please try again later."
 msgstr "We kunnen deze betaling niet verwerken. Probeer het later nog eens."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1290
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:1316
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-acss.php:116
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-blik.php:127
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:886
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:893
 msgid "An error was encountered when preparing the payment form. Please try again later."
 msgstr "Er is een fout opgetreden bij het voorbereiden van het betalingsformulier. Probeer het later nog eens."
 
@@ -2815,11 +2880,11 @@ msgstr "Terug naar betalingen"
 
 #. translators: The text encapsulated in `**` can be replaced with "Apple Pay"
 #. or "Google Pay". Please translate this text, but don't remove the `**`.
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1881
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1910
 msgid "To complete your transaction with **the selected payment method**, you must log in or create an account with our site."
 msgstr "Om je transactie met **de geselecteerde betaalwijze** af te ronden, moet je inloggen of een account aanmaken op onze site."
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1279
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1308
 msgid "Unable to provide shipping options for Payment Requests."
 msgstr "Kan geen verzendopties geven voor betalingsaanvragen."
 
@@ -2851,9 +2916,9 @@ msgid "Credit / Debit Card"
 msgstr "Creditcard / Betaalkaart"
 
 #. translators: %1$s is a stripe error message
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1338
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1421
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1435
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1373
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1456
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1470
 msgid "There was a problem initiating a refund: %1$s"
 msgstr "Er was een probleem bij het starten van een teruggave: %1$s"
 
@@ -2946,12 +3011,12 @@ msgstr "De webhook miste verwachte headers"
 msgid "No error"
 msgstr "Geen fout"
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1454
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1489
 msgid "The authorization was voided and the order cancelled. Click okay to continue, then refresh the page."
 msgstr "De autorisatie is gestorneerd en de bestelling is geannuleerd. Klik op OK om door te gaan en vernieuw de pagina."
 
 #. translators: amount (including currency symbol)
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1449
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1484
 msgid "Pre-Authorization for %s voided."
 msgstr "Pre-autorisatie voor %s is gestorneerd."
 
@@ -2989,15 +3054,16 @@ msgstr "Je kaart kon niet ingesteld worden voor toekomstig gebruik."
 #: includes/abstracts/abstract-wc-stripe-payment-gateway-voucher.php:396
 #: includes/class-wc-stripe-intent-controller.php:264
 #: includes/class-wc-stripe-intent-controller.php:504
-#: includes/class-wc-stripe-intent-controller.php:902
+#: includes/class-wc-stripe-intent-controller.php:1217
+#: includes/class-wc-stripe-intent-controller.php:1222
 msgid "Unable to verify your request. Please reload the page and try again."
 msgstr "Niet mogelijk om je aanvraag te verifiëren. Laad de pagina opnieuw en probeer het opnieuw."
 
-#: includes/class-wc-stripe-helper.php:287
+#: includes/class-wc-stripe-helper.php:344
 msgid "Unable to save this payment method, please try again or use alternative method."
 msgstr "Niet mogelijk om deze betaalmethode op te slaan, probeer het opnieuw of probeer een alternatieve methode."
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:97
+#: includes/admin/class-wc-stripe-inbox-notes.php:98
 msgid "Boost sales with Apple Pay!"
 msgstr "Verhoog je verkoop met Apple Pay!"
 
@@ -3033,29 +3099,29 @@ msgstr "Kan body niet coderen voor aanvraag aan WooCommerce Connect server."
 msgid "Unable to send request to WooCommerce Connect server. Body must be an array."
 msgstr "Kan aanvraag niet verzenden naar de WooCommerce Connect server. De body moet een array zijn."
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:213
+#: includes/admin/class-wc-stripe-inbox-notes.php:214
 #: includes/notes/class-wc-stripe-bnpl-promotion-note.php:47
 #: build/upe-settings.js:6 build/upe-settings.js:15
 msgid "Learn more"
 msgstr "Ontdek meer"
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:207
+#: includes/admin/class-wc-stripe-inbox-notes.php:208
 msgid "The WooCommerce Stripe Gateway extension attempted to perform domain registration on behalf of your store, but was unable to do so. This must be resolved before Apple Pay can be offered to your customers."
 msgstr "De WooCommerce Stripe Gateway extensie heeft geprobeerd domeinregistratie uit te voeren namens je winkel, maar dit is niet gelukt. Dit moet worden opgelost voordat Apple Pay aan je klanten kan worden aangeboden."
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:206
+#: includes/admin/class-wc-stripe-inbox-notes.php:207
 msgid "Apple Pay domain registration needed"
 msgstr "Apple Pay domeinregistratie vereist"
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:190
+#: includes/admin/class-wc-stripe-inbox-notes.php:191
 msgid "See marketing guide"
 msgstr "Bekijk de marketing gids"
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:184
+#: includes/admin/class-wc-stripe-inbox-notes.php:185
 msgid "Now that you accept Apple Pay® with Stripe, you can increase conversion rates by letting your customers know that Apple Pay is available. Here’s a marketing guide to help you get started."
 msgstr "Nu je Apple Pay® met Stripe accepteert, kan je de conversieratio's verhogen door je klanten te laten weten dat Apple Pay beschikbaar is. Hier is een marketinggids om je op weg te helpen."
 
-#: includes/admin/class-wc-stripe-inbox-notes.php:94
+#: includes/admin/class-wc-stripe-inbox-notes.php:95
 msgid "Boost sales this holiday season with Apple Pay!"
 msgstr "Verhoog je verkoop dit vakantie seizoen met Apple Pay!"
 
@@ -3082,11 +3148,11 @@ msgstr "Apple Pay domeinregistratie mislukt met de volgende fout:"
 msgid "Apple Pay domain registration failed."
 msgstr "Apple Pay domeinregistratie mislukt."
 
-#: includes/class-wc-stripe.php:629
+#: includes/class-wc-stripe.php:645
 msgid "Open a support request at WooCommerce.com"
 msgstr "Open een ondersteuningsverzoek op WooCommerce.com"
 
-#: includes/class-wc-stripe.php:628
+#: includes/class-wc-stripe.php:644
 msgid "View Documentation"
 msgstr "Documentatie bekijken"
 
@@ -3166,11 +3232,11 @@ msgstr "WooCommerce Stripe - Dit is de laatste versie van de plugin die compatib
 msgid "Credentials used for the Stripe gateway have been changed. This might cause errors for existing customers and saved payment methods. %1$sClick here to learn more%2$s."
 msgstr "Referenties gebruikt voor de Stripe gateway zijn gewijzigd. Dit kan fouten veroorzaken voor bestaande klanten en opgeslagen betaalmethoden. %1$sKlik hier om meer te leren%2$s."
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:1652
+#: includes/compat/trait-wc-stripe-subscriptions.php:1663
 msgid "Payment authorization for the renewal order was unsuccessful, please try again."
 msgstr "Betalingsautorisatie voor de verlengingsbestelling is mislukt. Probeer het opnieuw."
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:1637
+#: includes/compat/trait-wc-stripe-subscriptions.php:1648
 msgid "Your early renewal order was successful."
 msgstr "Je order voor vroege verlenging is geslaagd."
 
@@ -3234,7 +3300,7 @@ msgstr "SCA authenticatie voor abonnementsverlenging mislukt"
 #. translators: %s is the stripe charge Id
 #: includes/compat/trait-wc-stripe-pre-orders.php:292
 #: includes/compat/trait-wc-stripe-subscriptions.php:788
-#: includes/compat/trait-wc-stripe-subscriptions.php:1602
+#: includes/compat/trait-wc-stripe-subscriptions.php:1613
 msgid "Stripe charge awaiting authentication by user: %s."
 msgstr "Stripe reservering in afwachting van authenticatie door gebruiker: %s."
 
@@ -3298,7 +3364,7 @@ msgctxt "In failed SCA authentication for a pre-order."
 msgid "Your pre-order is now available, but payment cannot be completed automatically. %1$s"
 msgstr "Je pre-order is nu beschikbaar, maar betaling kan niet automatisch worden afgerond. %1$s"
 
-#: includes/class-wc-stripe-helper.php:285
+#: includes/class-wc-stripe-helper.php:342
 msgid "Invalid email address, please correct and try again."
 msgstr "Ongeldig e-mailadres, gelieve aan te passen en opnieuw te proberen."
 
@@ -3330,24 +3396,24 @@ msgid "Missing order ID for payment confirmation"
 msgstr "Ontbrekende bestel ID voor betalingsbevestiging"
 
 #: includes/class-wc-stripe-intent-controller.php:87
-#: includes/class-wc-stripe-intent-controller.php:773
-#: includes/class-wc-stripe-intent-controller.php:895
-#: includes/class-wc-stripe-intent-controller.php:1529
+#: includes/class-wc-stripe-intent-controller.php:998
+#: includes/class-wc-stripe-intent-controller.php:1210
+#: includes/class-wc-stripe-intent-controller.php:1864
 msgid "CSRF verification failed."
 msgstr "CSRF verificatie mislukt."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5105
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5410
 msgid "Stripe SCA authentication failed."
 msgstr "Stripe SCA authenticatie mislukt."
 
 #. translators: 1) The error message that was received from Stripe.
-#: includes/class-wc-stripe-webhook-handler.php:1532
-#: includes/class-wc-stripe-webhook-handler.php:1619
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5104
+#: includes/class-wc-stripe-webhook-handler.php:1568
+#: includes/class-wc-stripe-webhook-handler.php:1655
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5409
 msgid "Stripe SCA authentication failed. Reason: %s"
 msgstr "Stripe SCA authenticatie mislukt. Reden: %s"
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2615
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2698
 msgid "We couldn't initiate the payment. Please try again."
 msgstr "We konden de betaling niet uitvoeren. Probeer het opnieuw."
 
@@ -3355,17 +3421,17 @@ msgstr "We konden de betaling niet uitvoeren. Probeer het opnieuw."
 msgid "Statement descriptors are limited to 22 characters, cannot use the special characters >, <, \", \\, ', *, /, (, ), {, }, and must not consist solely of numbers. This will appear on your customer's statement in capital letters."
 msgstr "Statement beschrijvingen zijn beperkt tot 22 tekens, mogen de speciale tekens >, <, \", \\, ', *, /, (, ), {, }, niet gebruiken en mogen niet uitsluitend uit cijfers bestaan. Dit verschijnt in hoofdletters op het afschrift van je klant."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:985
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2612
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1014
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2695
 msgid "Sorry, we're not accepting prepaid cards at this time. Your credit card has not been charged. Please try with alternative payment method."
 msgstr "We accepteren geen prepaid kaarten op dit moment. Er is niets afgeschreven van je creditcard. Probeer het met een andere betaalmethode."
 
 #. translators: 1) product name 2) quantity in stock
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:497
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:502
 msgid "You cannot add that amount of \"%1$s\"; to the cart because there is not enough stock (%2$s remaining)."
 msgstr "Je kan dat aantal \"%1$s\" niet toevoegen; aan het winkelwagen, omdat er onvoldoende voorraad is (%2$s resterend)."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2637
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2720
 msgid "Billing First Name and Last Name are required."
 msgstr "Voornaam en achternaam voor facturering zijn vereist."
 
@@ -3456,16 +3522,16 @@ msgstr "WooCommerce Stripe ordergegevens"
 msgid "This charge was partially captured via Stripe Dashboard in the amount of: %s"
 msgstr "Deze kosten zijn gedeeltelijk vastgelegd via Stripe Dashboard voor: %s"
 
-#: includes/class-wc-stripe.php:743
+#: includes/class-wc-stripe.php:759
 msgid "Stripe Multibanco"
 msgstr "Stripe Multibanco"
 
-#: includes/class-wc-stripe.php:738
+#: includes/class-wc-stripe.php:754
 msgid "Stripe EPS"
 msgstr "Stripe EPS"
 
 #. translators: 1) last 4 digits of SEPA Direct Debit
-#: includes/compat/trait-wc-stripe-subscriptions.php:1508
+#: includes/compat/trait-wc-stripe-subscriptions.php:1519
 msgid "Via SEPA Direct Debit ending in %1$s"
 msgstr "Via SEPA-incasso die eindigt op %1$s"
 
@@ -3475,26 +3541,26 @@ msgstr "Via SEPA-incasso die eindigt op %1$s"
 msgid "Refunded %1$s - Refund ID: %2$s - %3$s"
 msgstr "%1$s terugbetaald - ID voor terugbetaling: %2$s - %3$s"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4910
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5185
 msgid "Stripe Payout:"
 msgstr "Stripe uitbetaling:"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4909
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5184
 msgid "This represents the net total that will be credited to your Stripe bank account. This may be in the currency that is set in your Stripe account."
 msgstr "Dit is het nettototaal dat op je Stripe bankrekening wordt bijgeschreven. Dit kan zijn in de valuta die is ingesteld in je Stripe account."
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4809
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5084
 msgid "Stripe Fee:"
 msgstr "Stripe vergoeding:"
 
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:4808
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:5083
 msgid "This represents the fee Stripe collects for the transaction."
 msgstr "Dit vertegenwoordigt de vergoeding die Stripe in rekening brengt voor de transactie."
 
 #: includes/class-wc-stripe-order-handler.php:230
 #: includes/class-wc-stripe-webhook-handler.php:530
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2912
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3605
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3116
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3867
 msgid "Sorry, we are unable to process your payment at this time. Please retry later."
 msgstr "We kunnen je betaling momenteel niet verwerken. Probeer het later opnieuw."
 
@@ -3502,7 +3568,7 @@ msgstr "We kunnen je betaling momenteel niet verwerken. Probeer het later opnieu
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-multibanco.php:73
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "Multibanco"
 msgstr "Multibanco"
 
@@ -3510,12 +3576,12 @@ msgstr "Multibanco"
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-eps.php:41
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "EPS"
 msgstr "EPS"
 
 #: includes/abstracts/abstract-wc-stripe-payment-gateway.php:151
-#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:1038
+#: includes/payment-methods/class-wc-stripe-upe-payment-method.php:1104
 msgid "Save payment information to my account for future purchases."
 msgstr "Bewaar betaalinformatie in mijn account voor aankopen in de toekomst."
 
@@ -3529,31 +3595,31 @@ msgstr "Je moet het volgende webhook endpoint toevoegen <strong style=\"backgrou
 msgid "The opened review for this order is now closed. Reason: (%s)"
 msgstr "De geopende beoordeling voor deze bestelling is nu gesloten. Reden: (%s)"
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:1131
+#: includes/compat/trait-wc-stripe-subscriptions.php:1142
 msgid "Invalid customer ID. A valid \"Stripe Customer ID\" must begin with \"cus_\"."
 msgstr "Ongeldige klant-ID. Een geldige \"Stripe Customer ID\" moet beginnen met \"cus_\"."
 
-#: includes/compat/trait-wc-stripe-subscriptions.php:1128
+#: includes/compat/trait-wc-stripe-subscriptions.php:1139
 msgid "A \"Stripe Customer ID\" value is required."
 msgstr "Een \"Stripe Customer ID\" waarde is vereist."
 
-#: includes/class-wc-stripe-helper.php:284
+#: includes/class-wc-stripe-helper.php:341
 msgid "The billing country is not accepted by Sofort. Please try another country."
 msgstr "Het factureringsland wordt niet geaccepteerd door Sofort. Probeer een ander land."
 
-#: includes/class-wc-stripe-helper.php:280
+#: includes/class-wc-stripe-helper.php:337
 msgid "The card's expiration year is in the past"
 msgstr "Het vervaljaar van de kaart ligt in het verleden"
 
-#: includes/class-wc-stripe-helper.php:275
+#: includes/class-wc-stripe-helper.php:332
 msgid "The card's expiration date is incomplete."
 msgstr "De vervaldatum van de kaart is onvolledig."
 
-#: includes/class-wc-stripe-helper.php:274
+#: includes/class-wc-stripe-helper.php:331
 msgid "The card's security code is incomplete."
 msgstr "De beveiligingscode van de kaart is onvolledig."
 
-#: includes/class-wc-stripe-helper.php:273
+#: includes/class-wc-stripe-helper.php:330
 msgid "The card number is incomplete."
 msgstr "Het kaartnummer is incompleet."
 
@@ -3561,28 +3627,28 @@ msgstr "Het kaartnummer is incompleet."
 msgid "Select the button type you would like to show."
 msgstr "Selecteer het knoptype dat je wil weergeven."
 
-#: includes/admin/class-wc-stripe-admin-notices.php:902
+#: includes/admin/class-wc-stripe-admin-notices.php:911
 msgid "Action failed. Please refresh the page and retry."
 msgstr "Actie: mislukt. Vernieuw de pagina en probeer het opnieuw."
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:904
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:927
 msgid "OR"
 msgstr "OF"
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:542
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:511
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:547
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:540
 msgid "Pending"
 msgstr "In afwachting"
 
-#: includes/class-wc-stripe.php:742
+#: includes/class-wc-stripe.php:758
 msgid "Stripe SEPA Direct Debit"
 msgstr "Stripe SEPA incasso"
 
-#: includes/class-wc-stripe.php:740
+#: includes/class-wc-stripe.php:756
 msgid "Stripe P24"
 msgstr "Stripe P24"
 
-#: includes/class-wc-stripe.php:736
+#: includes/class-wc-stripe.php:752
 msgid "Stripe Bancontact"
 msgstr "Stripe Bancontact"
 
@@ -3591,15 +3657,15 @@ msgstr "Stripe Bancontact"
 msgid "%1$s is enabled - it requires store currency to be %2$s<br>"
 msgstr "%1$s is ingeschakeld - het vereist dat de winkelvaluta is ingesteld op %2$s<br>"
 
-#: includes/class-wc-stripe.php:741
+#: includes/class-wc-stripe.php:757
 msgid "Stripe Alipay"
 msgstr "Stripe Alipay"
 
 #: includes/admin/class-wc-stripe-privacy.php:50
-#: includes/compat/trait-wc-stripe-subscriptions.php:1426
-#: includes/compat/trait-wc-stripe-subscriptions.php:1474
-#: includes/compat/trait-wc-stripe-subscriptions.php:1481
-#: includes/compat/trait-wc-stripe-subscriptions.php:1543
+#: includes/compat/trait-wc-stripe-subscriptions.php:1437
+#: includes/compat/trait-wc-stripe-subscriptions.php:1485
+#: includes/compat/trait-wc-stripe-subscriptions.php:1492
+#: includes/compat/trait-wc-stripe-subscriptions.php:1554
 msgid "N/A"
 msgstr "N/B"
 
@@ -3632,11 +3698,11 @@ msgstr "SEPA IBAN"
 #. translators: error message
 #. translators: localized Stripe error message
 #: includes/class-wc-stripe-order-handler.php:276
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2681
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2867
 msgid "Stripe payment failed: %s"
 msgstr "Stripe betaling mislukt: %s"
 
-#: includes/class-wc-stripe-helper.php:288
+#: includes/class-wc-stripe-helper.php:345
 #: includes/class-wc-stripe-order-handler.php:165
 msgid "Unable to process this payment, please try again or use alternative method."
 msgstr "Kon deze betaling niet verwerken. Probeer het nogmaals of gebruik een alternatieve methode."
@@ -3645,11 +3711,11 @@ msgstr "Kon deze betaling niet verwerken. Probeer het nogmaals of gebruik een al
 msgid "Unable to add payment source."
 msgstr "Kan betalingsbron niet toevoegen."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2614
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2697
 msgid "Please enter your IBAN account number."
 msgstr "Voer je IBAN-rekeningnummer in."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2613
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2696
 msgid "Please enter your IBAN account name."
 msgstr "Voer je IBAN account naam in."
 
@@ -3699,14 +3765,14 @@ msgstr "Inline creditcard formulier"
 
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-sepa.php:83
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-sepa.php:86
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "SEPA Direct Debit"
 msgstr "SEPA incasso"
 
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-bancontact.php:46
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "Bancontact"
 msgstr "Bancontact"
 
@@ -3718,20 +3784,24 @@ msgstr "Webhook endpoints"
 #: includes/payment-methods/class-wc-stripe-upe-payment-method-alipay.php:89
 #: build/amazon-pay-settings.js:3 build/express-checkout-settings.js:3
 #: build/link-settings.js:3 build/payment-gateways.js:3 build/upe-settings.js:3
-#: build/upe-settings.js:27
+#: build/upe-settings.js:28
 msgid "Alipay"
 msgstr "Alipay"
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:618
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:649
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:739
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1194
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:613
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:627
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:670
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:678
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:768
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1229
+#: includes/class-wc-stripe-intent-controller.php:1139
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:2973
 msgid "Payment processing failed. Please retry."
 msgstr "Afrekenen mislukt. Probeer opnieuw."
 
 #. translators: transaction id
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:700
-#: includes/class-wc-stripe-webhook-handler.php:1439
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:729
+#: includes/class-wc-stripe-webhook-handler.php:1459
 msgid "Stripe charge awaiting payment: %s."
 msgstr "Stripe reservering in afwachting van betaling: %s."
 
@@ -3751,8 +3821,8 @@ msgstr "Indien ingeschakeld, kunnen gebruikers betalen met Apple Pay of Chrome P
 msgid "Statement Descriptor"
 msgstr "Statement Descriptor"
 
-#: includes/class-wc-stripe-helper.php:2386
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:318
+#: includes/class-wc-stripe-helper.php:2478
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:339
 msgid "Subtotal"
 msgstr "Subtotaal"
 
@@ -3761,40 +3831,40 @@ msgstr "Subtotaal"
 msgid "Unknown shipping option \"[option]\"."
 msgstr "Onbekende verzend optie \"[option]\".\""
 
-#: includes/class-wc-stripe-helper.php:2418
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:344
+#: includes/class-wc-stripe-helper.php:2510
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:365
 #: build/express-checkout.js:1 build/upe-blocks.js:1
 msgid "Discount"
 msgstr "Korting"
 
-#: includes/class-wc-stripe-helper.php:2410
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:535
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:374
+#: includes/class-wc-stripe-helper.php:2502
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:540
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:397
 #: build/express-checkout.js:1 build/upe-blocks.js:1
 msgid "Shipping"
 msgstr "Verzending"
 
 #: includes/agentic-commerce/class-wc-stripe-agentic-commerce-tax-calculator.php:162
-#: includes/class-wc-stripe-helper.php:2402
-#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:527
-#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:337
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:366
+#: includes/class-wc-stripe-helper.php:2494
+#: includes/payment-methods/class-wc-stripe-express-checkout-ajax-handler.php:532
+#: includes/payment-methods/class-wc-stripe-express-checkout-element.php:358
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:389
 #: build/express-checkout.js:1 build/upe-blocks.js:1
 msgid "Tax"
 msgstr "Belasting"
 
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1273
-#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1291
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1302
+#: includes/payment-methods/class-wc-stripe-express-checkout-helper.php:1320
 msgid "Unable to find shipping method for address."
 msgstr "Kan verzendmethode voor adres niet vinden."
 
-#: includes/admin/class-wc-stripe-admin-notices.php:906
+#: includes/admin/class-wc-stripe-admin-notices.php:915
 msgid "Cheatin&#8217; huh?"
 msgstr "Valsspelen, hé?"
 
 #. translators: 1) amount (including currency symbol) 2) transaction id 3)
 #. refund message
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1488
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1523
 msgid "Refunded %1$s - Refund ID: %2$s - Reason: %3$s"
 msgstr "%1$s terugbetaald - ID voor terugbetaling: %2$s - reden: %3$s"
 
@@ -3803,7 +3873,7 @@ msgid "customer_email"
 msgstr "klanten e-mail"
 
 #. translators: 1) blog name 2) order number
-#: includes/class-wc-stripe-helper.php:229
+#: includes/class-wc-stripe-helper.php:286
 msgid "%1$s - Order %2$s"
 msgstr "%1$s - Order %2$s"
 
@@ -3827,47 +3897,47 @@ msgstr "WooCommerce Stripe - cURL is niet geïnstalleerd."
 msgid "WooCommerce Stripe - The minimum PHP version required for this plugin is %1$s. You are running %2$s."
 msgstr "WooCommerce Stripe - De minimaal vereiste PHP versie voor deze plugin is %1$s. Je gebruikt %2$s."
 
-#: includes/class-wc-stripe-helper.php:283
+#: includes/class-wc-stripe-helper.php:340
 msgid "An error occurred while processing the card."
 msgstr "Er is een fout opgetreden tijdens het verwerken van de kaart."
 
-#: includes/class-wc-stripe-helper.php:282
+#: includes/class-wc-stripe-helper.php:339
 msgid "There is no card on a customer that is being charged."
 msgstr "Er is geen kaart bij een klant die in rekening wordt gebracht."
 
-#: includes/class-wc-stripe-helper.php:281
+#: includes/class-wc-stripe-helper.php:338
 msgid "The card was declined."
 msgstr "De kaart is geweigerd."
 
-#: includes/class-wc-stripe-helper.php:278
+#: includes/class-wc-stripe-helper.php:335
 msgid "The card's zip code failed validation."
 msgstr "De postcode van de kaart is niet gevalideerd."
 
-#: includes/class-wc-stripe-helper.php:277
+#: includes/class-wc-stripe-helper.php:334
 msgid "The card's security code is incorrect."
 msgstr "De beveiligingscode van de kaart is onjuist."
 
-#: includes/class-wc-stripe-helper.php:276
+#: includes/class-wc-stripe-helper.php:333
 msgid "The card has expired."
 msgstr "De kaart is verlopen."
 
-#: includes/class-wc-stripe-helper.php:272
+#: includes/class-wc-stripe-helper.php:329
 msgid "The card number is incorrect."
 msgstr "Het kaartnummer is incorrect."
 
-#: includes/class-wc-stripe-helper.php:271
+#: includes/class-wc-stripe-helper.php:328
 msgid "The card's security code is invalid."
 msgstr "De beveiligingscode van de kaart is ongeldig."
 
-#: includes/class-wc-stripe-helper.php:270
+#: includes/class-wc-stripe-helper.php:327
 msgid "The card's expiration year is invalid."
 msgstr "Het vervaljaar van de kaart is ongeldig."
 
-#: includes/class-wc-stripe-helper.php:269
+#: includes/class-wc-stripe-helper.php:326
 msgid "The card's expiration month is invalid."
 msgstr "De vervalmaand van de kaart is ongeldig."
 
-#: includes/class-wc-stripe-helper.php:268
+#: includes/class-wc-stripe-helper.php:325
 msgid "The card number is not a valid credit card number."
 msgstr "Het kaartnummer is geen geldig creditcard nummer."
 
@@ -3886,7 +3956,7 @@ msgid "WooCommerce Stripe Gateway"
 msgstr "WooCommerce Stripe Gateway"
 
 #. translators: transaction id
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:730
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:759
 #: includes/class-wc-stripe-order-handler.php:417
 msgid "Stripe charge complete (Charge ID: %s)"
 msgstr "Stripe doorbelasting afgerond (doorbelasting ID: %s)"
@@ -3899,17 +3969,17 @@ msgstr "Stripe doorbelasting afgerond (doorbelasting ID: %s)"
 msgid "Unable to capture charge! %s"
 msgstr "Kan de kosten niet registreren! %s"
 
-#: includes/class-wc-stripe.php:629
+#: includes/class-wc-stripe.php:645
 msgid "Support"
 msgstr "Ondersteuning"
 
-#: includes/class-wc-stripe.php:628
+#: includes/class-wc-stripe.php:644
 msgid "Docs"
 msgstr "Documentatie"
 
-#: includes/class-wc-stripe.php:612 build/amazon-pay-settings.js:10
+#: includes/class-wc-stripe.php:628 build/amazon-pay-settings.js:10
 #: build/express-checkout-settings.js:9 build/link-settings.js:9
-#: build/upe-settings.js:29
+#: build/upe-settings.js:30
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -3970,8 +4040,8 @@ msgid "This controls the description which the user sees during checkout."
 msgstr "Dit bepaalt de beschrijving die de gebruiker ziet bij het afrekenen."
 
 #: includes/admin/stripe-settings.php:46
-#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3250
-#: build/upe-settings.js:29
+#: includes/payment-methods/class-wc-stripe-upe-payment-gateway.php:3455
+#: build/upe-settings.js:30
 msgid "Description"
 msgstr "Beschrijving"
 
@@ -4000,15 +4070,15 @@ msgstr "In-/uitschakelen"
 msgid "This card is no longer available and has been removed."
 msgstr "Deze kaart is niet langer beschikbaar en is verwijderd."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1072
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:1107
 msgid "Invalid payment method. Please input a new card number."
 msgstr "Ongeldige betalingsmethode. Voer een nieuw kaartnummer in."
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2573
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2655
 msgid "Please fill in required checkout fields first"
 msgstr "Vul eerst de vereiste betalingsvelden in"
 
-#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2572
+#: includes/abstracts/abstract-wc-stripe-payment-gateway.php:2654
 msgid "Please accept the terms and conditions first"
 msgstr "Je moet eerst de voorwaarden en bepalingen accepteren"
 
@@ -4019,13 +4089,13 @@ msgid "Stripe"
 msgstr "Stripe"
 
 #. translators: 1) card brand 2) last 4 digits
-#: includes/compat/trait-wc-stripe-subscriptions.php:1473
-#: includes/compat/trait-wc-stripe-subscriptions.php:1502
+#: includes/compat/trait-wc-stripe-subscriptions.php:1484
+#: includes/compat/trait-wc-stripe-subscriptions.php:1513
 msgid "Via %1$s card ending in %2$s"
 msgstr "Via een %1$s kaart eindigend op %2$s"
 
 #. translators: error message
-#: includes/compat/trait-wc-stripe-pre-orders.php:312
+#: includes/compat/trait-wc-stripe-pre-orders.php:324
 msgid "Stripe Transaction Failed (%s)"
 msgstr "Stripe transactie is mislukt (%s)"
 
@@ -4039,6 +4109,6 @@ msgstr "Klant niet gevonden"
 
 #. translators: 1) amount (including currency symbol)
 #: includes/abstracts/abstract-wc-stripe-payment-gateway.php:423
-#: includes/class-wc-stripe-order-helper.php:1381
+#: includes/class-wc-stripe-order-helper.php:1530
 msgid "Sorry, the minimum allowed order total is %1$s to use this payment method."
 msgstr "Het minimum besteltotaal voor deze betaalmethode is %1$s."

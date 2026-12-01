@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Really Simple Security &#8211; Simple and Performant Security (formerly Really Simple SSL) - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-09-15 08:05:16+0000\n"
+"PO-Revision-Date: 2026-11-26 14:17:24+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -11,7 +11,11 @@ msgstr ""
 "Language: es\n"
 "Project-Id-Version: Plugins - Really Simple Security &#8211; Simple and Performant Security (formerly Really Simple SSL) - Stable (latest release)\n"
 
-#: class-admin.php:2208
+#: settings/config/fields/vulnerability-detection.php:24
+msgid "The vulnerability detection and mitigation features in Really Simple Security rely on public data from the Wordfence Intelligence Vulnerability Database API. Up-to-date information about vulnerabilities in plugins, themes, and WordPress itself — which we refer to as 'components' — is processed and stored in our own vulnerability database. With our plugin, your WordPress site can connect to this database to request the relevant security data for its installed components. These requests are routed through Cloudflare infrastructure to ensure availability and performance. For more information, please read our privacy statement."
+msgstr "Las funciones de detección y mitigación de vulnerabilidades de Really Simple Security se basan en datos públicos de la API Wordfence Intelligence Vulnerability Database. La información actualizada sobre vulnerabilidades en plugins, temas y el propio WordPress —a los que nos referimos como 'componentes'— se procesa y almacena en nuestra propia base de datos de vulnerabilidades. Con nuestro plugin, su sitio WordPress puede conectarse a esta base de datos para solicitar los datos de seguridad pertinentes para sus componentes instalados. Estas solicitudes se enrutan a través de la infraestructura de Cloudflare para garantizar la disponibilidad y el rendimiento. Para obtener más información, lea nuestra declaración de privacidad."
+
+#: class-admin.php:2230
 msgid "Automatic certificate detection is not possible on your server"
 msgstr "La detección automática del certificado no es posible en su servidor"
 
@@ -27,7 +31,7 @@ msgstr "La comprobación de seguridad ha fallado. Actualiza la página e intént
 msgid "Insufficient permissions to install plugins."
 msgstr "No tienes permisos suficientes para instalar plugins."
 
-#: core/config/related.php:18 settings/settings.php:545
+#: core/config/related.php:18 settings/settings.php:544
 msgid "Social Media Management"
 msgstr "Gestión de redes sociales"
 
@@ -139,20 +143,17 @@ msgid "Invalid authentication request."
 msgstr "Solicitud de autenticación no válida."
 
 #: core/app/Features/Vulnerability/Services/VulnerabilityPresentationService.php:29
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 msgid "Low"
 msgstr "Baja"
 
 #: core/app/Features/Vulnerability/Services/VulnerabilityPresentationService.php:26
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 msgid "Medium"
 msgstr "Media"
 
 #: core/app/Features/Vulnerability/Services/VulnerabilityPresentationService.php:24
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 msgid "High"
 msgstr "Alta"
 
@@ -183,11 +184,11 @@ msgstr "Es necesario configurar la autenticación de dos factores para esta cuen
 msgid "Two-Factor Authentication cannot be disabled for this account."
 msgstr "La autenticación de dos factores no se puede desactivar en esta cuenta."
 
-#: class-wp-cli.php:1497
+#: class-wp-cli.php:1501
 msgid "The user ID to reset 2FA for."
 msgstr "El ID de usuario para el que restablecer 2FA."
 
-#: class-wp-cli.php:1491
+#: class-wp-cli.php:1495
 msgid "Reset the 2FA status and methods for a user."
 msgstr "Restablece el estado y los métodos 2FA de un usuario."
 
@@ -207,35 +208,35 @@ msgstr "Prohibido."
 msgid "Nonce validation failed"
 msgstr "La validación del nonce falló"
 
-#: class-wp-cli.php:1519
+#: class-wp-cli.php:1523
 msgid "Reset rsssl_two_fa_reminder_sent meta before sending."
 msgstr "Restablecer el metadato rsssl_two_fa_reminder_sent antes de enviar."
 
-#: class-wp-cli.php:1514
+#: class-wp-cli.php:1518
 msgid "Send 2FA reminders for the current selection."
 msgstr "Enviar recordatorios de 2FA para la selección actual."
 
-#: class-wp-cli.php:1509
+#: class-wp-cli.php:1513
 msgid "Reset rsssl_two_fa_reminder_sent meta for a clean run."
 msgstr "Restablecer el metadato rsssl_two_fa_reminder_sent para una ejecución limpia."
 
-#: class-wp-cli.php:1508
+#: class-wp-cli.php:1512
 msgid "Output format: table|json|csv (default: table)."
 msgstr "Formato de salida: table|json|csv (predeterminado: table)."
 
-#: class-wp-cli.php:1507 class-wp-cli.php:1518
+#: class-wp-cli.php:1511 class-wp-cli.php:1522
 msgid "Traverse all subsites in the network."
 msgstr "Recorrer todos los subsitios de la red."
 
-#: class-wp-cli.php:1506 class-wp-cli.php:1517
+#: class-wp-cli.php:1510 class-wp-cli.php:1521
 msgid "Limit to a single blog_id (multisite)."
 msgstr "Limitar a un único blog_id (multisitio)."
 
-#: class-wp-cli.php:1505 class-wp-cli.php:1516
+#: class-wp-cli.php:1509 class-wp-cli.php:1520
 msgid "Filter by user role (default: all)."
 msgstr "Filtrar por rol de usuario (predeterminado: todos)."
 
-#: class-wp-cli.php:1503
+#: class-wp-cli.php:1507
 msgid "Preview users in scope for 2FA reminders (dry-run)."
 msgstr "Previsualizar usuarios en el alcance para recordatorios de 2FA (simulación)."
 
@@ -276,43 +277,43 @@ msgstr "Correo de verificación enviado"
 msgid "A new verification code has been sent to your email address."
 msgstr "Se ha enviado un nuevo código de verificación a tu dirección de correo electrónico."
 
-#: functions.php:665
+#: functions.php:686
 msgid "Error occurred"
 msgstr "Se ha producido un error"
 
-#: functions.php:657
+#: functions.php:678
 msgid "Failed to send"
 msgstr "No se pudo enviar"
 
-#: functions.php:653 functions.php:659 functions.php:667
+#: functions.php:674 functions.php:680 functions.php:688
 msgid "Resend verification email"
 msgstr "Reenviar correo de verificación"
 
-#: functions.php:651
+#: functions.php:672
 msgid "Email sent!"
 msgstr "¡Correo enviado!"
 
-#: functions.php:640
+#: functions.php:661
 msgid "Sending..."
 msgstr "Enviando..."
 
-#: settings/config/menu.php:311
+#: settings/config/menu.php:327
 msgid "Passkey"
 msgstr "Clave de acceso"
 
-#: settings/config/menu.php:309
+#: settings/config/menu.php:325
 msgid "Get Login Protection with %sReally Simple SSL Pro%s"
 msgstr "Obtenga protección de inicio de sesión con %sReally Simple SSL Pro%s"
 
-#: settings/config/menu.php:303
+#: settings/config/menu.php:318
 msgid "Choose between Email Verification (less secure and not recommended for administrators) or the TOTP method with an authenticator app, depending on your convenience and security needs."
 msgstr "Elija entre la verificación por correo electrónico (menos segura y no recomendada para administradores) o el método TOTP con una aplicación de autenticación, según su conveniencia y necesidades de seguridad."
 
-#: settings/config/menu.php:292
+#: settings/config/menu.php:307
 msgid "Prevent account theft by offering more secure authentication methods. You can configure which methods are available per user role, or even enforce usage of secure authentication. Secure authentication can be either Two-Factor Authentication or Passkey login."
 msgstr "Evite el robo de cuentas ofreciendo métodos de autenticación más seguros. Puede configurar qué métodos están disponibles según el rol del usuario, o incluso aplicar el uso de autenticación segura. La autenticación segura puede ser mediante autenticación en dos pasos o inicio de sesión con clave de acceso."
 
-#: settings/config/menu.php:283 settings/config/menu.php:291
+#: settings/config/menu.php:298 settings/config/menu.php:306
 msgid "Login Authentication"
 msgstr "Autenticación de inicio de sesión"
 
@@ -405,33 +406,33 @@ msgstr "Dispositivos"
 msgid "Device"
 msgstr "Dispositivo"
 
-#: class-wp-cli.php:1354
+#: class-wp-cli.php:1358
 msgid "Pre-flight checks passed."
 msgstr "Verificaciones preliminares superadas."
 
-#: class-wp-cli.php:1347
+#: class-wp-cli.php:1351
 msgid ".htaccess file (%s) is not writable. Redirects cannot be configured automatically."
 msgstr "El archivo .htaccess (%s) no se puede escribir. Las redirecciones no se pueden configurar automáticamente."
 
-#: class-wp-cli.php:1331
+#: class-wp-cli.php:1335
 msgid "Reached %s, but received an error response code: %d. HTTPS is not properly configured."
 msgstr "Se accedió a %s, pero se recibió un código de respuesta de error: %d. HTTPS no está configurado correctamente."
 
-#: class-wp-cli.php:1309
+#: class-wp-cli.php:1313
 msgid "Failed to reach %s. The site does not appear to be accessible over HTTPS (Error: %s). Check debug logs for details."
 msgstr "No se pudo acceder a %s. El sitio no parece estar accesible a través de HTTPS (Error: %s). Consulte los registros de depuración para más detalles."
 
-#: class-wp-cli.php:1293
+#: class-wp-cli.php:1297
 msgid "Failed to reach %s. The site does not appear to be accessible over HTTPS. Please ensure your server is configured for SSL."
 msgstr "No se pudo acceder a %s. El sitio no parece estar accesible a través de HTTPS. Asegúrese de que su servidor esté configurado para SSL."
 
-#: class-wp-cli.php:87
-msgid "It seems that no valid license key is activated for this domain. Activate your license key using the `%s` command, or purchase a valid license key via https://really-simple-ssl.com/pro"
-msgstr "Parece que no hay una clave de licencia válida activada para este dominio. Active su clave de licencia usando el comando %s, o compre una clave de licencia válida en https://really-simple-ssl.com/pro"
+#: class-wp-cli.php:90
+msgid "It seems that no valid license key is activated for this domain. Activate your license key using the `%1$s` command, or purchase a valid license key via %2$s"
+msgstr "Parece que no hay una clave de licencia válida activada para este dominio. Active su clave de licencia usando el comando %1$s, o compre una clave de licencia válida en %2$s"
 
-#: class-wp-cli.php:69
-msgid "This command is related to functionality available in Really Simple Security Pro, please consider upgrading to unlock all powerful security features. Read more: https://really-simple-ssl.com/pro"
-msgstr "Este comando está relacionado con una funcionalidad disponible en Really Simple Security Pro. Considere actualizar para desbloquear todas las potentes funciones de seguridad. Más información: https://really-simple-ssl.com/pro"
+#: class-wp-cli.php:70
+msgid "This command is related to functionality available in Really Simple Security Pro, please consider upgrading to unlock all powerful security features. Read more: %s"
+msgstr "Este comando está relacionado con una funcionalidad disponible en Really Simple Security Pro. Considere actualizar para desbloquear todas las potentes funciones de seguridad. Más información: %s"
 
 #: assets/templates/two_fa/profile-settings.php:20
 msgid "Login protection"
@@ -449,184 +450,184 @@ msgstr "Contraseña"
 msgid "Username or Email Address"
 msgstr "Nombre de usuario o dirección de correo electrónico"
 
-#: class-wp-cli.php:1666
+#: class-wp-cli.php:1670
 msgid "Flag to remove a permanent block."
 msgstr "Marca para eliminar un bloqueo permanente."
 
-#: class-wp-cli.php:1660
+#: class-wp-cli.php:1664
 msgid "The username to remove the block for."
 msgstr "El nombre de usuario para eliminar el bloqueo."
 
-#: class-wp-cli.php:1654
+#: class-wp-cli.php:1658
 msgid "Remove a blocked username from the limit login attempts table."
 msgstr "Quitar un nombre de usuario bloqueado de la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1642
+#: class-wp-cli.php:1646
 msgid "The username to block."
 msgstr "El nombre de usuario a bloquear."
 
-#: class-wp-cli.php:1636
+#: class-wp-cli.php:1640
 msgid "Add a blocked username to the limit login attempts table."
 msgstr "Añadir un nombre de usuario bloqueado a la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1631
+#: class-wp-cli.php:1635
 msgid "Remove a trusted username from the limit login attempts table."
 msgstr "Quitar un nombre de usuario fiable de la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1626
+#: class-wp-cli.php:1630
 msgid "Add a trusted username to the limit login attempts table."
 msgstr "Añadir un nombre de usuario fiable a la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1608
+#: class-wp-cli.php:1612
 msgid "Remove a blocked IP from the limit login attempts table."
 msgstr "Quitar una IP bloqueada de la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1590
+#: class-wp-cli.php:1594
 msgid "Add a blocked IP to the limit login attempts table."
 msgstr "Añadir una IP bloqueada a la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1585
+#: class-wp-cli.php:1589
 msgid "Remove a trusted IP from the limit login attempts table."
 msgstr "Quitar una IP fiable de la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1580
+#: class-wp-cli.php:1584
 msgid "Add a trusted IP to the limit login attempts table."
 msgstr "Añadir una IP fiable a la tabla de límite de intentos de acceso."
 
-#: class-wp-cli.php:1575
+#: class-wp-cli.php:1579
 msgid "Remove a trusted IP from the firewall."
 msgstr "Elimina una IP confiable del cortafuegos."
 
-#: class-wp-cli.php:1570
+#: class-wp-cli.php:1574
 msgid "Add a trusted IP to the firewall."
 msgstr "Añade una IP confiable al cortafuegos."
 
-#: class-wp-cli.php:1565
+#: class-wp-cli.php:1569
 msgid "Show blocked IP's."
 msgstr "Muestra las IPs bloqueadas."
 
-#: class-wp-cli.php:1559
+#: class-wp-cli.php:1563
 msgid "The IP to remove the block for."
 msgstr "La IP para eliminar el bloqueo."
 
-#: class-wp-cli.php:1553
+#: class-wp-cli.php:1557
 msgid "Remove IP block."
 msgstr "Eliminar bloqueo de IP."
 
-#: class-wp-cli.php:1547
+#: class-wp-cli.php:1551
 msgid "Optional note for the block."
 msgstr "Nota opcional para el bloqueo."
 
-#: class-wp-cli.php:1541 class-wp-cli.php:1602 class-wp-cli.php:1620
-#: class-wp-cli.php:1648
+#: class-wp-cli.php:1545 class-wp-cli.php:1606 class-wp-cli.php:1624
+#: class-wp-cli.php:1652
 msgid "Flag to add a permanent block."
 msgstr "Marca para añadir un bloqueo permanente."
 
-#: class-wp-cli.php:1535 class-wp-cli.php:1596 class-wp-cli.php:1614
+#: class-wp-cli.php:1539 class-wp-cli.php:1600 class-wp-cli.php:1618
 msgid "The IP to block."
 msgstr "La IP a bloquear."
 
-#: class-wp-cli.php:1529
+#: class-wp-cli.php:1533
 msgid "Add IP block."
 msgstr "Añadir bloqueo de IP."
 
-#: class-wp-cli.php:1524
+#: class-wp-cli.php:1528
 msgid "Update the advanced-headers.php with the latest rules."
 msgstr "Actualiza el archivo advanced-headers.php con las últimas reglas."
 
-#: class-wp-cli.php:1486
+#: class-wp-cli.php:1490
 msgid "Remove the lock file for safe mode."
 msgstr "Elimina el archivo de bloqueo para el modo seguro."
 
-#: class-wp-cli.php:1481
+#: class-wp-cli.php:1485
 msgid "Add a lock file for safe mode."
 msgstr "Añade un archivo de bloqueo para el modo seguro."
 
-#: class-wp-cli.php:1476
+#: class-wp-cli.php:1480
 msgid "Deactivate the license."
 msgstr "Desactiva la licencia."
 
-#: class-wp-cli.php:1470
+#: class-wp-cli.php:1474
 msgid "The license key to activate."
 msgstr "La clave de licencia para activar."
 
-#: class-wp-cli.php:1464
+#: class-wp-cli.php:1468
 msgid "Activate a license key. Usage: wp rsssl activate_license YOUR_LICENSE_KEY."
 msgstr "Activa una clave de licencia. Uso: wp rsssl activate_license TU_CLAVE_DE_LICENCIA."
 
-#: class-wp-cli.php:1459
+#: class-wp-cli.php:1463
 msgid "Deactivate vulnerability scanning."
 msgstr "Desactivar el análisis de vulnerabilidades."
 
-#: class-wp-cli.php:1454
+#: class-wp-cli.php:1458
 msgid "Activate vulnerability scanning."
 msgstr "Activar el análisis de vulnerabilidades."
 
-#: class-wp-cli.php:1449
+#: class-wp-cli.php:1453
 msgid "Deactivate limit login attempts."
 msgstr "Desactivar el límite de intentos de acceso."
 
-#: class-wp-cli.php:1444
+#: class-wp-cli.php:1448
 msgid "Activate limit login attempts."
 msgstr "Activar límite de intentos de acceso."
 
-#: class-wp-cli.php:1439
+#: class-wp-cli.php:1443
 msgid "Deactivate password security features."
 msgstr "Desactivar las funciones de seguridad de contraseña."
 
-#: class-wp-cli.php:1434
+#: class-wp-cli.php:1438
 msgid "Activate password security features."
 msgstr "Activar las funciones de seguridad de contraseña."
 
-#: class-wp-cli.php:1429
+#: class-wp-cli.php:1433
 msgid "Deactivate Two-Factor Authentication."
 msgstr "Desactivar la identificación en dos factores."
 
-#: class-wp-cli.php:1424
+#: class-wp-cli.php:1428
 msgid "Activate Two-Factor Authentication."
 msgstr "Activar la identificación en dos factores."
 
-#: class-wp-cli.php:1419
+#: class-wp-cli.php:1423
 msgid "Deactivate the firewall."
 msgstr "Desactiva el cortafuegos."
 
-#: class-wp-cli.php:1414
+#: class-wp-cli.php:1418
 msgid "Activate the firewall."
 msgstr "Activa el cortafuegos."
 
-#: class-wp-cli.php:1409
+#: class-wp-cli.php:1413
 msgid "Deactivate essential security headers."
 msgstr "Desactivar las cabeceras de seguridad esenciales."
 
-#: class-wp-cli.php:1404
+#: class-wp-cli.php:1408
 msgid "Activate essential security headers."
 msgstr "Activar las cabeceras de seguridad esenciales."
 
-#: class-wp-cli.php:1399
+#: class-wp-cli.php:1403
 msgid "Deactivate all recommended features."
 msgstr "Desactivar todas las funciones recomendadas."
 
-#: class-wp-cli.php:1394
+#: class-wp-cli.php:1398
 msgid "Activate all recommended features."
 msgstr "Activar todas las funciones recomendadas."
 
-#: class-wp-cli.php:1388
+#: class-wp-cli.php:1392
 msgid "Value to set for the option."
 msgstr "Valor a establecer para la opción."
 
-#: class-wp-cli.php:1382
+#: class-wp-cli.php:1386
 msgid "Name of the option to update."
 msgstr "Nombre de la opción a actualizar."
 
-#: class-wp-cli.php:1376
+#: class-wp-cli.php:1380
 msgid "Update a Really Simple Security option. Usage: wp rsssl update_option --name=option_name --value=option_value. Use 0 and 1 for booleans."
 msgstr "Actualiza una opción de Really Simple Security. Uso: wp rsssl update_option --name=option_name --value=option_value. Usa 0 y 1 para booleanos."
 
-#: class-wp-cli.php:1371
+#: class-wp-cli.php:1375
 msgid "Deactivate SSL on the site."
 msgstr "Desactiva SSL en el sitio."
 
-#: class-wp-cli.php:1366
+#: class-wp-cli.php:1370
 msgid "Activate SSL on the site."
 msgstr "Activa SSL en el sitio."
 
@@ -667,27 +668,27 @@ msgstr "Acceso denegado."
 msgid "Verification code re-sent"
 msgstr "Código de verificación reenviado"
 
-#: class-admin.php:3393
+#: class-admin.php:3412
 msgid "Claim your 6 Free months"
 msgstr "Reclama tus 6 meses gratis"
 
-#: class-admin.php:3390
+#: class-admin.php:3409
 msgid "And many more powerful Security features.."
 msgstr "Y muchas más potentes funciones de seguridad..."
 
-#: class-admin.php:3386
+#: class-admin.php:3405
 msgid "Performant Firewall"
 msgstr "Cortafuegos eficiente"
 
-#: class-admin.php:3383
+#: class-admin.php:3402
 msgid "Discover:"
 msgstr "Descubre:"
 
-#: class-admin.php:3378
+#: class-admin.php:3397
 msgid "Thank you for being a long-time user! As a token of our gratitude, we want to offer you %s6 months Really Simple Security Pro, 100%% Free!%s"
 msgstr "¡Gracias por ser un usuario veterano! Como muestra de nuestra gratitud, queremos ofrecerte %s6 meses de Really Simple Security Pro, 100%% Gratis!%s"
 
-#: class-admin.php:2483
+#: class-admin.php:2505
 msgid "404 errors detected on your homepage. 404 blocking is unavailable, to prevent blocking of legitimate visitors. It is strongly recommended to resolve these errors"
 msgstr "Errores 404 detectados en tu página de inicio. El bloqueo 404 no está disponible, para evitar el bloqueo de visitantes legítimos. Se recomienda encarecidamente resolver estos errores."
 
@@ -731,11 +732,11 @@ msgstr "Aviso de seguridad importante"
 msgid "The Firewall, LLA and 2FA are currently inactive, as you have activated Safe Mode with the rsssl-safe-mode.lock file. Remove the file from your /wp-content folder after you have finished debugging"
 msgstr "El cortafuegos, LLA y 2FA están actualmente inactivos, ya que has activado el modo seguro con el archivo rsssl-safe-mode.lock. Elimina el archivo de tu carpeta /wp-content después de que hayas terminado de depurar."
 
-#: settings/config/menu.php:566 settings/config/menu.php:567
+#: settings/config/menu.php:594 settings/config/menu.php:595
 msgid "The Firewall can also block traffic from malicious or resource-consuming bots that might crawl your website. A list of well-known bad User-Agents is automatically included. You can manually add or delete user-agents if so desired."
 msgstr "El cortafuegos también puede bloquear el tráfico de bots maliciosos o que consumen muchos recursos que podrían rastrear tu sitio web. Se incluye automáticamente una lista de User-Agents conocidos como malos. Puedes agregar o eliminar manualmente agentes de usuario si así lo deseas."
 
-#: settings/config/menu.php:564 settings/config/menu.php:565
+#: settings/config/menu.php:592 settings/config/menu.php:593
 msgid "User-Agents"
 msgstr "User-Agents"
 
@@ -744,13 +745,12 @@ msgid "Date Added"
 msgstr "Fecha añadida"
 
 #: settings/config/fields/firewall.php:182
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/firewall/UserAgentModal.js:104
 msgid "User-Agent"
 msgstr "User-Agent"
 
-#: settings/config/fields/firewall.php:169 settings/config/menu.php:578
+#: settings/config/fields/firewall.php:169 settings/config/menu.php:606
 msgid "Deleted"
 msgstr "Borrado"
 
@@ -774,7 +774,7 @@ msgstr "Tu sitio está protegido por un cortafuegos."
 msgid "Secure your site with the performant Firewall."
 msgstr "Asegura tu sitio con el Firewall eficiente."
 
-#: class-admin.php:2390 class-site-health.php:122
+#: class-admin.php:2412 class-site-health.php:122
 msgid "Protect your login form with Limit Login Attempts"
 msgstr "Protege tu formulario de acceso con Limit Login Attempts."
 
@@ -817,19 +817,19 @@ msgstr "Really Simple Security"
 msgid "Easily improve site security with WordPress Hardening, Two-Factor Authentication (2FA), Login Protection, Vulnerability Detection and SSL certificate generation."
 msgstr "Mejora fácilmente la seguridad del sitio con el refuerzo de WordPress, la identificación de dos factores (2FA), la protección de acceso, la detección de vulnerabilidades y la generación de certificados SSL."
 
-#: settings/config/menu.php:332
+#: settings/config/menu.php:348
 msgid "Here you can see which users have configured Two-Factor Authentication. The reset button will trigger the 2FA onboarding for the selected user(s) again and allow the configured grace period."
 msgstr "Aquí puedes ver qué usuarios han configurado la Autenticación de Dos Fases. El botón de restablecimiento iniciará nuevamente el proceso de 2FA para el(los) usuario(s) seleccionado(s) y permitirá el período de gracia configurado."
 
-#: settings/config/menu.php:322
+#: settings/config/menu.php:338
 msgid "TOTP requires users to authenticate using a third-party app such as Google Authenticator."
 msgstr "TOTP requiere que los usuarios se autentiquen usando una aplicación de terceros, como Google Authenticator."
 
-#: settings/config/menu.php:321
+#: settings/config/menu.php:337
 msgid "Authenticator App (TOTP)"
 msgstr "Aplicación de Autenticación (TOTP)"
 
-#: settings/config/menu.php:104
+#: settings/config/menu.php:107
 msgid "Essential Security Headers"
 msgstr "Encabezados de Seguridad Esenciales"
 
@@ -1090,7 +1090,7 @@ msgid_plural "You still have %s tasks open."
 msgstr[0] "La configuración de seguridad aún no está completada. Aún tienes %s tarea pendiente."
 msgstr[1] "La configuración de seguridad aún no está completada. Aún tienes %s tarea pendiente."
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:148
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:149
 msgid "Please %sconsider upgrading to Pro%s to enjoy all simple and performant security features."
 msgstr "Por favor, %sconsidera actualizar a Pro%s para disfrutar de todas las sencillas y eficaces funciones de seguridad."
 
@@ -1110,15 +1110,15 @@ msgstr "Inicio de sesión por correo electrónico"
 msgid "Essential WordPress hardening"
 msgstr "Protección esencial de WordPress"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:219
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:220
 msgid "We think you will like this"
 msgstr "Creemos que te gustará esto"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:179
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:180
 msgid "Activate your license key"
 msgstr "Activa tu clave de licencia"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:159
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:160
 msgid "Essential security"
 msgstr "Seguridad esencial"
 
@@ -1142,19 +1142,19 @@ msgstr "Bienvenido a Really Simple Security"
 msgid "Essential security headers installed"
 msgstr "Encabezados de seguridad esenciales instalados"
 
-#: class-admin.php:2441
+#: class-admin.php:2463
 msgid "Complete email validation and enable notifications to make sure you will receive security warnings"
 msgstr "Completa la validación del correo electrónico y activa las notificaciones para asegurarte de recibir advertencias de seguridad."
 
-#: class-admin.php:2402
+#: class-admin.php:2424
 msgid "Protect your site with a performant Firewall"
 msgstr "Protege tu sitio con un Firewall eficiente."
 
-#: class-admin.php:2378
+#: class-admin.php:2400
 msgid "Implement Two-Factor Authentication or Passkey login"
 msgstr "Implementa la Autenticación de Dos Fases o el inicio de sesión con Contraseña."
 
-#: class-admin.php:697
+#: class-admin.php:719
 msgid "View Dashboard"
 msgstr "Ver Escritorio"
 
@@ -1303,55 +1303,55 @@ msgstr "Habilita la verificación de contraseñas comprometidas"
 msgid "Unset X-Powered-By header"
 msgstr "Encabezado X-Powered-By sin configurar"
 
-#: settings/config/menu.php:680
+#: settings/config/menu.php:711
 msgid "The Event Log shows all relevant events related to the Firewall and IP lockouts. You can filter the log using the dropdown on the top-right to only show warnings."
 msgstr "El Registro de Eventos muestra todos los eventos relevantes relacionados con el Firewall y los bloqueos de IP. Puedes filtrar el registro usando el menú desplegable en la parte superior derecha para mostrar solo las advertencias"
 
-#: settings/config/menu.php:678 settings/config/menu.php:679
+#: settings/config/menu.php:709 settings/config/menu.php:710
 msgid "Event Logs"
 msgstr "Registros de eventos"
 
-#: settings/config/menu.php:668
+#: settings/config/menu.php:698
 msgid "Logs"
 msgstr "Logs"
 
-#: settings/config/menu.php:659
+#: settings/config/menu.php:689
 msgid "Permanent"
 msgstr "Permanente"
 
-#: settings/config/menu.php:655
+#: settings/config/menu.php:685
 msgid "Temporary"
 msgstr "Temporal"
 
-#: settings/config/menu.php:643
+#: settings/config/menu.php:673
 msgid "This list shows all individually blocked IP addresses. On top the top-right you can filter between permanent blocks and temporary blocks. By default, blocks are only temporary, as attackers and bots will frequently alter between IP addresses. However, you can manually configure permanent blocks."
 msgstr "Esta lista muestra todas las direcciones IP bloqueadas individualmente. En la parte superior derecha puedes filtrar entre bloqueos permanentes y bloqueos temporales. Por defecto, los bloqueos son sólo temporales, ya que los atacantes y los bots cambian con frecuencia de dirección IP. Sin embargo, puedes configurar manualmente los bloqueos permanentes."
 
-#: settings/config/menu.php:641 settings/config/menu.php:642
+#: settings/config/menu.php:671 settings/config/menu.php:672
 msgid "IP Blocklist"
 msgstr "Lista de bloqueo de IP"
 
-#: settings/config/menu.php:617
+#: settings/config/menu.php:646
 msgid "Blocklists"
 msgstr "Listas de bloqueo"
 
-#: settings/config/menu.php:557 settings/config/menu.php:558
+#: settings/config/menu.php:584 settings/config/menu.php:585
 msgid "Crawlers might scan your site looking for possible exploits. One way to detect this is the fact that they trigger more 404 (not found) errors than legitimate visitors would. Below you can set the threshold and lockout duration for 404 blocking."
 msgstr "Los rastreadores podrían escanear tu sitio en busca de posibles vulnerabilidades. Una forma de detectar esto es que provocan más errores 404 (no encontrado) que los visitantes legítimos. A continuación, puedes establecer el umbral y la duración del bloqueo para el bloqueo de errores 404."
 
-#: settings/config/menu.php:555 settings/config/menu.php:556
+#: settings/config/menu.php:582 settings/config/menu.php:583
 msgid "404 Blocking"
 msgstr "404 Bloqueo"
 
-#: settings/config/menu.php:548
+#: settings/config/menu.php:574
 msgid "The lightweight Firewall can be used to lockout malicious traffic from your site. You can configure generic rules below, or block specific IP addresses by adding them to the Blocklist."
 msgstr "El firewall ligero se puede utilizar para bloquear el tráfico malicioso de tu sitio. Puedes configurar reglas genéricas a continuación o bloquear direcciones IP específicas añadiéndolas a la lista de bloqueo."
 
-#: settings/config/menu.php:544
+#: settings/config/menu.php:570
 msgid "Firewall Rules"
 msgstr "Reglas del cortafuegos"
 
-#: settings/config/menu.php:536
+#: settings/config/menu.php:561
 msgid "Rules"
 msgstr "Reglas"
 
@@ -1480,20 +1480,20 @@ msgstr "Token recuperado con éxito. Haz clic en el botón Actualizar si aún no
 msgid "Yes (don't set header)"
 msgstr "Sí (no establecer encabezado)"
 
-#: settings/config/menu.php:265
+#: settings/config/menu.php:280
 msgid "Control and monitor the use of XML-RPC on your site with learning mode."
 msgstr "Controla y supervisa el uso de XML-RPC en tu sitio con el modo de aprendizaje."
 
-#: settings/config/menu.php:255
+#: settings/config/menu.php:269
 msgid "Advanced hardening features to protect your site against sophisticated threats and attacks."
 msgstr "Funciones avanzadas de refuerzo para proteger tu sitio contra amenazas y ataques sofisticados."
 
-#: settings/config/menu.php:199
+#: settings/config/menu.php:210
 msgid "Scan results"
 msgstr "Resultados de la exploración"
 
-#: core/app/Services/SettingsConfigService.php:25 settings/config/menu.php:187
-#: settings/config/menu.php:192 settings/build/366.0d5cd85e5385919f12a4.js:1
+#: core/app/Services/SettingsConfigService.php:25 settings/config/menu.php:198
+#: settings/config/menu.php:203 settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:58
 #: settings/src/Dashboard/Progress/ProgressFooter.js:62
 msgid "Vulnerability scan"
@@ -1503,20 +1503,20 @@ msgstr "Exploración de vulnerabilidades"
 msgid "Enable vulnerability scanning"
 msgstr "Activar la exploración de vulnerabilidades"
 
-#: settings/config/menu.php:592
+#: settings/config/menu.php:621
 msgid "Restrict access to your site based on user location. By default, all regions are allowed. You can also block entire continents."
 msgstr "Restringe el acceso a tu sitio basado en la ubicación del usuario. Por defecto, todas las regiones están permitidas. También puedes bloquear continentes enteros."
 
-#: settings/config/menu.php:630
+#: settings/config/menu.php:660
 msgid "Here you can add IP addresses that should never be blocked by the Firewall. We will automatically add the IP address of the administrator that enabled the Firewall."
 msgstr "Aquí puedes añadir direcciones IP que nunca deben ser bloqueadas por el Firewall. Agregaremos automáticamente la dirección IP del administrador que habilitó el Firewall."
 
-#: settings/config/menu.php:628 settings/config/menu.php:629
+#: settings/config/menu.php:658 settings/config/menu.php:659
 msgid "Trusted IP addresses"
 msgstr "Direcciones IP de confianza"
 
-#: settings/config/menu.php:588 settings/config/menu.php:625
-#: settings/config/menu.php:638 settings/config/menu.php:675
+#: settings/config/menu.php:617 settings/config/menu.php:655
+#: settings/config/menu.php:668 settings/config/menu.php:706
 msgid "This feature allows you to block visitors from your website based on country"
 msgstr "Esta función te permite bloquear visitantes de tu sitio web en función del país"
 
@@ -1534,15 +1534,15 @@ msgstr "Really Simple Security escaneará permisos de archivos y carpetas insegu
 msgid "Note"
 msgstr "Nota"
 
-#: settings/config/menu.php:46
+#: settings/config/menu.php:47
 msgid "Protect your website against brute-force attacks with a captcha. Choose between Google reCAPTCHA or hCaptcha."
 msgstr "Protege tu sitio web contra ataques de fuerza bruta con un captcha. Elige entre Google reCAPTCHA o hCaptcha."
 
-#: settings/config/menu.php:45
+#: settings/config/menu.php:46
 msgid "Really Simple Security can trigger a Captcha to limit access to your site or the log in form."
 msgstr "Really Simple Security puede activar un Captcha para limitar el acceso a tu sitio o al formulario de inicio de sesión."
 
-#: settings/config/menu.php:41 settings/config/menu.php:44
+#: settings/config/menu.php:41 settings/config/menu.php:45
 msgid "Captcha"
 msgstr "Captcha"
 
@@ -1603,8 +1603,7 @@ msgstr "reCaptcha v2"
 msgid "Choose your provider"
 msgstr "Elige tu proveedor"
 
-#: settings/config/menu.php:545 settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/config/menu.php:571 settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/firewall/UserAgentTable.js:275
 #: settings/src/Settings/GeoBlockList/GeoDatatable.js:520
 msgid "Restrict access from specific countries or continents. You can also allow only specific countries."
@@ -1630,11 +1629,11 @@ msgstr "Corrector de contenido mixto"
 msgid "You may need to login in again, have your credentials prepared."
 msgstr "Es posible que tengas que iniciar sesión de nuevo, ten preparadas tus credenciales."
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:198
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:199
 msgid "Heavyweight security features, in a lightweight performant plugin from Really Simple Plugins. Get started with below features and get the latest and greatest updates for peace of mind!"
 msgstr "Características de seguridad robustas en un plugin ligero y de alto rendimiento de Really Simple Plugins. ¡Comienza con las siguientes características y obtén las últimas y mejores actualizaciones para tu tranquilidad!"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:220
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:221
 msgid "Really Simple Plugins is also the author of the below privacy-focused plugins including consent management and legal documents!"
 msgstr "¡Really Simple Plugins también es el autor de los siguientes plugins enfocados en la privacidad, incluyendo la gestión de consentimiento y documentos legales!"
 
@@ -1642,14 +1641,14 @@ msgstr "¡Really Simple Plugins también es el autor de los siguientes plugins e
 msgid "To use certain features in Really Simple Security we need to confirm emails are delivered without issues."
 msgstr "Para usar ciertas funciones en Really Simple Security, necesitamos confirmar que los correos electrónicos se entregan sin problemas."
 
-#: settings/config/menu.php:365
+#: settings/config/menu.php:381
 msgid "Password security"
 msgstr "Seguridad de contraseña"
 
 #: assets/templates/two_fa/expired.php:3
-#: assets/templates/two_fa/onboarding.php:44 class-admin.php:3388
+#: assets/templates/two_fa/onboarding.php:44 class-admin.php:3407
 #: class-site-health.php:55 core/app/Services/SettingsConfigService.php:63
-#: core/app/Services/SettingsConfigService.php:138 settings/config/menu.php:302
+#: core/app/Services/SettingsConfigService.php:138 settings/config/menu.php:317
 #: modal/build/index.dc39341c6b0a7592427c.js:1
 #: modal/src/components/DeactivationModal/DeactivationModal.js:96
 msgid "Two-Factor Authentication"
@@ -1659,209 +1658,209 @@ msgstr "Identificación de dos factores"
 msgid "Advanced WordPress Hardening"
 msgstr "Protección Avanzada de WordPress"
 
-#: settings/config/menu.php:519
+#: settings/config/menu.php:543
 msgid "If your site is only intended for users to login from specific geographical regions, you can entirely prevent logins from certain continents or countries."
 msgstr "Si tu sitio está destinado solo para que accedan los usuario de regiones geográficas especificas, puedes evitar por completo los accesos desde ciertos continentes o países."
 
-#: settings/config/menu.php:510 settings/config/menu.php:604
+#: settings/config/menu.php:534 settings/config/menu.php:633
 msgid "Continents"
 msgstr "Continentes"
 
-#: settings/config/menu.php:499
+#: settings/config/menu.php:523
 msgid "You can easily block countries, or entire continents. You can act on the event log below and see which countries are suspicious, or exclude all countries but your own."
 msgstr "Puedes bloquear fácilmente países o continentes completos. Puedes actuar en el registro de eventos a continuación y ver qué países son sospechosos o excluir todos los países excepto el tuyo propio."
 
-#: settings/config/menu.php:498 settings/config/menu.php:518
-#: settings/config/menu.php:590 settings/config/menu.php:591
+#: settings/config/menu.php:522 settings/config/menu.php:542
+#: settings/config/menu.php:619 settings/config/menu.php:620
 msgid "Regions"
 msgstr "Regiones"
 
-#: settings/config/menu.php:482 settings/config/menu.php:692
+#: settings/config/menu.php:505 settings/config/menu.php:723
 msgid "Warnings"
 msgstr "Advertencias"
 
-#: settings/config/menu.php:475 settings/config/menu.php:491
+#: settings/config/menu.php:498 settings/config/menu.php:514
 msgid "The Event Log shows all relevant events related to limit login attempts. You can filter the log using the dropdown on the top-right to only show warnings."
 msgstr "El Registro de eventos muestra todos los eventos relevantes relacionado con el limite de intentos de acceso. Puedes filtrar los eventos utilizando el desplegable superior derecho para mostrar solo las advertencias."
 
-#: settings/config/menu.php:474 settings/config/menu.php:490
+#: settings/config/menu.php:497 settings/config/menu.php:513
 msgid "Event Log"
 msgstr "Registro de eventos"
 
-#: settings/config/menu.php:466
+#: settings/config/menu.php:488
 msgid "You can indefinitely block known abusive IP addresses, to completely prevent them from trying to login."
 msgstr "Puedes bloquear indefinidamente direcciones IP abusivas conocidas para prevenir por completo que intenten acceder."
 
-#: settings/config/menu.php:464
+#: settings/config/menu.php:486
 msgid "You can prevent IP addresses from being temporarily blocked by adding them to this list. This can be convenient if you share an IP address with other site users. Usernames that trigger false logins will still be blocked."
 msgstr "Puedes prevenir direcciones IP de ser temporalmente bloqueadas añadiéndolas a esta lista. Esto puede ser conveniente si compartes una dirección IP con otros usuarios del sitio. Los nombres de usuario que provoquen accesos falsos seguirán bloqueados."
 
-#: settings/config/menu.php:462
+#: settings/config/menu.php:484
 msgid "Blocked IP addresses will be automatically unblocked after the above-configured interval. In the table below you can instantly unblock IP addresses."
 msgstr "Las direcciones IP bloqueadas se desbloquearán automáticamente tras el intervalo configurado anteriormente. En la tabla siguiente puedes desbloquear instantáneamente direcciones IP."
 
-#: settings/config/menu.php:441
+#: settings/config/menu.php:463
 msgid "IP Addresses can be allowed, blocked or will show up when your settings add them to a temporary blocklist. If you want to add your IP to the allowlist, please read the article provided at the right-hand side for instructions."
 msgstr "Las direcciones IP pueden permitirse, bloquearse o aparecerán cuando tu configuración las añada a una lista de bloqueo temporal. Si quieres añadir tu IP a la lista permitida, lee el artículo que aparece a la derecha para obtener instrucciones."
 
-#: settings/config/menu.php:440 settings/config/menu.php:460
+#: settings/config/menu.php:462 settings/config/menu.php:482
 msgid "IP Addresses"
 msgstr "Direcciones IP"
 
-#: settings/config/menu.php:432
+#: settings/config/menu.php:453
 msgid "You can add any non-existing username to this table, to instantly block IP addresses that try common usernames like \"admin\"."
 msgstr "Puedes añadir cualquier nombre de usuario inexistente a esta tabla, para bloquear instantáneamente las direcciones IP que intenten nombres de usuario comunes como \"admin\"."
 
-#: settings/config/menu.php:430
+#: settings/config/menu.php:451
 msgid "You can prevent usernames from being temporarily blocked by adding them to this list. The IP address that triggers false logins will still be blocked."
 msgstr "Puedes evitar que los nombres de usuario se bloqueen temporalmente añadiéndolos a esta lista. La dirección IP que desencadena los falsos inicios de sesión seguirá bloqueada."
 
-#: settings/config/menu.php:428
+#: settings/config/menu.php:449
 msgid "Blocked usernames will be automatically unblocked after the above-configured interval. In the table below you can instantly unblock usernames."
 msgstr "Los nombres de usuario bloqueados se desbloquearán automáticamente tras el intervalo configurado anteriormente. En la tabla siguiente puedes desbloquear nombres de usuario instantáneamente."
 
-#: settings/config/menu.php:421 settings/config/menu.php:456
+#: settings/config/menu.php:442 settings/config/menu.php:478
 msgid "Temporary block"
 msgstr "Bloqueo temporal"
 
-#: settings/config/menu.php:413 settings/config/menu.php:448
+#: settings/config/menu.php:434 settings/config/menu.php:470
 msgid "Permanent block"
 msgstr "Bloqueo permanente"
 
-#: settings/config/menu.php:398
+#: settings/config/menu.php:418
 msgid "The settings below determine how strict your site will be protected. You can leave these settings on their default values, unless you experience issues."
 msgstr "Los siguientes ajustes determinan el grado de protección de tu sitio. Puedes dejar estos ajustes en sus valores por defecto, a menos que tengas problemas."
 
-#: settings/config/menu.php:397
+#: settings/config/menu.php:417
 msgid "Limit Attempts"
 msgstr "Limitar intentos"
 
-#: settings/config/menu.php:387
+#: settings/config/menu.php:406
 msgid "Protect your site against brute force login attacks by limiting the number of login attempts. Enabling this feature will temporary lock-out a username and the IP address that tries to login, after the set number of false logins."
 msgstr "Protege tu sitio contra ataques de inicio de sesión por fuerza bruta limitando el número de intentos de inicio de sesión. Activando esta función se bloqueará temporalmente un nombre de usuario y la dirección IP que intente iniciar sesión, tras el número establecido de inicios de sesión falsos."
 
-#: settings/config/menu.php:385 settings/config/menu.php:395
+#: settings/config/menu.php:404 settings/config/menu.php:415
 msgid "Customize login attempts, intervals, and temporary lockouts according to your preferences to regulate the level of security on your website during authentication. No additional settings required"
 msgstr "Personaliza los intentos de inicio de sesión, los intervalos y los bloqueos temporales según tus preferencias para regular el nivel de seguridad de tu sitio web durante la autenticación. No requiere ajustes adicionales"
 
 #: core/app/Services/SettingsConfigService.php:78
-#: core/app/Services/SettingsConfigService.php:154 settings/config/menu.php:376
-#: settings/config/menu.php:384 modal/build/index.dc39341c6b0a7592427c.js:1
+#: core/app/Services/SettingsConfigService.php:154 settings/config/menu.php:393
+#: settings/config/menu.php:403 modal/build/index.dc39341c6b0a7592427c.js:1
 #: modal/src/components/DeactivationModal/DeactivationModal.js:101
 msgid "Limit Login Attempts"
 msgstr "Limitar intentos de acceso"
 
-#: settings/config/menu.php:370
+#: settings/config/menu.php:387
 msgid "Improve security by requiring strong passwords and forced periodic password changes"
 msgstr "Mejora la seguridad exigiendo contraseñas seguras y forzando cambios periódicos de contraseña"
 
-#: settings/config/menu.php:369
+#: settings/config/menu.php:386
 msgid "Passwords"
 msgstr "Contraseñas"
 
-#: settings/config/menu.php:366
+#: settings/config/menu.php:382
 msgid "Enforce secure password policies for your users by requiring strong passwords, and expiring passwords after a period of your choosing."
 msgstr "Aplica políticas de contraseñas seguras para tus usuarios, exigiendo contraseñas seguras y caducando las contraseñas tras el periodo que elijas."
 
-#: settings/config/menu.php:359
+#: settings/config/menu.php:375
 msgid "Password Security"
 msgstr "Seguridad de contraseña"
 
-#: settings/config/menu.php:328 settings/config/menu.php:406
+#: settings/config/menu.php:344 settings/config/menu.php:427
 msgid "Here you control the users that are automatically, and temporarily blocked. You can also add or remove users manually. We recommend blocking ‘admin’ as username as a start."
 msgstr "Aquí controlas los usuarios que se bloquean automática y temporalmente. También puedes añadir o eliminar usuarios manualmente. Recomendamos bloquear \"admin\" como nombre de usuario para empezar."
 
-#: settings/config/menu.php:299
+#: settings/config/menu.php:314
 msgid "Send an email code during login. You can force user roles to use two-factor authentication, or leave the choose with your users, if so desired."
 msgstr "Envía un código por correo electrónico durante el inicio de sesión. Puedes obligar a los perfiles de usuario a usar autenticación de dos fases, o dejar la elección a tus usuarios, si así lo prefieres."
 
-#: settings/config/menu.php:289
+#: settings/config/menu.php:304
 msgid "Start login protection by adding an additional layer during authentication. This will leave authentication less dependent on just a single password. Want to force strong passwords? Check out Password Security."
 msgstr "Iniciar la protección de acceso añadiendo una capa adicional durante la identificación. Esto hará que la identificación dependa menos de una sola contraseña. Quieres forzar contraseñas mas robustas? Comprueba la Seguridad de Contraseña."
 
-#: settings/config/menu.php:273 modal/build/index.dc39341c6b0a7592427c.js:1
+#: settings/config/menu.php:288 modal/build/index.dc39341c6b0a7592427c.js:1
 #: modal/src/components/DeactivationModal/DeactivationModal.js:91
 msgid "Login Protection"
 msgstr "Protección de acceso"
 
-#: settings/config/menu.php:262
+#: settings/config/menu.php:277
 msgid "Not sure if you're using XML-RPC, or want to restrict unauthorized use of XML-RPC? With learning mode you can see exactly which sources use XML-RPC, and you can revoke where necessary."
 msgstr "No estoy seguro si estás usando XML-RPC, o si quieres restringir el uso no autorizado de XML-RPC? Con el modo de aprendizaje puedes ver exactamente qué fuentes usan XML-RPC, y puedes revocarlas cuando sea necesario."
 
-#: settings/config/menu.php:261
+#: settings/config/menu.php:276
 msgid "XML-RPC with Learning Mode"
 msgstr "XML-RPC con Modo de aprendizaje"
 
-#: settings/config/menu.php:252
+#: settings/config/menu.php:266
 msgid "Advanced hardening features complement the basic hardening functions by protecting your site against advanced threats and attacks."
 msgstr "Las características de protección avanzadas complementan las funciones de refuerzo básicas protegiendo tu sitio contra amenazas y ataques avanzados."
 
-#: settings/config/menu.php:245
+#: settings/config/menu.php:257
 msgid "Advanced"
 msgstr "Avanzado"
 
-#: settings/config/menu.php:239
+#: settings/config/menu.php:251
 msgid "Basic"
 msgstr "Básico"
 
-#: settings/config/menu.php:225
+#: settings/config/menu.php:237
 msgid "Maintain peace of mind with our simple, but effective automated measures when vulnerabilities are discovered. When needed Really Simple Security will force update or quarantine vulnerable components, on your terms!"
 msgstr "Quédate tranquilo con nuestras sencillas pero eficaces medidas automatizadas cuando se descubran vulnerabilidades. Cuando sea necesario, Really Simple Security forzará la actualización o pondrá en cuarentena los componentes vulnerables, ¡según tus condiciones!"
 
-#: settings/config/menu.php:224
+#: settings/config/menu.php:236
 msgid "Automated Measures"
 msgstr "Medidas automatizadas"
 
-#: settings/config/menu.php:173
+#: settings/config/menu.php:184
 msgid "This is a security feature implemented by web browsers to control how web pages from different origins can interact with each other."
 msgstr "Esta es una característica de seguridad implementada por los navegadores web para controlar como las páginas web de diferentes orígenes pueden interactuar entre si."
 
-#: settings/config/menu.php:163
+#: settings/config/menu.php:173
 msgid "Allow only necessary third-party resources to be loaded on your website, thus preventing common attacks. Use our unique learning mode to automatically configure your Content Security Policy."
 msgstr "Permite que sólo se carguen en tu sitio web los recursos necesarios de terceros, evitando así ataques comunes. Utiliza nuestro exclusivo modo de aprendizaje para configurar automáticamente tu Política de seguridad de contenidos."
 
-#: settings/config/menu.php:152
+#: settings/config/menu.php:161
 msgid "Prevent clickjacking and other malicious attacks by restricting sources that are permitted to embed content from your website."
 msgstr "Evita el clickjacking y otros ataques maliciosos restringiendo las fuentes a las que se les permite insertar contenido desde tu web."
 
-#: settings/config/menu.php:143
+#: settings/config/menu.php:151
 msgid "A correctly configured Content Security Policy can protect your visitors from the most common web attacks. It all starts with denying and upgrading insecure requests on your website."
 msgstr "Una política de seguridad de contenidos correctamente configurada puede proteger a tus visitantes de los ataques web más comunes. Todo empieza por denegar y actualizar las peticiones inseguras en tu web."
 
-#: settings/config/menu.php:124
+#: settings/config/menu.php:129
 msgid "Control browser features that could allow third parties to misuse data collected by microphone, camera, GEO Location etc, when enabled for your website."
 msgstr "Controla las funciones del navegador que podrían permitir a terceros hacer un uso indebido de los datos recogidos por el micrófono, la cámara, la localización geográfica, etc., cuando estén activados para tu sitio web."
 
-#: settings/config/menu.php:116
+#: settings/config/menu.php:121
 msgid "HSTS forces browsers always to load a website via HTTPS. It prevents unnecessary redirects and prevents manipulation of data originating from communication with your website."
 msgstr "HSTS obliga a los navegadores a cargar siempre un sitio web mediante HTTPS. Evita redireccionamientos innecesarios e impide la manipulación de los datos procedentes de la comunicación con tu sitio web."
 
-#: settings/config/menu.php:108
+#: settings/config/menu.php:112
 msgid "Protecting your website visitors from malicious attacks and data breaches should be your #1 priority, start with the essentials with Really Simple Security"
 msgstr "Proteger a los visitantes de tu sitio web de ataques maliciosos y brechas de datos debería ser tu prioridad número uno, comienza por lo esencial con Really Simple Security"
 
-#: settings/config/menu.php:106
+#: settings/config/menu.php:109
 msgid "The Essentials"
 msgstr "Los esenciales"
 
-#: class-admin.php:3389 core/app/Services/SettingsConfigService.php:85
-#: core/app/Services/SettingsConfigService.php:161 settings/config/menu.php:98
+#: class-admin.php:3408 core/app/Services/SettingsConfigService.php:85
+#: core/app/Services/SettingsConfigService.php:161 settings/config/menu.php:101
 msgid "Security Headers"
 msgstr "Cabeceras de seguridad"
 
-#: settings/config/menu.php:76
+#: settings/config/menu.php:78
 msgid "Redirection"
 msgstr "Redirección"
 
-#: settings/config/menu.php:69
+#: settings/config/menu.php:71
 msgid "Let's Encrypt."
 msgstr "Let's Encrypt."
 
-#: settings/config/menu.php:55
+#: settings/config/menu.php:57
 msgid "Why Premium Support?"
 msgstr "¿Por qué soporte Premium?"
 
-#: settings/config/menu.php:54
+#: settings/config/menu.php:56
 msgid "Elevate your security with our Premium Support! Our expert team ensures simple, hassle-free assistance whenever you need it."
 msgstr "¡Eleva tu seguridad con nuestro soporte premium! Nuestro equipo de expertos te garantiza una asistencia sencilla y sin complicaciones siempre que la necesites."
 
@@ -1958,7 +1957,7 @@ msgstr "Limitar los intentos de inicio de sesión protege tu sitio de los intent
 msgid "Debug.log"
 msgstr "Registro de depuración"
 
-#: mailer/class-mail.php:223
+#: mailer/class-mail.php:225
 msgid "Email notification error"
 msgstr "Error de aviso por correo electrónico"
 
@@ -1975,25 +1974,23 @@ msgstr "Error de correo electrónico de aviso de prueba"
 #: settings/config/fields/firewall.php:287
 #: settings/config/fields/limit-login-attempts.php:199
 #: settings/config/fields/limit-login-attempts.php:323
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/GeoBlockList/TrustIpAddressModal.js:89
 #: settings/src/Settings/LimitLoginAttempts/AddIpAddressModal.js:81
 msgid "IP Address"
 msgstr "Dirección IP"
 
 #: security/wordpress/two-fa/class-rsssl-passkey-list-table.php:77
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/LearningMode/LearningMode.js:297
 msgid "Remove"
 msgstr "Eliminar"
 
-#: settings/config/menu.php:318
+#: settings/config/menu.php:334
 msgid "Get Login Protection with Really Simple Security Pro"
 msgstr "Obtén Protección de Inicio de Sesión con Really Simple Security Pro"
 
-#: settings/config/menu.php:281
+#: settings/config/menu.php:296
 msgid "Get two-factor authentication with Really Simple Security Pro"
 msgstr "Obtén autenticación de dos fases con Really Simple Security Pro"
 
@@ -2009,13 +2006,13 @@ msgstr "Estás utilizando una característica en la que el correo electrónico e
 msgid "Email validation completed"
 msgstr "Validación de correo electrónico completada"
 
-#: mailer/class-mail.php:210 settings/config/disable-fields-filter.php:120
+#: mailer/class-mail.php:212 settings/config/disable-fields-filter.php:120
 #: settings/config/fields/general.php:92
 msgid "Email validation"
 msgstr "Validación del correo electrónico"
 
-#: settings/config/fields/two-fa.php:162 settings/config/menu.php:331
-#: settings/config/menu.php:405 settings/config/menu.php:425
+#: settings/config/fields/two-fa.php:162 settings/config/menu.php:347
+#: settings/config/menu.php:426 settings/config/menu.php:446
 msgid "Users"
 msgstr "Usuarios"
 
@@ -2053,7 +2050,7 @@ msgstr "Habilitar la API de listas de bloqueo de código abierto, etc."
 #: settings/config/fields/limit-login-attempts.php:141
 #: settings/config/fields/limit-login-attempts.php:186
 #: settings/config/fields/limit-login-attempts.php:232
-#: settings/config/menu.php:417 settings/config/menu.php:452
+#: settings/config/menu.php:438 settings/config/menu.php:474
 msgid "Trusted"
 msgstr "Fiable"
 
@@ -2119,7 +2116,7 @@ msgstr "Por favor, verifica tu correo electrónico"
 msgid "Really Simple Security - Verify your email address"
 msgstr "Really Simple Security - Verifica tu dirección de correo electrónico"
 
-#: class-admin.php:2449
+#: class-admin.php:2471
 msgid "Email address successfully verified"
 msgstr "Dirección de correo electrónico verificada con éxito."
 
@@ -2140,34 +2137,34 @@ msgstr "Administradores no autorizados"
 msgid "This setting will block attempts to assign administrator roles outside the native user creation process by WordPress. This might include other plugins that create, edit or assign roles to users. If you need to create an administrator in a third-party plugin, temporarily disable this setting while you make the changes."
 msgstr "Este ajuste bloqueará los intentos de asignar perfiles de administrador fuera del proceso nativo de creación de usuarios por parte de WordPress. Esto podría incluir otros plugins que crean, editan o asignan perfiles a los usuarios. Si necesitas crear un administrador en un plugin de terceros, desactiva temporalmente este ajuste mientras realizas los cambios."
 
-#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:167
+#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:191
 #: core/app/Features/Vulnerability/Services/VulnerabilityEmailService.php:160
 msgid "You have %s low-risk vulnerability"
 msgid_plural "You have %s low-risk vulnerabilities"
 msgstr[0] "Tienes %s vulnerabilidad de riesgo bajo"
 msgstr[1] "Tienes %s vulnerabilidades de riesgo bajo"
 
-#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:159
+#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:183
 #: core/app/Features/Vulnerability/Services/VulnerabilityEmailService.php:154
 msgid "You have %s medium-risk vulnerability"
 msgid_plural "You have %s medium-risk vulnerabilities"
 msgstr[0] "Tienes %s vulnerabilidad de riesgo medio"
 msgstr[1] "Tienes %s vulnerabilidades de riesgo medio"
 
-#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:151
+#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:175
 #: core/app/Features/Vulnerability/Services/VulnerabilityEmailService.php:149
 msgid "You have %s high-risk vulnerability"
 msgid_plural "You have %s high-risk vulnerabilities"
 msgstr[0] "Tienes %s vulnerabilidad de alto riesgo"
 msgstr[1] "Tienes %s vulnerabilidades de alto riesgo"
 
-#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:143
+#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:167
 msgid "You have %s critical vulnerability"
 msgid_plural "You have %s critical vulnerabilities"
 msgstr[0] "Tienes %s vulnerabilidad crítica"
 msgstr[1] "Tienes %s vulnerabilidades críticas"
 
-#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:113
+#: core/app/Features/Vulnerability/Controllers/VulnerabilityNoticeController.php:122
 msgid "Please take appropriate action"
 msgstr "Por favor, toma la acción apropiada."
 
@@ -2175,23 +2172,23 @@ msgstr "Por favor, toma la acción apropiada."
 msgid "Only enable this if you experience mixed content in the admin environment of your WordPress website."
 msgstr "Activa esto solo si experimentas contenido mixto en el entorno de administración de tu web WordPress."
 
-#: settings/config/menu.php:221
+#: settings/config/menu.php:232
 msgid "You can choose to automate the most common actions for a vulnerability. Each action is set to a minimum risk level, similar to the notifications. Please read the instructions to learn more about the process."
 msgstr "Puedes elegir automatizar las acciones más comunes para una vulnerabilidad. Cada acción se ajusta a un nivel de riesgo mínimo, similar al de las notificaciones. Por favor, lee las instrucciones para obtener más información sobre el proceso."
 
-#: settings/config/menu.php:220
+#: settings/config/menu.php:231
 msgid "Measures"
 msgstr "Medidas"
 
-#: settings/config/menu.php:200
+#: settings/config/menu.php:211
 msgid "This is the vulnerability overview. Here you will find current known vulnerabilities on your system. You can find more information and helpful, actionable insights for every vulnerability under details."
 msgstr "Este es el resumen de vulnerabilidades. Aquí encontrarás las vulnerabilidades conocidas actualmente en tu sistema. Puedes encontrar más información y perspectivas útiles y procesables para cada vulnerabilidad en los detalles."
 
-#: settings/config/menu.php:214
+#: settings/config/menu.php:225
 msgid "These notifications are set to the minimum risk level that triggers a notification. For example, the default site-wide notification triggers on high-risk and critical vulnerabilities."
 msgstr "Estas notificaciones están configuradas en el nivel de riesgo mínimo que activa una notificación. Por ejemplo, la notificación predeterminada para todo el sitio se activa en vulnerabilidades críticas y de alto riesgo."
 
-#: settings/config/menu.php:193
+#: settings/config/menu.php:204
 msgid "Here you can configure vulnerability detection, notifications and measures. To learn more about the features displayed, please use the instructions linked in the top-right corner."
 msgstr "Aquí puedes configurar la detección de vulnerabilidades, notificaciones y medidas. Para obtener más información sobre las funciones mostradas, por favor, utiliza las instrucciones enlazadas en la esquina superior derecha."
 
@@ -2227,8 +2224,7 @@ msgstr "Las notificaciones de prueba se pueden utilizar para probar la entrega d
 
 #: settings/config/fields/vulnerability-detection.php:130
 #: settings/config/fields/vulnerability-detection.php:134
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/RiskConfiguration/NotificationTester.js:63
 msgid "Test notifications"
 msgstr "Notificaciones de prueba"
@@ -2268,8 +2264,7 @@ msgstr "Bajo riesgo "
 #: settings/config/fields/vulnerability-detection.php:64
 #: settings/config/fields/vulnerability-detection.php:86
 #: settings/config/fields/vulnerability-detection.php:201
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 msgid "Critical"
 msgstr "Crítico"
 
@@ -2305,10 +2300,6 @@ msgstr "Comentarios en el resumen del plugin"
 #: settings/config/fields/vulnerability-detection.php:40
 msgid "If there's a vulnerability, you will also get feedback on the themes and plugin overview."
 msgstr "Si hay una vulnerabilidad, también recibirás comentarios en la vista general de temas y plugins."
-
-#: settings/config/fields/vulnerability-detection.php:24
-msgid "Really Simple Security collects information about plugins, themes, and core vulnerabilities from our database powered by WPVulnerability. Anonymized data about these vulnerable components will be sent to Really Simple Security for statistical analysis to improve open-source contributions. For more information, please read our privacy statement."
-msgstr "Really Simple Security recopila información sobre vulnerabilidades de plugins, temas y del núcleo desde nuestra base de datos impulsada por WPVulnerability. Los datos anonimizados sobre estos componentes vulnerables se enviarán a Really Simple Security para análisis estadístico y para mejorar las contribuciones de código abierto. Para más información, por favor, lee nuestra declaración de privacidad."
 
 #: settings/config/fields/vulnerability-detection.php:23
 msgid "About Vulnerabilities"
@@ -2349,7 +2340,7 @@ msgid "Vulnerability Alert: %s"
 msgstr "Alerta de vulnerabilidad: %s"
 
 #: core/app/Features/Vulnerability/Controllers/PluginController.php:68
-#: settings/config/menu.php:182 settings/build/366.0d5cd85e5385919f12a4.js:1
+#: settings/config/menu.php:193 settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesHeader.js:15
 msgid "Vulnerabilities"
 msgstr "Vulnerabilidades"
@@ -2366,20 +2357,18 @@ msgstr "No se ha podido enviar el correo electrónico. No se estableció ningún
 msgid "Why did I receive this email?"
 msgstr "¿Por qué he recibido este correo electrónico?"
 
-#: class-admin.php:2298
+#: class-admin.php:2320
 msgid "The 301 redirect with .htaccess to HTTPS is now enabled"
 msgstr "La redirección 301 con .htaccess a HTTPS está ahora activada."
 
 #: assets/templates/two_fa/onboarding.php:140
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/src/Onboarding/OnboardingControls.js:201
 msgid "Skip"
 msgstr "Omitir"
 
 #: core/app/Features/Onboarding/OnboardingStepsGenerator.php:132
-#: settings/build/995.7c608e363fddf57926d6.js:1
-#: settings/build/995.1951bdba4c61ca45e7ca.js:1
+#: settings/build/995.82c3f403aea1b532ac82.js:1
 #: settings/src/Settings/Settings.js:153
 msgid "Save and continue"
 msgstr "Guardar y continuar"
@@ -2392,8 +2381,7 @@ msgstr "Actualización de ajustes: Redirección «.htaccess»"
 #: settings/config/fields/firewall.php:103
 #: settings/config/fields/firewall.php:108
 #: settings/config/fields/security-headers.php:17
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/DataTable/DataTableWrapper.js:167
 #: settings/src/Settings/DynamicDataTable/DynamicDataTable.js:168
 #: settings/src/Settings/EventLog/EventLogDataTable.js:232
@@ -2457,15 +2445,16 @@ msgstr "Este correo electrónico es parte del Sistema de Notificaciones de Reall
 msgid "This email was sent to"
 msgstr "Este correo electrónico se envió a"
 
-#: lets-encrypt/class-letsencrypt-handler.php:1873
-msgid "This is a multisite configuration with subdomains. You should generate a wildcard certificate on the root domain."
-msgstr "Esta es una configuración multisitio con subdominios. Debes generar un certificado comodín en el dominio raíz."
+#. translators: %1$s and %2$s are the opening and closing link tags.
+#: lets-encrypt/class-letsencrypt-handler.php:1875
+msgid "This is a multisite configuration with subdomains. You should generate a %1$swildcard certificate on the root domain%2$s."
+msgstr "Esta es una configuración multisitio con subdominios. Debes generar un %1$scertificado comodín en el dominio raíz%2$s."
 
 #: settings/config/fields/encryption.php:28
 msgid "The .htaccess redirect has been enabled on your site. If the server configuration is non-standard, this might cause issues. Please check if all pages on your site are functioning properly."
 msgstr "Se ha activado la redirección .htaccess en tu sitio. Si la configuración del servidor no es estándar, esto puede causar problemas. Comprueba que las páginas de tu sitio funcionen correctamente."
 
-#: class-admin.php:2316
+#: class-admin.php:2338
 msgid ".htaccess redirect"
 msgstr "Redirección .htaccess"
 
@@ -2546,16 +2535,16 @@ msgstr "El cambio de método de redirección debe hacerse con precaución. Aseg�
 msgid "Learn more about our features!"
 msgstr "¡Aprende sobre nuestras características!"
 
-#: mailer/class-mail.php:218 upgrade/upgrade-to-pro.php:333
+#: mailer/class-mail.php:220 upgrade/upgrade-to-pro.php:333
 #: upgrade/upgrade-to-pro.php:334
 msgid "An error occurred:"
 msgstr "Se ha producido un error:"
 
-#: mailer/class-mail.php:216
+#: mailer/class-mail.php:218
 msgid "Email could not be sent."
 msgstr "No se ha podido enviar el correo electrónico."
 
-#: mailer/class-mail.php:211
+#: mailer/class-mail.php:213
 msgid "Email sent! Please check your mail"
 msgstr "¡Correo electrónico enviado! Comprueba tu bandeja de entrada"
 
@@ -2595,7 +2584,7 @@ msgstr "Estás utilizando la extensión Shell Exec de Really Simple Security, pe
 msgid "(recommended)"
 msgstr "(recomendado)"
 
-#: class-admin.php:2159
+#: class-admin.php:2181
 msgid "SSL is now activated. Follow the three steps in this article to check if your website is secure"
 msgstr "El SSL está activado. Sigue los tres pasos de este artículo para comprobar si tu sitio es seguro."
 
@@ -2628,17 +2617,14 @@ msgid "Terms & Conditions"
 msgstr "Términos y condiciones"
 
 #: settings/config/fields/general.php:90
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/Support.js:45
 msgid "Send"
 msgstr "Enviar"
 
-#: class-admin.php:710 settings/build/366.0d5cd85e5385919f12a4.js:1
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: class-admin.php:732 settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/TaskElement.js:72
 #: settings/src/Dashboard/TaskElement.js:76
 #: settings/src/Settings/MixedContentScan/MixedContentScan.js:80
@@ -2650,24 +2636,21 @@ msgstr "Ver"
 #: settings/config/fields/limit-login-attempts.php:139
 #: settings/config/fields/limit-login-attempts.php:184
 #: settings/config/fields/limit-login-attempts.php:230
-#: settings/config/menu.php:506 settings/config/menu.php:574
-#: settings/config/menu.php:600 settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/config/menu.php:530 settings/config/menu.php:602
+#: settings/config/menu.php:629 settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/LearningMode/LearningMode.js:149
 msgid "Blocked"
 msgstr "Bloqueado"
 
-#: settings/config/menu.php:514 settings/config/menu.php:608
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/config/menu.php:538 settings/config/menu.php:637
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/LearningMode/LearningMode.js:148
 msgid "Allowed"
 msgstr "Permitido"
 
-#: settings/config/menu.php:339 settings/config/menu.php:486
-#: settings/config/menu.php:651 settings/config/menu.php:688
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/config/menu.php:355 settings/config/menu.php:509
+#: settings/config/menu.php:681 settings/config/menu.php:719
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/DataTable/DataTableWrapper.js:151
 #: settings/src/Settings/EventLog/EventLogDataTable.js:213
 #: settings/src/Settings/firewall/UserAgentTable.js:257
@@ -2686,7 +2669,7 @@ msgstr "Todo"
 #: settings/config/fields/limit-login-attempts.php:206
 #: settings/config/fields/limit-login-attempts.php:266
 #: settings/config/fields/two-fa.php:208
-#: settings/build/366.0d5cd85e5385919f12a4.js:1
+#: settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/SslLabs/SslLabsHeader.js:5
 msgid "Status"
 msgstr "Estado"
@@ -2696,8 +2679,7 @@ msgid "Source"
 msgstr "Origen"
 
 #: settings/config/fields/security-headers.php:411
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/LearningMode/ManualCspAdditionModal.js:156
 msgid "Directive"
 msgstr "Directiva"
@@ -2749,8 +2731,7 @@ msgid "Self (Default)"
 msgstr "Auto (por defecto)"
 
 #: settings/config/fields/security-headers.php:228
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/LearningMode/LearningMode.js:335
 #: settings/src/Settings/LearningMode/LearningMode.js:343
 #: settings/src/Settings/PermissionsPolicy.js:200
@@ -2758,8 +2739,7 @@ msgid "Disable"
 msgstr "Desactivar"
 
 #: settings/config/fields/security-headers.php:228
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/GeoBlockList/GeoDatatable.js:278
 #: settings/src/Settings/GeoBlockList/GeoDatatable.js:295
 #: settings/src/Settings/GeoBlockList/GeoDatatable.js:473
@@ -2788,7 +2768,7 @@ msgstr "Descripción"
 msgid "Type"
 msgstr "Tipo"
 
-#: settings/config/fields/encryption.php:90 settings/config/menu.php:91
+#: settings/config/fields/encryption.php:90 settings/config/menu.php:94
 msgid "The extensive mixed content scan will list all issues and provide a fix, or instructions to fix manually."
 msgstr "El escaneo exhaustivo de contenido mixto enumerará todos los problemas y proporcionará una solución, o instrucciones para corregirlos manualmente."
 
@@ -2946,7 +2926,7 @@ msgid "Delete all data on plugin deletion"
 msgstr "Borrar todos los datos al eliminar el plugin"
 
 #: lets-encrypt/config/fields.php:8 settings/config/fields/general.php:63
-#: settings/config/menu.php:717
+#: settings/config/menu.php:748
 msgid "System status"
 msgstr "Estado del sistema"
 
@@ -2958,7 +2938,7 @@ msgstr "Corrector de contenido mixto - administración"
 msgid "Mixed content fixer - init hook"
 msgstr "Corrector de contenido mixto - gancho init"
 
-#: class-admin.php:2297 class-admin.php:2303
+#: class-admin.php:2319 class-admin.php:2325
 msgid "301 .htaccess redirect"
 msgstr "Redirección 301 desde .htaccess"
 
@@ -2976,24 +2956,24 @@ msgstr "No hay redirección"
 msgid "Redirect method"
 msgstr "Método de redireccionamiento"
 
-#: lets-encrypt/config/fields.php:21 settings/config/menu.php:740
+#: lets-encrypt/config/fields.php:21 settings/config/menu.php:771
 msgid "DNS verification"
 msgstr "Verificación del DNS"
 
-#: lets-encrypt/config/fields.php:12 settings/config/menu.php:725
+#: lets-encrypt/config/fields.php:12 settings/config/menu.php:756
 msgid "General Settings"
 msgstr "Configuración General"
 
-#: settings/config/menu.php:68 settings/build/index.70db3a26ef2fc393d331.js:1
-#: settings/build/index.cf3ff170a3641a46ea55.js:1 settings/src/Header.js:32
+#: settings/config/menu.php:70 settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/src/Header.js:32
 msgid "Let's Encrypt"
 msgstr "Let's Encrypt"
 
-#: settings/config/menu.php:133
+#: settings/config/menu.php:139
 msgid "Content Security Policy Headers"
 msgstr "Cabeceras de la política de seguridad de contenidos"
 
-#: settings/config/menu.php:132
+#: settings/config/menu.php:138
 msgid "Content Security Policy"
 msgstr "Política de Seguridad de los Contenidos"
 
@@ -3005,28 +2985,28 @@ msgstr "Política de permisos"
 msgid "HTTP Strict Transport Security"
 msgstr "Seguridad de Transporte Estricta HTTP"
 
-#: settings/config/menu.php:88 settings/config/menu.php:90
+#: settings/config/menu.php:90 settings/config/menu.php:93
 msgid "Mixed Content Scan"
 msgstr "Exploración de Contenidos Mixtos"
 
-#: settings/config/menu.php:264
+#: settings/config/menu.php:279
 msgid "XML-RPC"
 msgstr "XML-RPC"
 
-#: class-admin.php:3387 settings/config/menu.php:254
+#: class-admin.php:3406 settings/config/menu.php:268
 msgid "Advanced Hardening"
 msgstr "Protección Avanzada"
 
-#: settings/config/menu.php:233 settings/build/366.0d5cd85e5385919f12a4.js:1
+#: settings/config/menu.php:245 settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesHeader.js:15
 msgid "Hardening"
 msgstr "Protección"
 
-#: settings/config/menu.php:57
+#: settings/config/menu.php:59
 msgid "Debugging with Really Simple Security"
 msgstr "Depuración con Really Simple Security"
 
-#: settings/config/menu.php:52
+#: settings/config/menu.php:53
 msgid "The following information is attached when you send this form: license key, scan results, your domain, .htaccess file, debug log and a list of active plugins."
 msgstr "Al enviar este formulario se adjunta la siguiente información: clave de licencia, resultados de la exploración, tu dominio, archivo .htaccess, registro de depuración y una lista de plugins activos."
 
@@ -3068,8 +3048,7 @@ msgstr "Cambiada la ubicación de debug.log a:"
 
 #: security/notices.php:115 settings/config/fields/limit-login-attempts.php:153
 #: settings/config/fields/two-fa.php:184
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/LimitLoginAttempts/AddUserModal.js:60
 msgid "Username"
 msgstr "Nombre de usuario"
@@ -3097,20 +3076,20 @@ msgstr "Se ha activado una regla de firewall, pero el fichero wp-config.php no t
 #: core/app/Services/SettingsConfigService.php:56
 #: core/app/Services/SettingsConfigService.php:131
 #: security/firewall-manager.php:781 security/firewall-manager.php:787
-#: security/firewall-manager.php:803 settings/config/menu.php:529
-#: settings/config/menu.php:547 modal/build/index.dc39341c6b0a7592427c.js:1
+#: security/firewall-manager.php:803 settings/config/menu.php:553
+#: settings/config/menu.php:573 modal/build/index.dc39341c6b0a7592427c.js:1
 #: modal/src/components/DeactivationModal/DeactivationModal.js:76
-#: settings/build/366.0d5cd85e5385919f12a4.js:1
+#: settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:44
 #: settings/src/Dashboard/Progress/ProgressFooter.js:48
 msgid "Firewall"
 msgstr "Firewall"
 
-#: rlrsssl-really-simple-ssl.php:193
+#: rlrsssl-really-simple-ssl.php:190
 msgid "Visit the plugins overview or %srenew your license%s."
 msgstr "Visita la visión general de los plugins o %srenueva tu licencia%s."
 
-#: rlrsssl-really-simple-ssl.php:191
+#: rlrsssl-really-simple-ssl.php:188
 msgid "Update Really Simple SSL Pro: the plugin needs to be updated to the latest version to be compatible."
 msgstr "Actualiza Really Simple SSL Pro: es necesario actualizar el plugin a la última versión para que sea compatible."
 
@@ -3158,8 +3137,7 @@ msgstr "Contenido mixto en %s"
 #: placeholders/class-placeholder.php:379
 #: placeholders/class-placeholder.php:405
 #: placeholders/class-placeholder.php:430
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/MixedContentScan/MixedContentScan.js:90
 #: settings/src/Settings/RiskConfiguration/RiskData.js:115
 msgid "Details"
@@ -3169,19 +3147,17 @@ msgstr "Detalles"
 msgid "Mixed content in PHP file in %s"
 msgstr "Contenido mixto en el archivo PHP en %s"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:184
-#: settings/config/menu.php:755 settings/build/366.0d5cd85e5385919f12a4.js:1
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:185
+#: settings/config/menu.php:786 settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:74
 #: settings/src/Onboarding/OnboardingControls.js:192
 #: settings/src/Settings/License/License.js:49
 msgid "Activate"
 msgstr "Activar"
 
-#: settings/settings.php:552
+#: settings/settings.php:551
 msgid "Complianz - Consent Management as it should be"
 msgstr "Complianz - Gestión de consentimientos como debería ser"
 
@@ -3280,19 +3256,19 @@ msgstr "Activación SSL en curso"
 msgid "SSL is not enabled on your network"
 msgstr "SSL no está activado en tu red"
 
-#: class-admin.php:200
+#: class-admin.php:196
 msgid "Improve security - Upgrade"
 msgstr "Mejora la seguridad - Actualizar"
 
-#: class-admin.php:2358
+#: class-admin.php:2380
 msgid "See which recommended security headers are not present on your website"
 msgstr "Puedes ver qué cabeceras de seguridad recomendadas no están presentes en tu sitio web."
 
-#: class-admin.php:2107
+#: class-admin.php:2129
 msgid "To safely enable SSL on your server configuration, you should add the following line of code to your wp-config.php"
 msgstr "Para habilitar de forma segura el SSL en la configuración de tu servidor, debes añadir la siguiente línea de código a tu wp-config.php."
 
-#: class-admin.php:2045 settings/build/366.0d5cd85e5385919f12a4.js:1
+#: class-admin.php:2067 settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPlugins.js:21
 msgid "Upgrade"
 msgstr "Actualizar"
@@ -3413,11 +3389,11 @@ msgstr "Posibilidad de crear una carpeta de destino"
 msgid "Checking if plugin folder exists..."
 msgstr "Comprobando si la carpeta de plugins existe..."
 
-#: class-admin.php:2212
+#: class-admin.php:2234
 msgid "Check manually"
 msgstr "Comprobar manualmente"
 
-#: class-admin.php:2207
+#: class-admin.php:2229
 #: core/app/Features/Onboarding/OnboardingStepsGenerator.php:107
 msgid "Could not test certificate"
 msgstr "No se ha podido probar el certificado"
@@ -3438,7 +3414,7 @@ msgstr "Después de completar la instalación, puedes dejar que Really Simple Se
 msgid "We have not detected any known hosting limitations."
 msgstr "No hemos detectado ninguna limitación conocida del alojamiento."
 
-#: class-admin.php:2192
+#: class-admin.php:2214
 msgid "The wp-config.php file is not writable, and needs to be edited. Please set this file to writable"
 msgstr "El archivo «wp-config.php» no tiene permisos de escritura y tiene que ser editado. Por favor, establece los permisos de escritura para este archivo."
 
@@ -3450,12 +3426,12 @@ msgstr "Tu sitio web no envía todos los encabezados de seguridad esenciales."
 #: class-site-health.php:125 class-site-health.php:156
 #: class-site-health.php:178 class-site-health.php:208
 #: class-site-health.php:238 class-site-health.php:269
-#: class-site-health.php:309 settings/settings.php:226
-#: settings/settings.php:227 settings/settings.php:259
+#: class-site-health.php:309 settings/settings.php:225
+#: settings/settings.php:226 settings/settings.php:258
 msgid "Security"
 msgstr "Seguridad"
 
-#: class-admin.php:2367
+#: class-admin.php:2389
 msgid "Recommended security headers enabled"
 msgstr "Cabeceras de seguridad recomendadas activadas."
 
@@ -3467,7 +3443,7 @@ msgstr "El grapado OCSP está configurado como activado por defecto. Puedes desa
 msgid "For more information, please read this %sarticle%s"
 msgstr "Para más información, por favor, lee este %sartículo%s"
 
-#: class-admin.php:2428
+#: class-admin.php:2450
 msgid "Black Friday sale! Get 40% Off Really Simple Security Pro"
 msgstr "¡Oferta de Black Friday! Obtén un 40% de descuento en Really Simple Security Pro."
 
@@ -3484,12 +3460,12 @@ msgid "Terms & Conditions are accepted."
 msgstr "Los términos y condiciones se han aceptado."
 
 #. translators: %s is replaced with the plugin name.
-#: class-admin.php:2414
+#: class-admin.php:2436
 msgid "As Really Simple Security handles all the functionality this plugin provides, we recommend to disable this plugin to prevent unexpected behavior"
 msgstr "Dado que Really Simple Security maneja toda la funcionalidad que proporciona este plugin, te recomendamos desactivarlo para prevenir comportamientos inesperados."
 
 #. translators: %s is replaced with the plugin name.
-#: class-admin.php:2414
+#: class-admin.php:2436
 msgid "We have detected the %s plugin on your website."
 msgstr "Hemos detectado en tu web el plugin %s."
 
@@ -3514,16 +3490,14 @@ msgid "Order ID mismatch, regenerate order."
 msgstr "El ID del pedido no coincide. Vuelve a generar el pedido."
 
 #: settings/config/fields/general.php:62
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/LetsEncrypt/Installation.js:95
 #: settings/src/LetsEncrypt/Installation.js:100
 #: settings/src/LetsEncrypt/Installation.js:104
 msgid "Download"
 msgstr "Descargar"
 
-#: settings/config/menu.php:213 settings/build/995.7c608e363fddf57926d6.js:1
-#: settings/build/995.1951bdba4c61ca45e7ca.js:1
+#: settings/config/menu.php:224 settings/build/995.82c3f403aea1b532ac82.js:1
 #: settings/src/Settings/Settings.js:164
 msgid "Notifications"
 msgstr "Notificaciones"
@@ -3568,11 +3542,11 @@ msgstr "La versión no-www de su sitio no apunta a este sitio web. Esto es recom
 msgid "Searching for link to SSL installation page on your server..."
 msgstr "Buscando el enlace a la página de instalación de SSL en su servidor..."
 
-#: lets-encrypt/config/fields.php:29 settings/config/menu.php:750
+#: lets-encrypt/config/fields.php:29 settings/config/menu.php:781
 msgid "Installation"
 msgstr "Instalación"
 
-#: lets-encrypt/config/fields.php:25 settings/config/menu.php:745
+#: lets-encrypt/config/fields.php:25 settings/config/menu.php:776
 msgid "Generation"
 msgstr "Generación"
 
@@ -3604,27 +3578,27 @@ msgstr "Comprobando el directorio de claves..."
 msgid "Checking challenge directory..."
 msgstr "Comprobando el directorio de verificación..."
 
-#: lets-encrypt/config/fields.php:17 settings/config/menu.php:735
+#: lets-encrypt/config/fields.php:17 settings/config/menu.php:766
 msgid "Directories"
 msgstr "Directorios"
 
-#: settings/config/menu.php:730
+#: settings/config/menu.php:761
 msgid "Below you will find the instructions for different hosting environments and configurations. If you start the process with the necessary instructions and credentials the next steps will be done in no time."
 msgstr "A continuación, encontrarás las instrucciones para diferentes entornos de alojamiento y configuraciones. Si inicias el proceso con las instrucciones y credenciales necesarias, los siguientes pasos se realizarán en poco tiempo."
 
-#: settings/config/menu.php:729
+#: settings/config/menu.php:760
 msgid "Hosting"
 msgstr "Alojamiento"
 
-#: settings/config/menu.php:718
+#: settings/config/menu.php:749
 msgid "Letʼs Encrypt is a free, automated and open certificate authority brought to you by the non-profit Internet Security Research Group (ISRG)."
 msgstr "Letʼs Encrypt es una autoridad de certificación gratuita, automatizada y abierta, creada por el Grupo de Investigación sobre Seguridad en Internet (ISRG), una organización sin ánimo de lucro."
 
-#: settings/config/menu.php:710
+#: settings/config/menu.php:741
 msgid " Please note that you can always save and finish the wizard later, use our %sdocumentation%s for additional information or log a %ssupport ticket%s if you need our assistance."
 msgstr "Por favor, tenga en cuenta que siempre puede guardar y finalizar el asistente más tarde, utilice nuestra %sdocumentación%s para obtener información adicional o registre un %sticket de soporte%s si necesita nuestra ayuda. "
 
-#: settings/config/menu.php:708
+#: settings/config/menu.php:739
 msgid "We have tried to make our Wizard as simple and fast as possible. Although these questions are all necessary, if there’s any way you think we can improve the plugin, please let us %sknow%s!"
 msgstr "Hemos tratado de hacer nuestro asistente tan sencillo y rápido como nos ha sido posible. Aunque todas estas preguntas son necesarias, si hay alguna forma en la que crees que podemos mejorar el plugin, por favor, ¡%sháznoslo saber%s!"
 
@@ -3729,13 +3703,12 @@ msgid "This will include both the www. and non-www. version of your domain."
 msgstr "Esto incluirá tanto la versión www. como la no-www. de su dominio."
 
 #: lets-encrypt/config/fields.php:134 lets-encrypt/config/notices.php:52
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/LetsEncrypt/DnsVerification.js:62
 msgid "Domain"
 msgstr "Dominio"
 
-#: settings/settings.php:560
+#: settings/settings.php:559
 msgid "Terms and Conditions"
 msgstr "Términos y Condiciones"
 
@@ -3915,7 +3888,7 @@ msgstr "Una vez al día"
 msgid "Once every week"
 msgstr "Una vez por semana"
 
-#: lets-encrypt/class-letsencrypt-handler.php:2097
+#: lets-encrypt/class-letsencrypt-handler.php:2102
 #: lets-encrypt/integrations/cloudways/functions.php:22
 #: lets-encrypt/integrations/cpanel/functions.php:17
 #: lets-encrypt/integrations/cpanel/functions.php:35
@@ -3924,59 +3897,59 @@ msgstr "Una vez por semana"
 msgid "The system is not ready for the installation yet. Please run the wizard again."
 msgstr "El sistema aún no está listo para la instalación. Por favor, ejecute el asistente de nuevo."
 
-#: lets-encrypt/class-letsencrypt-handler.php:2092
+#: lets-encrypt/class-letsencrypt-handler.php:2097
 msgid "Installation failed."
 msgstr "La instalación ha fallado."
 
-#: lets-encrypt/class-letsencrypt-handler.php:2087
+#: lets-encrypt/class-letsencrypt-handler.php:2092
 msgid "Not recognized server."
 msgstr "Servidor no reconocido."
 
-#: lets-encrypt/class-letsencrypt-handler.php:2057
+#: lets-encrypt/class-letsencrypt-handler.php:2062
 msgid "The certificate installation was rate limited. Please try again later."
 msgstr "La instalación del certificado estaba limitada por la tasa. Por favor, inténtelo de nuevo más tarde."
 
 #: lets-encrypt/class-letsencrypt-handler.php:1387
 #: lets-encrypt/class-letsencrypt-handler.php:1391
-#: lets-encrypt/class-letsencrypt-handler.php:1978
+#: lets-encrypt/class-letsencrypt-handler.php:1983
 msgid "Error code %s"
 msgstr "Código de error %s "
 
-#: lets-encrypt/class-letsencrypt-handler.php:1961
+#: lets-encrypt/class-letsencrypt-handler.php:1966
 msgid "Please create a folder 'rsssl' in the uploads directory, with 644 permissions."
 msgstr "Por favor, cree una carpeta 'rsssl' en el directorio uploads, con permisos 644."
 
-#: lets-encrypt/class-letsencrypt-handler.php:1960
+#: lets-encrypt/class-letsencrypt-handler.php:1965
 msgid "Could not create test folder and file."
 msgstr "No se pudo crear la carpeta y el archivo de prueba. "
 
-#: lets-encrypt/class-letsencrypt-handler.php:1931
+#: lets-encrypt/class-letsencrypt-handler.php:1936
 msgid "If this is not the case, don't add this alias to your certificate."
 msgstr "Si no es así, no añadas este alias a tu certificado."
 
-#: lets-encrypt/class-letsencrypt-handler.php:1931
+#: lets-encrypt/class-letsencrypt-handler.php:1936
 msgid "Could not verify alias domain."
 msgstr "No se pudo verificar el alias del dominio. "
 
-#: lets-encrypt/class-letsencrypt-handler.php:1929
+#: lets-encrypt/class-letsencrypt-handler.php:1934
 msgid "Please check if the www version of your site also points to this website."
 msgstr "Por favor, compruebe si la versión www de su sitio también apunta a este sitio web."
 
-#: lets-encrypt/class-letsencrypt-handler.php:1927
+#: lets-encrypt/class-letsencrypt-handler.php:1932
 msgid "Please check if the non www version of your site also points to this website."
 msgstr "Por favor, compruebe si la versión no www de su sitio también apunta a este sitio web."
 
-#: lets-encrypt/class-letsencrypt-handler.php:1908
+#: lets-encrypt/class-letsencrypt-handler.php:1913
 msgid "Alias domain check is not relevant for a subdomain"
 msgstr "La verificación del dominio del alias no es relevante para un subdominio "
 
-#: lets-encrypt/class-letsencrypt-handler.php:1878
+#: lets-encrypt/class-letsencrypt-handler.php:1883
 msgid "No subdomain setup detected."
 msgstr "No se ha detectado ninguna configuración de subdominio."
 
 #: lets-encrypt/class-letsencrypt-handler.php:1398
-#: lets-encrypt/class-letsencrypt-handler.php:1938
-#: lets-encrypt/class-letsencrypt-handler.php:1989
+#: lets-encrypt/class-letsencrypt-handler.php:1943
+#: lets-encrypt/class-letsencrypt-handler.php:1994
 msgid "Successfully verified alias domain."
 msgstr "Se ha verificado con éxito el dominio del alias."
 
@@ -3989,7 +3962,7 @@ msgid "Could not reach challenge directory over %s."
 msgstr "No se pudo acceder al directorio challenge (de verificaciones) en %s. "
 
 #: lets-encrypt/class-letsencrypt-handler.php:1363
-#: lets-encrypt/class-letsencrypt-handler.php:1915
+#: lets-encrypt/class-letsencrypt-handler.php:1920
 msgid "no response"
 msgstr "no hay respuesta"
 
@@ -4174,7 +4147,7 @@ msgstr "Continuar para renovar"
 msgid "Your certificate will expire on %s."
 msgstr "Su certificado expirará el %s."
 
-#: class-admin.php:2096 lets-encrypt/class-letsencrypt-handler.php:327
+#: class-admin.php:2118 lets-encrypt/class-letsencrypt-handler.php:327
 msgid "(unknown)"
 msgstr "(desconocido)"
 
@@ -4194,44 +4167,42 @@ msgstr "No es posible instalar Let's Encrypt en una configuración de subcarpeta
 msgid "It is not possible to install Let's Encrypt on a subsite. Please go to the main site of your website."
 msgstr "No es posible instalar Let's Encrypt en un subsitio. Por favor, vaya al sitio principal de su sitio web."
 
-#: class-admin.php:2227 settings/build/366.0d5cd85e5385919f12a4.js:1
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: class-admin.php:2249 settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/TaskElement.js:66
 msgid "Re-check"
 msgstr "Vuelva a revisar"
 
 #. translators: %1$ and %2$s are replaced with the opening and closing tag with
 #. link.
-#: class-admin.php:2222
+#: class-admin.php:2244
 msgid "Depending on your hosting provider, %1$smanual installation%2$s may be required"
 msgstr "Dependiendo de tu empresa de alojamiento, es posible que sea necesaria la %1$sinstalación manual%2$s."
 
 #. translators: %s is replaced with date.
-#: class-admin.php:2220
+#: class-admin.php:2242
 msgid "If your hosting provider auto-renews your certificate, no action is required. Alternatively, you have the option to generate an SSL certificate with Really Simple Security."
 msgstr "Si tu proveedor de alojamiento renueva automáticamente tu certificado, no se requiere ninguna acción. Alternativamente, tienes la opción de generar un certificado SSL con Really Simple Security."
 
 #. translators: %s is replaced with date.
-#: class-admin.php:2220
+#: class-admin.php:2242
 msgid "SSL certificate will expire on %s."
 msgstr "El certificado SSL expirará en %s."
 
-#: class-admin.php:2217
+#: class-admin.php:2239
 msgid "Your SSL certificate will expire soon"
 msgstr "Su certificado SSL expirará pronto."
 
-#: class-admin.php:2197
+#: class-admin.php:2219
 msgid "No SSL detected. Use the retry button to check again"
 msgstr "No se ha detectado SSL. Utilice el botón de reintento para volver a comprobarlo."
 
-#: class-admin.php:2201 class-admin.php:2211 class-admin.php:2226
+#: class-admin.php:2223 class-admin.php:2233 class-admin.php:2248
 msgid "Install SSL certificate"
 msgstr "Instalar el certificado SSL"
 
-#: class-admin.php:2202
+#: class-admin.php:2224
 msgid "Retry"
 msgstr "Reintentar"
 
@@ -4239,7 +4210,7 @@ msgstr "Reintentar"
 msgid "An SSL certificate has been detected"
 msgstr "Se ha detectado un certificado SSL"
 
-#: class-admin.php:2127
+#: class-admin.php:2149
 msgid "Set your wp-config.php to writable and reload this page"
 msgstr "O configura tu archivo «wp-config.php» para que tenga permisos de escritura y recarga esta página."
 
@@ -4263,7 +4234,7 @@ msgstr "Prueba de cabeceras de seguridad"
 msgid "SSL Status Test"
 msgstr "Prueba del estado de SSL"
 
-#: class-admin.php:2196 class-site-health.php:338
+#: class-admin.php:2218 class-site-health.php:338
 msgid "No SSL detected"
 msgstr "No se ha detectado SSL"
 
@@ -4291,72 +4262,71 @@ msgstr "Really Simple Security detectó un certificado SSL, pero no se ha config
 msgid "SSL is not enabled."
 msgstr "SSL no está activado."
 
-#: class-admin.php:2044
+#: class-admin.php:2066
 msgid "Open"
 msgstr "Abrir"
 
-#: class-admin.php:2043 settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: class-admin.php:2065 settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/MixedContentScan/MixedContentScan.js:58
 msgid "Warning"
 msgstr "Advertencia"
 
-#: class-admin.php:2042
+#: class-admin.php:2064
 msgid "Completed"
 msgstr "Completado"
 
-#: upgrade/upgrade-to-pro.php:149 settings/build/366.0d5cd85e5385919f12a4.js:1
+#: upgrade/upgrade-to-pro.php:149 settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPlugins.js:24
 msgid "Installed"
 msgstr "Instalado"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:200
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:222
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:201
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:223
 #: upgrade/upgrade-to-pro.php:125 upgrade/upgrade-to-pro.php:138
-#: settings/build/366.0d5cd85e5385919f12a4.js:1
+#: settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/OtherPlugins/OtherPluginsData.js:73
 msgid "Install"
 msgstr "Instalar"
 
-#: class-admin.php:2347
+#: class-admin.php:2369
 msgid "Your site uses Divi. This can require some additional steps before getting the secure lock"
 msgstr "Tu sitio usa Divi. Esto puede requerir algunos pasos adicionales antes de conseguir el candado de seguridad."
 
-#: class-admin.php:2333
+#: class-admin.php:2355
 msgid "Your site uses Elementor. This can require some additional steps before getting the secure lock"
 msgstr "Tu sitio usa Elementor. Esto puede requerir algunos pasos adicionales antes de conseguir el candado de seguridad."
 
-#: class-admin.php:2318
+#: class-admin.php:2340
 msgid "The .htaccess redirect rules selected by this plugin failed in the test. Set manually or dismiss to leave on PHP redirect"
 msgstr "Las reglas de redirección .htaccess seleccionadas por este plugin fallaron en la prueba. Configura manualmente o descarta para dejar en redirección de PHP."
 
-#: class-admin.php:2304
+#: class-admin.php:2326
 msgid "WordPress 301 redirect enabled. We recommend to enable a 301 .htaccess redirect"
 msgstr "Redirección 301 de WordPress activada. Recomendamos activar una redirección 301 en el archivo «.htaccess»."
 
-#: class-admin.php:2258
+#: class-admin.php:2280
 msgid "Mixed content fixer not enabled. Enable the option to fix mixed content on your site"
 msgstr "El corrector de contenido mixto no está activado. Activa la opción para corregir el contenido mixto en tu sitio."
 
-#: class-admin.php:2247
+#: class-admin.php:2269
 msgid "The mixed content fixer is active, but was not detected on the frontpage"
 msgstr "El corrector de contenido mixto está activo, pero no se ha detectado en la portada."
 
-#: class-admin.php:2240
+#: class-admin.php:2262
 msgid "Really Simple Security has received no response from the webpage"
 msgstr "Really Simple Security no ha recibido respuesta de la página web."
 
-#: class-admin.php:2082
+#: class-admin.php:2104
 msgid "No recommended redirect rules detected"
 msgstr "No se ha detectado ninguna regla de redirección recomendada."
 
 #: settings/config/menu.php:23 settings/config/menu.php:29
-#: settings/config/menu.php:386
+#: settings/config/menu.php:405
 msgid "General"
 msgstr "General"
 
-#: class-admin.php:195 settings/build/index.70db3a26ef2fc393d331.js:1
-#: settings/build/index.cf3ff170a3641a46ea55.js:1 settings/src/Header.js:45
+#: class-admin.php:191 settings/build/index.9a449e566ed96894cc10.js:1
+#: settings/src/Header.js:45
 msgid "Support"
 msgstr "Soporte"
 
@@ -4364,11 +4334,9 @@ msgstr "Soporte"
 msgid "SSL is enabled networkwide"
 msgstr "SSL está activado en toda la red."
 
-#: class-site-health.php:334 settings/build/366.0d5cd85e5385919f12a4.js:1
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: class-site-health.php:334 settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/Progress/ProgressFooter.js:24
 #: settings/src/Onboarding/OnboardingControls.js:168
 msgid "Activate SSL"
@@ -4378,7 +4346,7 @@ msgstr "Activar SSL"
 msgid "SSL is not yet enabled on this site."
 msgstr "SSL aún no está activada en este sitio."
 
-#: settings/config/menu.php:82
+#: settings/config/menu.php:84
 msgid "Mixed content"
 msgstr "Contenido mixto"
 
@@ -4386,9 +4354,8 @@ msgstr "Contenido mixto"
 #: class-site-health.php:163 class-site-health.php:249
 #: class-site-health.php:291
 #: settings/config/fields/vulnerability-detection.php:238
-#: settings/build/366.0d5cd85e5385919f12a4.js:1
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Dashboard/SslLabs/SslLabs.js:320
 #: settings/src/LetsEncrypt/DnsVerification.js:57
 msgid "Read more"
@@ -4396,20 +4363,20 @@ msgstr "Leer más"
 
 #. translators: %1$ and %2$ are replaced with opening and closing a tag
 #. containing hyperlink
-#: class-admin.php:1857
+#: class-admin.php:1879
 msgid "Hi, Really Simple Security has kept your site secure for some time now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
 msgstr "Hola, ¡Really Simple Security ha mantenido tu sitio seguro durante algún tiempo, ¡impresionante! Si tienes un momento, por favor considera dejar una reseña en WordPress.org para ayudar a correr la voz. ¡Te lo agradeceríamos mucho! Si tienes alguna pregunta o comentario, déjanos un %1$smensaje%2$s."
 
-#: class-admin.php:1889
+#: class-admin.php:1911
 msgid "Don't show again"
 msgstr "No volver a mostrar"
 
 #. translators: %s is replaced with the error description.
-#: class-admin.php:2265
+#: class-admin.php:2287
 msgid "The mixed content fixer could not be detected due to a cURL error: %s. cURL errors are often caused by an outdated version of PHP or cURL and don't affect the front-end of your site. Contact your hosting provider for a fix"
 msgstr "El corrector de contenido mixto no ha podido ser detectado debido a un error de cURL: %s. Los errores de cURL a menudo son causados por una versión obsoleta de PHP o de cURL y no afectan a la portada de tu sitio. Contacta con tu proveedor de alojamiento para corregirlo."
 
-#: class-admin.php:2252
+#: class-admin.php:2274
 msgid "Error occurred when retrieving the webpage"
 msgstr "Ha ocurrido un error al recuperar la web."
 
@@ -4429,17 +4396,17 @@ msgstr "Has configurado una redirección 301 a SSL. Esto es importante para el S
 msgid "301 SSL redirect enabled"
 msgstr "Redirección SSL 301 activada"
 
-#: class-admin.php:706
+#: class-admin.php:728
 msgid "Dismiss"
 msgstr "Descartar"
 
-#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:162
-#: settings/build/366.0d5cd85e5385919f12a4.js:1
+#: core/app/Features/Onboarding/OnboardingStepsGenerator.php:163
+#: settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:116
 msgid "Enable"
 msgstr "Activar"
 
-#: class-admin.php:2142
+#: class-admin.php:2164
 msgid "The 'force-deactivate.php' file has to be renamed to .txt. Otherwise your ssl can be deactivated by anyone on the internet"
 msgstr "El archivo «force-deactivate.php» tiene que ser renombrado a «.txt». De lo contrario, tu SSL puede ser desactivado por cualquiera en Internet."
 
@@ -4447,17 +4414,17 @@ msgstr "El archivo «force-deactivate.php» tiene que ser renombrado a «.txt».
 msgid "Once every month"
 msgstr "Una vez al mes"
 
-#: class-admin.php:1884
+#: class-admin.php:1906
 msgid "Maybe later"
 msgstr "Quizá más tarde"
 
-#: class-admin.php:1880
+#: class-admin.php:1902
 msgid "Leave a review"
 msgstr "Dejar una valoración"
 
 #. translators: %1$ and %2$ are replaced with opening and closing a tag
 #. containing hyperlink
-#: class-admin.php:1864
+#: class-admin.php:1886
 msgid "Hi, Really Simple Security has kept your site secure for a month now, awesome! If you have a moment, please consider leaving a review on WordPress.org to spread the word. We greatly appreciate it! If you have any questions or feedback, leave us a %1$smessage%2$s."
 msgstr "Hola, ¡Really Simple Security ha mantenido tu sitio seguro durante un mes, increíble! Si tienes un momento, considera dejar una reseña en WordPress.org para que corra la voz. ¡Te lo agradeceríamos mucho! Si tienes alguna pregunta o comentario, déjanos un %1$smensaje%2$s."
 
@@ -4475,10 +4442,8 @@ msgstr "Estás ejecutando una instalación multisitio con subdominios, pero tu s
 
 #: upgrade/upgrade-to-pro.php:331 modal/build/433.db1479f1e30c6b53cbd8.js:1
 #: modal/src/components/Modal/RssslModal.js:68
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
 #: settings/src/Settings/firewall/UserAgentModal.js:151
 #: settings/src/Settings/GeoBlockList/TrustIpAddressModal.js:140
 #: settings/src/Settings/LearningMode/ManualCspAdditionModal.js:190
@@ -4487,25 +4452,22 @@ msgstr "Estás ejecutando una instalación multisitio con subdominios, pero tu s
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: class-admin.php:710 settings/build/366.0d5cd85e5385919f12a4.js:1
-#: settings/build/536.1883f1d5e15072db61a7.js:1
-#: settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
-#: settings/build/737.1b7de7763b0381e2e3d2.js:1
-#: settings/build/995.7c608e363fddf57926d6.js:1
-#: settings/build/995.1951bdba4c61ca45e7ca.js:1
+#: class-admin.php:732 settings/build/366.13d867ee8b64179710f0.js:1
+#: settings/build/635.54029c7b67be6d37b6a9.js:1
+#: settings/build/737.c517dce326e430b86bea.js:1
+#: settings/build/995.82c3f403aea1b532ac82.js:1
 #: settings/src/Dashboard/TaskElement.js:65 settings/src/Settings/Help.js:24
 msgid "More info"
 msgstr "Más información"
 
 #. translators: %s is replaced with the hyperlink
-#: class-admin.php:245
+#: class-admin.php:267
 msgid "Really Simple Security and Really Simple Security add-ons do not process any personal identifiable information, so the GDPR does not apply to these plugins or usage of these plugins on your website. You can find our privacy policy <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">here</a>."
 msgstr "Really Simple Security y las extensiones de Really Simple Security no procesan ninguna información personal identificable, por lo que el GDPR no se aplica a estos plugins ni al uso de estos plugins en tu sitio web. Puedes encontrar nuestra política de privacidad <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">aquí</a>."
 
 #: core/app/Features/Vulnerability/Services/VulnerabilityEmailService.php:86
 #: mailer/class-mail.php:33 mailer/class-mail.php:37
-#: settings/build/366.0d5cd85e5385919f12a4.js:1
+#: settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:192
 msgid "Learn more"
 msgstr "Aprender más"
@@ -4518,15 +4480,15 @@ msgstr "Si esta opción se establece en true, el corrector de contenido mixto se
 msgid "Enable 301 .htaccess redirect"
 msgstr "Activar la redirección 301 de .htaccess"
 
-#: class-admin.php:2282
+#: class-admin.php:2304
 msgid "No 301 redirect is set. Enable the WordPress 301 redirect in the settings to get a 301 permanent redirect"
 msgstr "No se ha configurado ninguna redirección 301. Activa la redirección 301 de WordPress en los ajustes para conseguir una redirección 301 permanente."
 
-#: class-admin.php:2311
+#: class-admin.php:2333
 msgid "Enable a .htaccess redirect or PHP redirect in the settings to create a 301 redirect"
 msgstr "Activa una redirección .htaccess o una redirección PHP en la configuración para crear una redirección 301."
 
-#: class-admin.php:2278
+#: class-admin.php:2300
 msgid "301 redirect to https set"
 msgstr "Redirección 301 a https establecido."
 
@@ -4534,34 +4496,33 @@ msgstr "Redirección 301 a https establecido."
 msgid "View settings page"
 msgstr "Ver página de ajustes"
 
-#: settings/config/fields/general.php:211 settings/config/menu.php:51
+#: settings/config/fields/general.php:211 settings/config/menu.php:52
 msgid "Premium Support"
 msgstr "Soporte premium"
 
 #: lets-encrypt/functions.php:376 lets-encrypt/functions.php:377
-#: settings/build/995.7c608e363fddf57926d6.js:1
-#: settings/build/995.1951bdba4c61ca45e7ca.js:1
+#: settings/build/995.82c3f403aea1b532ac82.js:1
 #: settings/src/Settings/SettingsGroup.js:100
 msgid "Instructions"
 msgstr "Instrucciones"
 
-#: class-admin.php:2175
+#: class-admin.php:2197
 msgid "SSL is not enabled yet"
 msgstr "SSL aún no está activado"
 
-#: class-admin.php:2171
+#: class-admin.php:2193
 msgid "SSL is enabled on your site"
 msgstr "SSL está activo en tu sitio."
 
-#: class-admin.php:2105
+#: class-admin.php:2127
 msgid "Your wp-config.php has to be edited, but is not writable."
 msgstr "Tu archivo «wp-config.php» tiene que ser editado, pero no tiene permisos de escritura."
 
-#: class-admin.php:2106
+#: class-admin.php:2128
 msgid "Set your wp-config.php to writable and reload this page."
 msgstr "Pon tu wp-config.php con permisos de escritura y vuelve a cargar esta página."
 
-#: class-admin.php:2127
+#: class-admin.php:2149
 msgid "A definition of a site url or home url was detected in your wp-config.php, but the file is not writable."
 msgstr "Se ha detectado una definición de la url del sitio o de la url de inicio de la web en tu wp-config.php, pero el archivo no tiene permisos de escritura."
 
@@ -4574,14 +4535,14 @@ msgstr "https://really-simple-ssl.com"
 msgid "Stop editing the .htaccess file"
 msgstr "Detener la edición del archivo «.htaccess»"
 
-#: class-admin.php:188 class-admin.php:190 settings/config/menu.php:17
-#: settings/config/menu.php:394 settings/build/366.0d5cd85e5385919f12a4.js:1
+#: class-admin.php:184 class-admin.php:186 settings/config/menu.php:17
+#: settings/config/menu.php:414 settings/build/366.13d867ee8b64179710f0.js:1
 #: settings/src/Dashboard/Vulnerabilities/Vulnerabilities.js:237
 #: settings/src/Dashboard/Vulnerabilities/VulnerabilitiesFooter.js:24
 msgid "Settings"
 msgstr "Ajustes"
 
-#: settings/config/menu.php:208
+#: settings/config/menu.php:219
 msgid "Configuration"
 msgstr "Configuración"
 
@@ -4601,8 +4562,7 @@ msgstr "Al no estar configurada la variable `$_SERVER[\"HTTPS\"]`, tu web puede 
 msgid "You run a Multisite installation with subfolders, which prevents this plugin from fixing your missing server variable in the wp-config.php"
 msgstr "Estás ejecutando una instalación multisitio con subcarpetas, lo que impide que este plugin corrija las variables que faltan en tu servidor en el archivo «wp-config.php»."
 
-#: class-admin.php:2143 settings/build/635.7636d9063ab2094156f3.js:1
-#: settings/build/635.b035afd7cc3020bda9bb.js:1
+#: class-admin.php:2165 settings/build/635.54029c7b67be6d37b6a9.js:1
 #: settings/src/Onboarding/Items/ListItem.js:46
 msgid "Check again"
 msgstr "Comprobar de nuevo"

@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-10-28 15:27:48+0000\n"
+"PO-Revision-Date: 2026-11-16 13:38:36+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -22296,7 +22296,7 @@ msgstr "Trackback samenvatting: %s"
 #. translators: Comment moderation. %s: Comment action URL.
 #: wp-includes/pluggable.php:1961 wp-includes/pluggable.php:2142
 msgid "Spam it: %s"
-msgstr "%s als spam markeren"
+msgstr "Als spam markeren: %s"
 
 #. translators: Comment moderation. %s: Comment action URL.
 #: wp-includes/pluggable.php:1958 wp-includes/pluggable.php:2138

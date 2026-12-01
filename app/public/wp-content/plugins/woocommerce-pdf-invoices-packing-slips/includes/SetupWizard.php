@@ -9,23 +9,27 @@ if ( ! class_exists( '\\WPO\\IPS\\SetupWizard' ) ) :
 
 class SetupWizard {
 
-	/** @var string Current Step */
-	private $step   = '';
+	private string $step              = '';
+	private array $steps              = array();
+	protected static ?self $_instance = null;
 
-	/** @var array Steps for the setup wizard */
-	private $steps  = array();
-
-	protected static $_instance = null;
-
-	public static function instance() {
+	/**
+	 * Singleton instance accessor.
+	 *
+	 * @return self
+	 */
+	public static function instance(): self {
 		if ( is_null( self::$_instance ) ) {
 			self::$_instance = new self();
 		}
 		return self::$_instance;
 	}
 
+	/**
+	 * Constructor.
+	 */
 	public function __construct() {
-		if ( WPO_WCPDF()->settings->user_can_manage_settings() ) {
+		if ( WPO_WCPDF()->get_instance( 'settings' )->user_can_manage_settings() ) {
 			add_action( 'admin_menu', array( $this, 'admin_menus' ) );
 			remove_all_actions( 'admin_init' ); // prevents other plugins from adding their own actions
 			add_action( 'admin_init', array( $this, 'setup_wizard' ) );
@@ -34,8 +38,10 @@ class SetupWizard {
 
 	/**
 	 * Add admin menus/screens.
+	 * 
+	 * @return void
 	 */
-	public function admin_menus() {
+	public function admin_menus(): void {
 		add_dashboard_page( '', '', 'manage_options', 'wpo-wcpdf-setup', '' );
 	}
 
@@ -56,32 +62,32 @@ class SetupWizard {
 
 		$this->steps = array(
 			'shop-name' => array(
-				'name'	=> __( 'Shop Name', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/shop-name.php',
+				'name' => __( 'Shop Name', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/shop-name.php',
 			),
 			'logo' => array(
-				'name'	=> __( 'Your logo', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/logo.php',
+				'name' => __( 'Your logo', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/logo.php',
 			),
 			'attach-to' => array(
-				'name'	=> __( 'Attachments', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/attach-to.php',
+				'name' => __( 'Attachments', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/attach-to.php',
 			),
 			'display-options' => array(
-				'name'	=> __( 'Display options', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/display-options.php',
+				'name' => __( 'Display options', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/display-options.php',
 			),
 			'paper-format' => array(
-				'name'	=> __( 'Paper format', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/paper-format.php',
+				'name' => __( 'Paper format', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/paper-format.php',
 			),
 			'show-action-buttons' => array(
-				'name'	=> __( 'Action buttons', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/show-action-buttons.php',
+				'name' => __( 'Action buttons', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/show-action-buttons.php',
 			),
 			'good-to-go' => array(
-				'name'	=> __( 'Ready!', 'woocommerce-pdf-invoices-packing-slips' ),
-				'view'	=> WPO_WCPDF()->plugin_path() . '/views/setup-wizard/good-to-go.php',
+				'name' => __( 'Ready!', 'woocommerce-pdf-invoices-packing-slips' ),
+				'view' => WPO_WCPDF()->plugin_path() . '/views/setup-wizard/good-to-go.php',
 			),
 		);
 		$this->step = isset( $request['step'] ) ? sanitize_text_field( $request['step'] ) : current( array_keys( $this->steps ) );
@@ -205,8 +211,10 @@ class SetupWizard {
 
 	/**
 	 * Setup Wizard Header.
+	 * 
+	 * @return void
 	 */
-	public function setup_wizard_header() {
+	public function setup_wizard_header(): void {
 		?>
 		<!DOCTYPE html>
 		<html <?php language_attributes(); ?> class="wpo-wizard">
@@ -229,8 +237,10 @@ class SetupWizard {
 
 	/**
 	 * Output the steps.
+	 * 
+	 * @return void
 	 */
-	public function setup_wizard_steps() {
+	public function setup_wizard_steps(): void {
 		$output_steps = $this->steps;
 		// array_shift( $output_steps );
 		?>
@@ -252,17 +262,22 @@ class SetupWizard {
 
 	/**
 	 * Output the content for the current step.
+	 * 
+	 * @return void
 	 */
-	public function setup_wizard_content() {
+	public function setup_wizard_content(): void {
 		echo '<div class="wpo-setup-content">';
+		settings_errors( 'wpo_wcpdf_template_path' );
 		include( $this->steps[ $this->step ]['view'] );
 		echo '</div>';
 	}
 
 	/**
 	 * Setup Wizard Footer.
+	 * 
+	 * @return void
 	 */
-	public function setup_wizard_footer() {
+	public function setup_wizard_footer(): void {
 		?>
 						<input type="hidden" name="wpo_wcpdf_step" value="<?php echo esc_attr( $this->step ); ?>">
 						<div class="wpo-setup-buttons">
@@ -286,7 +301,13 @@ class SetupWizard {
 		<?php
 	}
 
-	public function get_step_link( $step ) {
+	/**
+	 * Get the link for a specific step.
+	 *
+	 * @param string $step Step key to get the link for.
+	 * @return string URL for the specified step.
+	 */
+	public function get_step_link( string $step ): string {
 		$step_keys = array_keys( $this->steps );
 		if ( end( $step_keys ) === $this->step && empty( $step ) ) {
 			return admin_url('admin.php?page=wpo_wcpdf_options_page&tab=general');
@@ -294,32 +315,60 @@ class SetupWizard {
 		return esc_url_raw( add_query_arg( 'step', $step ) );
 	}
 
-
-	public function get_step( $delta ) {
-		$step_keys = array_keys( $this->steps );
+	/**
+	 * Get the next or previous step key.
+	 *
+	 * @param int $delta Direction to move in the steps array (1 for next, -1 for previous).
+	 * @return string|false The key of the next/previous step, or false if there is no such step.
+	 */
+	public function get_step( int $delta ): string|false {
+		$step_keys        = array_keys( $this->steps );
 		$current_step_pos = array_search( $this->step, $step_keys );
-		$new_step_pos = $current_step_pos + $delta;
-		if ( isset( $step_keys[$new_step_pos] ) ) {
-			return $step_keys[$new_step_pos];
+		$new_step_pos     = $current_step_pos + $delta;
+		
+		if ( isset( $step_keys[ $new_step_pos ] ) ) {
+			return $step_keys[ $new_step_pos ];
 		} else {
 			return false;
 		}
 	}
 
-	public function save_step() {
-		$request = stripslashes_deep( $_POST ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	/**
+	 * Save the current step's data.
+	 * 
+	 * @return void
+	 */
+	public function save_step(): void {
+		$settings_instance = WPO_WCPDF()->get_instance( 'settings' );
+		if ( ! $settings_instance->user_can_manage_settings() ) {
+			wp_die( esc_html__( 'You do not have sufficient permissions to access this page.', 'woocommerce-pdf-invoices-packing-slips' ), '', array( 'response' => 403 ) );
+		}
+
+		check_admin_referer( 'wpo-wcpdf-setup' );
+		$request        = stripslashes_deep( $_POST );
+		$template_error = null;
 
 		if ( isset( $this->steps[ $this->step ]['handler'] ) ) {
-			check_admin_referer( 'wpo-wcpdf-setup' );
 			// for doing more than just saving an option value
 			call_user_func( $this->steps[ $this->step ]['handler'] );
 		} else {
 			if ( ! empty( $request['wcpdf_settings'] ) && is_array( $request['wcpdf_settings'] ) ) {
-				check_admin_referer( 'wpo-wcpdf-setup' );
+				// only the plugin options rendered by the wizard can be saved
+				$allowed_options = array( 'wpo_wcpdf_settings_general', 'wpo_wcpdf_documents_settings_invoice' );
 
 				foreach ( $request['wcpdf_settings'] as $option => $settings ) {
+					if ( ! in_array( $option, $allowed_options, true ) || ! is_array( $settings ) ) {
+						continue;
+					}
+
 					// sanitize posted settings
 					foreach ( $settings as $key => $value ) {
+						if ( 'wpo_wcpdf_settings_general' === $option && 'template_path' === $key ) {
+							$settings[ $key ] = $settings_instance->validate_template_path( $value );
+							$template_error   = $settings_instance->get_template_validation_error();
+							continue;
+						}
+
 						if ( 'attach_to_email_ids' === $key ) {
 							$value = array_fill_keys( $value, '1' );
 						}
@@ -347,11 +396,10 @@ class SetupWizard {
 					}
 
 					$new_settings = $settings + $current_settings;
-					
 					update_option( $option, $new_settings );
 				}
 			} elseif ( ! empty( $request['wpo_wcpdf_step'] ) && 'show-action-buttons' === $request['wpo_wcpdf_step'] ) {
-				$orders_column_hidden_key = WPO_WCPDF()->order_util->custom_orders_table_usage_is_enabled()
+				$orders_column_hidden_key = WPO_WCPDF()->get_instance( 'order_util' )->custom_orders_table_usage_is_enabled()
 					? 'managewoocommerce_page_wc-orderscolumnshidden'
 					: 'manageedit-shop_ordercolumnshidden';
 
@@ -373,6 +421,11 @@ class SetupWizard {
 					}
 				}
 			}
+		}
+
+		// Keep the current step visible so its validation warning can be displayed.
+		if ( null !== $template_error ) {
+			return;
 		}
 
 		wp_safe_redirect( $this->get_step_link( $this->get_step(1) ) );
