@@ -31,15 +31,23 @@ const MONPILATES_BANDEAU_CLE_MASQUAGE = 'mp-notice-dismissed';
  */
 function monpilates_bandeau_config(): array {
 	return array(
-		'id'     => 'fermeture-estivale-aout-2026',
-		// Affiché dès maintenant, pour prévenir avant la fermeture…
-		'debut'  => '2026-07-30 00:00:00',
-		// …et retiré automatiquement le jour de la reprise.
-		'fin'    => '2026-08-10 00:00:00',
-		'titre'  => 'Fermeture estivale du lundi 3 au samedi 8 août',
-		'detail' => 'Reprise des cours le lundi 10 août',
+		'id'       => 'noel-2026-cartes-cadeaux',
+		'debut'    => '2026-12-01 00:00:00',
+		// Aligné sur la fin du décor de Noël (mu-plugin monpilates-noel).
+		'fin'      => '2027-01-07 00:00:00',
+		'titre'    => 'Noël approche : offrez du Pilates face à la mer',
+		'detail'   => 'Carte cadeau reçue tout de suite par e-mail',
 		// Version courte pour les petits écrans : deux lignes maximum.
-		'court'  => 'Studio fermé du 3 au 8 août — reprise le lundi 10',
+		'court'    => 'Noël : offrez du Pilates face à la mer',
+		// Facultatif : bouton à droite du message (laisser vide pour un simple texte).
+		'lien'     => array(
+			'url'   => '/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/',
+			'texte' => 'Choisir une carte',
+			'court' => 'Offrir',
+		),
+		// Facultatif : habillage particulier, stylé par le mu-plugin concerné
+		// (ici monpilates-noel). Vide = bandeau bleu nuit standard.
+		'variante' => 'noel',
 	);
 }
 
@@ -128,6 +136,11 @@ html[data-mp-notice="on"] .sitewrapper{padding-top:var(--mp-notice-h)}
 .mp-notice__sep{opacity:.4;margin:0 7px}
 .mp-notice__detail{color:#a8c5cf}
 .mp-notice__court{display:none}
+.mp-notice__lien{display:inline-block;flex-shrink:0;margin-left:14px;padding:6px 14px;border-radius:50px;
+	background:#fff;color:#2c3e50;font-size:13px;font-weight:600;line-height:1.2;
+	text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.mp-notice__lien:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.mp-notice__lien:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .mp-notice__close{position:absolute;top:50%;right:8px;transform:translateY(-50%);
 	width:38px;height:38px;padding:0;border:0;border-radius:50%;
 	background:transparent;color:rgba(255,255,255,.72);
@@ -144,9 +157,10 @@ html[data-mp-notice="on"] .sitewrapper{padding-top:var(--mp-notice-h)}
 	.mp-notice__text{font-size:13px}
 	.mp-notice__long{display:none}
 	.mp-notice__court{display:block}
+	.mp-notice__lien{margin-left:10px;padding:6px 12px}
 }
 @media (prefers-reduced-motion:reduce){
-	.mp-notice__close{transition:none}
+	.mp-notice__close,.mp-notice__lien{transition:none}
 	html[data-mp-notice="on"] .mp-header{transition:none}
 }
 </style>
@@ -174,9 +188,11 @@ function monpilates_bandeau_footer(): void {
 		return;
 	}
 
-	$config = monpilates_bandeau_config();
+	$config   = monpilates_bandeau_config();
+	$lien     = $config['lien'] ?? array();
+	$variante = sanitize_html_class( $config['variante'] ?? '' );
 	?>
-<div class="mp-notice" id="mp-notice" role="region" aria-label="Information du studio">
+<div class="mp-notice<?php echo $variante ? ' mp-notice--' . esc_attr( $variante ) : ''; ?>" id="mp-notice" role="region" aria-label="Information du studio">
 	<div class="mp-notice__inner">
 		<p class="mp-notice__text mp-notice__long">
 			<span class="mp-notice__titre"><?php echo esc_html( $config['titre'] ); ?></span>
@@ -184,6 +200,12 @@ function monpilates_bandeau_footer(): void {
 			<span class="mp-notice__detail"><?php echo esc_html( $config['detail'] ); ?></span>
 		</p>
 		<p class="mp-notice__text mp-notice__court"><?php echo esc_html( $config['court'] ); ?></p>
+		<?php if ( ! empty( $lien['url'] ) && ! empty( $lien['texte'] ) ) : ?>
+		<a class="mp-notice__lien" href="<?php echo esc_url( $lien['url'] ); ?>">
+			<span class="mp-notice__long"><?php echo esc_html( $lien['texte'] ); ?></span>
+			<span class="mp-notice__court"><?php echo esc_html( $lien['court'] ?? $lien['texte'] ); ?></span>
+		</a>
+		<?php endif; ?>
 		<button type="button" class="mp-notice__close" aria-label="Fermer ce message">
 			<span aria-hidden="true">&times;</span>
 		</button>

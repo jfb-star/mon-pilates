@@ -31,6 +31,7 @@ get_header();
                     <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
                 </svg>
             </div>
+            <?php do_action( 'monpilates_cartes_cadeaux_avant_titre' ); ?>
             <h1 class="mp-gift-hero__title">Cartes cadeaux Pilates à Larmor-Plage</h1>
             <p class="mp-gift-hero__subtitle">
                 Offrez un moment de calme. Une pause face à la mer, un cadeau qui fait vraiment du bien.

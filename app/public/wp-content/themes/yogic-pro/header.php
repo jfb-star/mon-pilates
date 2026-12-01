@@ -208,6 +208,11 @@
                     $phoneNumber = of_get_option('slidedesc2', true);
                     ?>
 
+                    <?php
+                    // Point d'accroche pour les habillages saisonniers (mu-plugin monpilates-noel).
+                    do_action( 'monpilates_hero_avant_slogan' );
+                    ?>
+
                     <div class="monpilates-hero-slogan">
                         <?php echo do_shortcode($slogan); ?>
                     </div>
@@ -230,6 +235,8 @@
                             <?php echo esc_html( $buttonText ); ?>
                         </a>
                         <?php } ?>
+
+                        <?php do_action( 'monpilates_hero_boutons' ); ?>
 
                         <?php if(!empty($giftCardUrl) ) { ?>
                         <a href="<?php echo esc_url($giftCardUrl); ?>" class="hero-btn hero-btn-secondary">
