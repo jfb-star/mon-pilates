@@ -26,6 +26,8 @@ add_action( 'template_redirect', function () {
 		'/shop/'                                => $gift,
 		'/testimonials/'                        => '/',
 		'/carte-cadeau/'                        => $gift,
+		// Adresse courte imprimée sur les cartes cadeaux
+		'/planning/'                            => '/planning-des-cours-de-pilates-larmor-plage/',
 	);
 
 	// Ancienne URL (trop longue) de la page cartes cadeaux, renommée le 01/12/2026.

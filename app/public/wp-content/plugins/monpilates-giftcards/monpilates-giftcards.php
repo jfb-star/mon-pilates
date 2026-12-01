@@ -534,6 +534,34 @@ final class MonPilates_GiftCards {
     }
 
     /**
+     * Mode d'emploi du bénéficiaire (carte PDF, e-mail, page cartes cadeaux).
+     * Les séances offertes sont ajoutées à la main par le studio sur le compte
+     * Bsport du bénéficiaire : la carte ne s'utilise pas seule sur Bsport.
+     *
+     * @param string $reference « #1234 » ou '' (texte générique).
+     * @param string $course    « Pilates Machine » ou '' (texte générique).
+     * @return array[] Liste de [ titre, texte ].
+     */
+    public static function beneficiary_steps( $reference = '', $course = '' ) {
+        $ref = $reference ? 'la référence ' . $reference : 'la référence de la carte';
+        return array(
+            array(
+                'Contactez le studio',
+                'Au 06 99 18 32 16 ou à contact@mon-pilates.bzh, en donnant ' . $ref . ' et votre adresse e-mail.',
+            ),
+            array(
+                'Vos séances sont ajoutées',
+                'Sur votre compte de réservation en ligne (Bsport). Pas encore de compte ? Le studio le crée pour vous.',
+            ),
+            array(
+                'Réservez vos cours',
+                'Sur mon-pilates.bzh/planning, connecté·e avec cette adresse e-mail : choisissez un cours'
+                    . ( $course ? ' ' . $course : '' ) . ', il est déjà payé.',
+            ),
+        );
+    }
+
+    /**
      * « 1 séance » / « 5 séances ».
      */
     public static function sessions_text( $n ) {

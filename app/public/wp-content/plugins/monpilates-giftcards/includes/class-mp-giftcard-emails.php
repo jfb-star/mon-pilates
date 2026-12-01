@@ -196,15 +196,23 @@ class MPGC_Emails {
                                         <h3 style="color: <?php echo $color_dark; ?>; font-size: 16px; margin: 0 0 15px;">
                                             📋 Comment utiliser cette carte ?
                                         </h3>
-                                        <ol style="color: #555; font-size: 14px; line-height: 1.8; margin: 0; padding-left: 20px;">
-                                            <li>Imprimez ou transférez cette carte au bénéficiaire, quand vous le souhaitez</li>
-                                            <li>Le bénéficiaire contacte le studio (06 99 18 32 16 ou contact@mon-pilates.bzh) avec la référence #<?php echo esc_html( $order_id ); ?> pour réserver sa première séance</li>
-                                            <li>La validité démarre à cette première séance<?php
-                                            if ( 1 === count( $cards ) ) {
-                                                echo esc_html( ' : ' . $cards[0]['validity'] . ' mois pour en profiter' );
-                                            }
-                                            ?></li>
+                                        <p style="color: #555; font-size: 14px; line-height: 1.6; margin: 0 0 12px;">
+                                            Imprimez ou transférez la carte au bénéficiaire, quand vous le souhaitez. Ensuite, pour lui ou elle&nbsp;:
+                                        </p>
+                                        <ol style="color: #555; font-size: 14px; line-height: 1.7; margin: 0; padding-left: 20px;">
+                                            <?php
+                                            $mpgc_steps = MonPilates_GiftCards::beneficiary_steps(
+                                                '#' . $order_id,
+                                                1 === count( $cards ) ? $cards[0]['label'] : ''
+                                            );
+                                            foreach ( $mpgc_steps as $mpgc_step ) :
+                                            ?>
+                                            <li style="margin-bottom: 6px;"><strong style="color: <?php echo $color_dark; ?>;"><?php echo esc_html( $mpgc_step[0] ); ?></strong> : <?php echo esc_html( $mpgc_step[1] ); ?></li>
+                                            <?php endforeach; ?>
                                         </ol>
+                                        <p style="color: #555; font-size: 13px; line-height: 1.6; margin: 12px 0 0;">
+                                            La validité<?php echo 1 === count( $cards ) ? esc_html( ' (' . $cards[0]['validity'] . ' mois)' ) : ''; ?> démarre à la première séance.
+                                        </p>
                                     </td>
                                 </tr>
                             </table>

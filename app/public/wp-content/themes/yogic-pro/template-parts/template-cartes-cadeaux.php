@@ -83,8 +83,9 @@ get_header();
                     <div class="mp-gift-how__number">3</div>
                     <h3 class="mp-gift-how__title">Le bénéficiaire en profite</h3>
                     <p class="mp-gift-how__text">
-                        Il ou elle contacte le studio avec la référence de la carte pour réserver sa première séance.
-                        La validité ne démarre qu'à ce moment-là.
+                        Il ou elle appelle le studio avec la référence de la carte&nbsp;: ses séances sont ajoutées
+                        à son compte de réservation en ligne (Bsport). Il ne reste qu'à réserver sur le planning,
+                        le cours est déjà payé. La validité démarre à la première séance.
                     </p>
                 </div>
             </div>

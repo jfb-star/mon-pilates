@@ -94,13 +94,13 @@ defined( 'ABSPATH' ) || exit;
 						<div class="mp-thankyou__step">
 							<div class="mp-thankyou__step-number">2</div>
 							<div class="mp-thankyou__step-text">
-								<strong>Le bénéficiaire contacte</strong> le studio avec la référence de la carte pour réserver
+								<strong>Le bénéficiaire appelle le studio</strong> avec la référence #<?php echo esc_html( $order->get_order_number() ); ?> : ses séances sont ajoutées à son compte de réservation en ligne (Bsport)
 							</div>
 						</div>
 						<div class="mp-thankyou__step">
 							<div class="mp-thankyou__step-number">3</div>
 							<div class="mp-thankyou__step-text">
-								<strong>La validité démarre</strong> à sa première séance
+								<strong>Il ou elle réserve</strong> sur le planning du site, le cours est déjà payé. La validité démarre à la première séance
 							</div>
 						</div>
 					</div>

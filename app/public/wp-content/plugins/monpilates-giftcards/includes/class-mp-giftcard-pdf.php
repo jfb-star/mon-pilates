@@ -209,8 +209,8 @@ class MPGC_PDF {
             text-align: center;
         }
 
-        .gc-logo { display: inline-block; margin-bottom: 18px; }
-        .gc-logo img { height: 80px; width: auto; display: block; }
+        .gc-logo { display: block; margin: 0 auto 18px; }
+        .gc-logo img { height: 80px; width: auto; display: block; margin: 0 auto; }
 
         .gc-eyebrow {
             font-size: 11px;
@@ -264,7 +264,10 @@ class MPGC_PDF {
             font-weight: 500;
             line-height: 1;
             color: var(--c-rose);
-            margin-bottom: 4px;
+            margin-bottom: 12px;
+            /* Chiffres alignés : sans ça Cormorant dessine « 10 » comme « IO » */
+            font-variant-numeric: lining-nums;
+            font-feature-settings: "lnum" 1;
         }
 
         .gc-value-unit {
@@ -365,6 +368,84 @@ class MPGC_PDF {
         .gc-info-value {
             font-size: 13px;
             font-weight: 600;
+            color: var(--c-ink);
+        }
+
+        /* MODE D'EMPLOI */
+        .gc-howto {
+            margin: 4px 56px 26px;
+            padding: 22px 24px 18px;
+            border: 1.5px solid var(--c-teal);
+            border-radius: 14px;
+        }
+
+        .gc-howto-title {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--c-teal-deep);
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .gc-howto-steps {
+            display: flex;
+            gap: 18px;
+            list-style: none;
+        }
+
+        .gc-howto-step {
+            flex: 1;
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .gc-howto-num {
+            flex: 0 0 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: var(--c-rose);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 700;
+            line-height: 26px;
+            text-align: center;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .gc-howto-step strong {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--c-ink);
+            margin-bottom: 3px;
+        }
+
+        .gc-howto-step span {
+            display: block;
+            font-size: 11.5px;
+            line-height: 1.5;
+            color: var(--c-ink-soft);
+        }
+
+        .gc-howto-step .gc-nw {
+            white-space: nowrap;
+            font-weight: 600;
+            color: var(--c-ink);
+        }
+
+        .gc-howto-step .gc-nb {
+            white-space: nowrap;
+            font-style: normal;
+        }
+
+        .gc-howto-note {
+            margin-top: 14px;
+            font-size: 11.5px;
+            text-align: center;
             color: var(--c-ink);
         }
 
@@ -480,6 +561,8 @@ class MPGC_PDF {
                 gap: 14px;
                 padding: 18px 0;
             }
+            .gc-howto { margin: 4px 24px 22px; padding: 18px 16px 14px; }
+            .gc-howto-steps { flex-direction: column; gap: 12px; }
             .gc-footer { padding: 20px 24px 24px; }
             .print-bar { padding: 10px 12px; font-size: 12px; }
             .btn-print { padding: 9px 18px; font-size: 12px; }
@@ -581,12 +664,35 @@ class MPGC_PDF {
             <?php endif; ?>
         </div>
 
-        <footer class="gc-footer">
-            <p class="gc-footer-note">
-                <strong>Pour réserver</strong> : appelez le 06 99 18 32 16 ou écrivez à contact@mon-pilates.bzh
-                en donnant la référence #<?php echo esc_html( $order_id ); ?>.<br>
-                La validité démarre à la première séance.
+        <section class="gc-howto">
+            <div class="gc-howto-title">Comment utiliser votre carte</div>
+            <ol class="gc-howto-steps">
+                <?php
+                $steps = MonPilates_GiftCards::beneficiary_steps( '#' . $order_id, $single_card ? $single_card['label'] : '' );
+                foreach ( $steps as $i => $step ) :
+                ?>
+                <li class="gc-howto-step">
+                    <div class="gc-howto-num"><?php echo (int) $i + 1; ?></div>
+                    <div>
+                        <strong><?php echo esc_html( $step[0] ); ?></strong>
+                        <span><?php
+                            // Téléphone, e-mail et adresse du planning ne doivent jamais être coupés.
+                            echo preg_replace(
+                                '#(06 99 18 32 16|contact@mon-pilates\.bzh|mon-pilates\.bzh/planning)#',
+                                '<b class="gc-nw">$1</b>',
+                                str_replace( 'e-mail', '<i class="gc-nb">e-mail</i>', esc_html( $step[1] ) )
+                            );
+                        ?></span>
+                    </div>
+                </li>
+                <?php endforeach; ?>
+            </ol>
+            <p class="gc-howto-note">
+                La validité<?php echo $single_card ? ' (' . (int) $single_card['validity'] . ' mois)' : ''; ?> démarre à votre première séance.
             </p>
+        </section>
+
+        <footer class="gc-footer">
             <div class="gc-footer-divider"></div>
             <p class="gc-footer-contact">
                 Mon Pilates · Villa les Mouettes · 14 Boulevard des Dunes · 56260 Larmor-Plage<br>
