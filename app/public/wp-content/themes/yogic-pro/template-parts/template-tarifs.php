@@ -427,7 +427,7 @@ get_header();
                 <div class="mp-gift-text">
                     <h2 class="mp-gift-title">Offrez du bien-être</h2>
                     <p class="mp-gift-desc">
-                        Les cartes cadeaux Mon Pilates sont disponibles pour toutes les formules.
+                        Cartes cadeaux Pilates Tapis ou Pilates Machine, de 1 à 10 séances.
                         Un cadeau attentionné, à offrir simplement.
                     </p>
                 </div>

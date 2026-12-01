@@ -144,15 +144,23 @@ Page : https://mon-pilates.bzh/le-studio/
 
 ## Cartes cadeaux
 
-Cartes cadeaux dématérialisées, envoyées par email avec un message personnel. La validité court **à partir de l'activation**, c'est-à-dire de la première séance du bénéficiaire — et non de la date d'achat.
+Cartes cadeaux dématérialisées, envoyées par email à l'acheteur (qui l'offre quand il veut) avec un message personnel. Chaque carte porte sur un type de cours : **Pilates Tapis** (cours collectif au sol, 5 personnes max) ou **Pilates Machine** (cours collectif sur Reformer, 3 personnes max). La validité court **à partir de l'activation**, c'est-à-dire de la première séance du bénéficiaire — et non de la date d'achat.
 
+Pilates Tapis :
 - 1 séance : 20 € — valable 3 mois après activation
 - 5 séances : 95 € — valable 4 mois après activation
 - 10 séances : 180 € — valable 6 mois après activation
 
+Pilates Machine :
+- 1 séance : 30 € — valable 3 mois après activation
+- 5 séances : 140 € — valable 5 mois après activation
+- 10 séances : 270 € — valable 10 mois après activation
+
+Pour utiliser la carte, le bénéficiaire contacte le studio (06 99 18 32 16 ou contact@mon-pilates.bzh) avec la référence de la carte pour réserver sa première séance. Pour offrir un cours privé ou une séance duo, contacter directement le studio.
+
 Différence avec une carte de cours classique : la carte cadeau démarre à la première séance du bénéficiaire, alors qu'une carte achetée pour soi démarre à l'achat.
 
-Page : https://mon-pilates.bzh/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/
+Page : https://mon-pilates.bzh/cartes-cadeaux/
 
 ## Pilates en entreprise
 
@@ -225,7 +233,7 @@ La durée de validité est indiquée à l'achat et varie selon la formule : 3 mo
 Oui, jusqu'à 12 h avant le début de la séance, directement depuis votre espace de réservation en ligne.
 
 **Les cartes cadeaux ont-elles une date d'expiration ?**
-Oui. La validité démarre à l'activation, c'est-à-dire à la première séance du bénéficiaire : 3 mois pour 1 séance, 4 mois pour 5 séances, 6 mois pour 10 séances.
+Oui. La validité démarre à l'activation, c'est-à-dire à la première séance du bénéficiaire : 3, 4 ou 6 mois pour les cartes Pilates Tapis de 1, 5 ou 10 séances ; 3, 5 ou 10 mois pour les cartes Pilates Machine.
 
 **Comment réserver ?**
 Les cours collectifs se réservent en ligne via le planning du site. Les cours privés et les séances duo se calent directement avec l'enseignante, par téléphone au 06 99 18 32 16 ou par email à contact@mon-pilates.bzh.

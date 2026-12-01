@@ -28,7 +28,7 @@ function monpilates_noel_config(): array {
 	return array(
 		'debut'          => '2026-12-01 00:00:00',
 		'fin'            => '2027-01-07 00:00:00',
-		'cartes_cadeaux' => '/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/',
+		'cartes_cadeaux' => '/cartes-cadeaux/',
 	);
 }
 

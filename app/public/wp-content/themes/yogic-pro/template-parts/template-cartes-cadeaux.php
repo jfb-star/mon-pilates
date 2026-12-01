@@ -46,6 +46,94 @@ get_header();
     </section>
 
     <!-- ============================================================
+         COMMENT ÇA MARCHE
+         Le parcours complet, de l'achat à la première séance
+         ============================================================ -->
+    <section class="mp-gift-how">
+        <div class="mp-gift-how__inner">
+            <h2 class="mp-gift-section-title">Comment ça marche&nbsp;?</h2>
+            <p class="mp-gift-section-subtitle">
+                Une carte cadeau, c'est un nombre de séances dans un type de cours, à utiliser quand on veut.
+            </p>
+
+            <div class="mp-gift-how__steps">
+                <div class="mp-gift-how__step">
+                    <div class="mp-gift-how__number">1</div>
+                    <h3 class="mp-gift-how__title">Vous choisissez</h3>
+                    <p class="mp-gift-how__text">
+                        Le cours&nbsp;: <strong>Pilates Tapis</strong> (au sol) ou <strong>Pilates Machine</strong> (sur Reformer).
+                        Puis le nombre de séances&nbsp;: 1, 5 ou 10. Paiement par carte bancaire, sans créer de compte.
+                    </p>
+                </div>
+
+                <div class="mp-gift-how__connector"></div>
+
+                <div class="mp-gift-how__step">
+                    <div class="mp-gift-how__number">2</div>
+                    <h3 class="mp-gift-how__title">Vous la recevez tout de suite</h3>
+                    <p class="mp-gift-how__text">
+                        La carte arrive dans <strong>votre</strong> boîte e-mail, avec votre message personnel.
+                        Vous l'imprimez ou la transférez, au moment que vous choisissez.
+                    </p>
+                </div>
+
+                <div class="mp-gift-how__connector"></div>
+
+                <div class="mp-gift-how__step">
+                    <div class="mp-gift-how__number">3</div>
+                    <h3 class="mp-gift-how__title">Le bénéficiaire en profite</h3>
+                    <p class="mp-gift-how__text">
+                        Il ou elle contacte le studio avec la référence de la carte pour réserver sa première séance.
+                        La validité ne démarre qu'à ce moment-là.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         LES CARTES CADEAUX
+         Produits WooCommerce (plugin monpilates-giftcards), par type de cours
+         ============================================================ -->
+    <section class="mp-gift-cards" id="cartes">
+        <div class="mp-gift-cards__inner">
+            <h2 class="mp-gift-section-title">Choisissez le cours à offrir</h2>
+            <p class="mp-gift-section-subtitle">
+                Deux cours en petit groupe, face à la mer. Pas sûr de son choix&nbsp;? Le Pilates Tapis est la porte d'entrée idéale.
+            </p>
+
+            <?php
+            if ( function_exists( 'MPGC' ) && class_exists( 'WooCommerce' ) ) {
+                echo do_shortcode( '[mpgc_gift_cards]' );
+            } else {
+            ?>
+            <p class="mp-gift-section-subtitle">
+                Les cartes cadeaux sont momentanément indisponibles en ligne. Contactez-nous au
+                <a href="tel:+33699183216">06&nbsp;99&nbsp;18&nbsp;32&nbsp;16</a> ou à
+                <a href="mailto:contact@mon-pilates.bzh">contact@mon-pilates.bzh</a>.
+            </p>
+            <?php } ?>
+
+            <p class="mp-gift-private-note">
+                Envie d'offrir un <strong>cours privé</strong> ou une <strong>séance duo</strong> sur appareils&nbsp;?
+                <a href="mailto:contact@mon-pilates.bzh?subject=Carte%20cadeau%20cours%20priv%C3%A9">Écrivez-nous</a>
+                ou appelez le <a href="tel:+33699183216">06&nbsp;99&nbsp;18&nbsp;32&nbsp;16</a>, on prépare la carte ensemble.
+            </p>
+
+            <!-- Note sur le paiement sécurisé -->
+            <div class="mp-gift-payment-info">
+                <div class="mp-gift-payment-info__inner">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <p>Paiement sécurisé par carte bancaire via Stripe. Vous recevez la carte cadeau par e-mail dès le paiement validé.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
          POURQUOI OFFRIR UNE CARTE CADEAU
          Lever les freins, montrer l'universalité du cadeau
          ============================================================ -->
@@ -114,182 +202,6 @@ get_header();
                     <p class="mp-gift-why__text">
                         Un studio intimiste avec vue sur l'océan, au 14 Boulevard des Dunes à Larmor-Plage.
                         Le cadre idéal pour se reconnecter à soi, loin de l'agitation. Accessible depuis Lorient, Ploemeur et tout le pays de Lorient.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================
-         LES CARTES CADEAUX
-         Intégration WooCommerce avec PDF personnalisé
-         ============================================================ -->
-    <section class="mp-gift-cards" id="cartes">
-        <div class="mp-gift-cards__inner">
-            <h2 class="mp-gift-section-title">Trouvez la carte qui lui ressemble</h2>
-            <p class="mp-gift-section-subtitle">
-                Plusieurs formules, selon l'envie et l'occasion. Tapis ou appareils, à la séance ou en carte.
-            </p>
-
-            <?php
-            // Utiliser le shortcode WooCommerce si le plugin est actif
-            if ( function_exists( 'MPGC' ) && class_exists( 'WooCommerce' ) ) {
-                echo do_shortcode( '[mpgc_gift_cards]' );
-            } else {
-                // Fallback vers l'ancien système Bsport
-            ?>
-            <div class="mp-gift-cards__grid">
-
-                <!-- Carte Découverte -->
-                <div class="mp-gift-card">
-                    <div class="mp-gift-card__header">
-                        <span class="mp-gift-card__label">Pour commencer</span>
-                        <h3 class="mp-gift-card__name">Carte Découverte</h3>
-                        <p class="mp-gift-card__tagline">Pour éveiller la curiosité</p>
-                    </div>
-                    <div class="mp-gift-card__body">
-                        <p class="mp-gift-card__description">
-                            Idéale pour quelqu'un qui n'a jamais essayé le Pilates, ou qui hésite
-                            à se lancer. Une première séance en petit groupe, sans engagement,
-                            pour découvrir les bienfaits en douceur.
-                        </p>
-                        <ul class="mp-gift-card__features">
-                            <li>1 séance collective en petit groupe</li>
-                            <li>Tous niveaux bienvenus</li>
-                            <li>Matériel fourni</li>
-                        </ul>
-                    </div>
-                    <div class="mp-gift-card__footer">
-                        <div class="mp-gift-card__price">
-                            <span class="mp-gift-card__amount">20</span>
-                            <span class="mp-gift-card__currency">€</span>
-                        </div>
-                        <a href="https://backoffice.bsport.io/customer/payment/pass/609533/?membership=3023&force=true"
-                           class="mp-gift-card__cta" target="_blank" rel="noopener">
-                            Offrir cette carte
-                        </a>
-                        <span class="mp-gift-card__validity">Valable 3 mois après activation</span>
-                    </div>
-                </div>
-
-                <!-- Carte Bien-Être -->
-                <div class="mp-gift-card mp-gift-card--featured">
-                    <div class="mp-gift-card__badge">Coup de cœur</div>
-                    <div class="mp-gift-card__header">
-                        <span class="mp-gift-card__label">Le plus offert</span>
-                        <h3 class="mp-gift-card__name">Carte Bien-Être</h3>
-                        <p class="mp-gift-card__tagline">Pour prendre une vraie pause</p>
-                    </div>
-                    <div class="mp-gift-card__body">
-                        <p class="mp-gift-card__description">
-                            Cinq séances, c'est le temps de ressentir les premiers changements :
-                            moins de tensions, plus de fluidité. Un cadeau qui accompagne
-                            sur plusieurs semaines.
-                        </p>
-                        <ul class="mp-gift-card__features">
-                            <li>5 séances collectives en petit groupe</li>
-                            <li>Progression à son rythme</li>
-                            <li>Suivi personnalisé</li>
-                        </ul>
-                    </div>
-                    <div class="mp-gift-card__footer">
-                        <div class="mp-gift-card__price">
-                            <span class="mp-gift-card__amount">95</span>
-                            <span class="mp-gift-card__currency">€</span>
-                        </div>
-                        <a href="https://backoffice.bsport.io/customer/payment/pass/609529/?membership=3023&force=true"
-                           class="mp-gift-card__cta" target="_blank" rel="noopener">
-                            Offrir cette carte
-                        </a>
-                        <span class="mp-gift-card__validity">Valable 4 mois après activation</span>
-                    </div>
-                </div>
-
-                <!-- Carte Équilibre -->
-                <div class="mp-gift-card">
-                    <div class="mp-gift-card__header">
-                        <span class="mp-gift-card__label">Pour durer</span>
-                        <h3 class="mp-gift-card__name">Carte Équilibre</h3>
-                        <p class="mp-gift-card__tagline">Pour ancrer une nouvelle habitude</p>
-                    </div>
-                    <div class="mp-gift-card__body">
-                        <p class="mp-gift-card__description">
-                            Le cadeau idéal pour quelqu'un qui veut vraiment prendre soin de son corps
-                            sur la durée. Dix séances pour installer une pratique régulière
-                            et en récolter tous les bienfaits.
-                        </p>
-                        <ul class="mp-gift-card__features">
-                            <li>10 séances collectives en petit groupe</li>
-                            <li>Une vraie progression dans le temps</li>
-                            <li>Liberté totale sur le planning</li>
-                        </ul>
-                    </div>
-                    <div class="mp-gift-card__footer">
-                        <div class="mp-gift-card__price">
-                            <span class="mp-gift-card__amount">180</span>
-                            <span class="mp-gift-card__currency">€</span>
-                        </div>
-                        <a href="https://backoffice.bsport.io/customer/payment/pass/609530/?membership=3023&force=true"
-                           class="mp-gift-card__cta" target="_blank" rel="noopener">
-                            Offrir cette carte
-                        </a>
-                        <span class="mp-gift-card__validity">Valable 6 mois après activation</span>
-                    </div>
-                </div>
-
-            </div>
-            <?php } ?>
-
-            <!-- Note sur le paiement sécurisé -->
-            <div class="mp-gift-payment-info">
-                <div class="mp-gift-payment-info__inner">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
-                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
-                    </svg>
-                    <p>Paiement sécurisé par carte bancaire via Stripe. Après paiement, vous recevez immédiatement un PDF à imprimer.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================================================
-         COMMENT ÇA MARCHE
-         Rassurer sur la simplicité du processus
-         ============================================================ -->
-    <section class="mp-gift-how">
-        <div class="mp-gift-how__inner">
-            <h2 class="mp-gift-section-title">Offrir une carte, c'est simple</h2>
-
-            <div class="mp-gift-how__steps">
-                <div class="mp-gift-how__step">
-                    <div class="mp-gift-how__number">1</div>
-                    <h3 class="mp-gift-how__title">Vous choisissez</h3>
-                    <p class="mp-gift-how__text">
-                        Sélectionnez la carte qui correspond à la personne et à l'occasion.
-                        Pas de compte à créer.
-                    </p>
-                </div>
-
-                <div class="mp-gift-how__connector"></div>
-
-                <div class="mp-gift-how__step">
-                    <div class="mp-gift-how__number">2</div>
-                    <h3 class="mp-gift-how__title">Vous offrez</h3>
-                    <p class="mp-gift-how__text">
-                        Après paiement, vous recevez la carte au format digital.
-                        Vous pouvez l'imprimer ou l'envoyer directement.
-                    </p>
-                </div>
-
-                <div class="mp-gift-how__connector"></div>
-
-                <div class="mp-gift-how__step">
-                    <div class="mp-gift-how__number">3</div>
-                    <h3 class="mp-gift-how__title">Il/elle réserve</h3>
-                    <p class="mp-gift-how__text">
-                        Le bénéficiaire choisit son créneau sur le planning en ligne
-                        et vient profiter de sa séance. C'est tout.
                     </p>
                 </div>
             </div>

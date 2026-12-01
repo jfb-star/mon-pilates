@@ -123,6 +123,21 @@ final class MonPilates_GiftCards {
         // Vérifier si les produits existent, sinon les créer
         // (cas où WooCommerce a été installé après l'activation du plugin)
         $this->maybe_create_products_on_init();
+
+        // Un seul cadeau par commande : le parcours de paiement est pensé pour
+        // une carte et un bénéficiaire. Choisir une carte remplace la précédente.
+        add_filter( 'woocommerce_add_to_cart_validation', array( $this, 'one_gift_card_per_cart' ), 10, 2 );
+    }
+
+    /**
+     * Vide le panier avant l'ajout d'une carte cadeau (évite d'acheter sans
+     * le voir une carte choisie plus tôt puis abandonnée).
+     */
+    public function one_gift_card_per_cart( $passed, $product_id ) {
+        if ( $passed && self::is_gift_card_product( $product_id ) && WC()->cart && ! WC()->cart->is_empty() ) {
+            WC()->cart->empty_cart();
+        }
+        return $passed;
     }
 
     /**
@@ -153,6 +168,100 @@ final class MonPilates_GiftCards {
         if ( empty( $existing ) ) {
             $this->maybe_create_products();
         }
+
+        $this->maybe_upgrade_catalog();
+    }
+
+    /**
+     * Migration du catalogue (une seule fois par version) :
+     * v2 = type de cours sur chaque carte + cartes Pilates Machine.
+     */
+    public function maybe_upgrade_catalog() {
+        if ( (int) get_option( 'mpgc_catalog_version', 1 ) >= 2 ) {
+            return;
+        }
+
+        $gift_products = get_posts( array(
+            'post_type'      => 'product',
+            'post_status'    => 'any',
+            'posts_per_page' => -1,
+            'meta_key'       => '_mpgc_is_gift_card',
+            'meta_value'     => 'yes',
+        ) );
+
+        foreach ( $gift_products as $post ) {
+            if ( '' === get_post_meta( $post->ID, '_mpgc_course_type', true ) ) {
+                update_post_meta( $post->ID, '_mpgc_course_type', 'tapis' );
+            }
+        }
+
+        // Noms explicites (affichés au paiement, sur la facture et dans le back-office)
+        foreach ( self::catalog() as $prod_data ) {
+            $existing = get_page_by_path( $prod_data['slug'], OBJECT, 'product' );
+            if ( $existing && $existing->post_title !== $prod_data['name'] ) {
+                wp_update_post( array( 'ID' => $existing->ID, 'post_title' => $prod_data['name'] ) );
+            }
+        }
+
+        $this->maybe_create_products();
+
+        update_option( 'mpgc_catalog_version', 2 );
+    }
+
+    /**
+     * Catalogue des cartes cadeaux (source unique pour la création des produits).
+     */
+    public static function catalog() {
+        return array(
+            array(
+                'name'     => 'Carte cadeau Pilates Tapis – 1 séance',
+                'slug'     => 'carte-cadeau-1-seance',
+                'price'    => '20',
+                'sessions' => 1,
+                'type'     => 'tapis',
+                'desc'     => 'Une séance de Pilates Tapis en petit groupe (5 personnes max), face à la mer.',
+            ),
+            array(
+                'name'     => 'Carte cadeau Pilates Tapis – 5 séances',
+                'slug'     => 'carte-cadeau-5-seances',
+                'price'    => '95',
+                'sessions' => 5,
+                'type'     => 'tapis',
+                'desc'     => '5 séances de Pilates Tapis en petit groupe (5 personnes max).',
+            ),
+            array(
+                'name'     => 'Carte cadeau Pilates Tapis – 10 séances',
+                'slug'     => 'carte-cadeau-10-seances',
+                'price'    => '180',
+                'sessions' => 10,
+                'type'     => 'tapis',
+                'desc'     => '10 séances de Pilates Tapis en petit groupe (5 personnes max).',
+            ),
+            array(
+                'name'     => 'Carte cadeau Pilates Machine – 1 séance',
+                'slug'     => 'carte-cadeau-machine-1-seance',
+                'price'    => '30',
+                'sessions' => 1,
+                'type'     => 'machine',
+                'desc'     => 'Une séance de Pilates Machine sur Reformer en petit groupe (3 personnes max).',
+            ),
+            array(
+                'name'     => 'Carte cadeau Pilates Machine – 5 séances',
+                'slug'     => 'carte-cadeau-machine-5-seances',
+                'price'    => '140',
+                'sessions' => 5,
+                'type'     => 'machine',
+                'desc'     => '5 séances de Pilates Machine sur Reformer en petit groupe (3 personnes max).',
+            ),
+            array(
+                'name'     => 'Carte cadeau Pilates Machine – 10 séances',
+                'slug'     => 'carte-cadeau-machine-10-seances',
+                'price'    => '270',
+                'sessions' => 10,
+                'type'     => 'machine',
+                'desc'     => '10 séances de Pilates Machine sur Reformer en petit groupe (3 personnes max).',
+            ),
+        );
     }
 
     /**
@@ -190,31 +299,7 @@ final class MonPilates_GiftCards {
             return;
         }
 
-        $products = array(
-            array(
-                'name'     => 'Carte Cadeau - 1 séance',
-                'slug'     => 'carte-cadeau-1-seance',
-                'price'    => '20',
-                'sessions' => 1,
-                'desc'     => 'Offrez une séance découverte de Pilates face à la mer.',
-            ),
-            array(
-                'name'     => 'Carte Cadeau - 5 séances',
-                'slug'     => 'carte-cadeau-5-seances',
-                'price'    => '95',
-                'sessions' => 5,
-                'desc'     => 'Offrez 5 séances de Pilates pour un vrai parcours bien-être.',
-            ),
-            array(
-                'name'     => 'Carte Cadeau - 10 séances',
-                'slug'     => 'carte-cadeau-10-seances',
-                'price'    => '180',
-                'sessions' => 10,
-                'desc'     => 'Offrez 10 séances de Pilates pour une transformation complète.',
-            ),
-        );
-
-        foreach ( $products as $prod_data ) {
+        foreach ( self::catalog() as $prod_data ) {
             // Vérifier si le produit existe déjà
             $existing = get_page_by_path( $prod_data['slug'], OBJECT, 'product' );
             if ( $existing ) {
@@ -237,6 +322,7 @@ final class MonPilates_GiftCards {
             // Ajouter les métadonnées
             update_post_meta( $product_id, '_mpgc_is_gift_card', 'yes' );
             update_post_meta( $product_id, '_mpgc_sessions', $prod_data['sessions'] );
+            update_post_meta( $product_id, '_mpgc_course_type', $prod_data['type'] );
 
             // Catégorie
             $cat_id = $this->get_or_create_category();
@@ -353,6 +439,106 @@ final class MonPilates_GiftCards {
      */
     public static function get_product_sessions( $product_id ) {
         return (int) get_post_meta( $product_id, '_mpgc_sessions', true );
+    }
+
+    /**
+     * Types de cours qu'une carte cadeau peut couvrir.
+     */
+    public static function course_types() {
+        return array(
+            'tapis'   => array(
+                'label'    => 'Pilates Tapis',
+                'kicker'   => 'Cours collectif au sol',
+                'summary'  => 'Au sol, sur tapis, avec petit matériel (ballon, élastique, cercle). La base de la méthode : posture, respiration, renforcement en profondeur.',
+                'short'    => 'cours collectif au sol, 5 personnes max',
+                'chips'    => array( '5 personnes max', 'Tapis et petit matériel', 'Tous niveaux, débutants bienvenus' ),
+                'page'     => '/seances-petit-groupe/',
+                'validity' => array( 1 => 3, 5 => 4, 10 => 6 ),
+            ),
+            'machine' => array(
+                'label'    => 'Pilates Machine',
+                'kicker'   => 'Cours collectif sur Reformer',
+                'summary'  => 'Sur Reformer, la machine emblématique du Pilates : ressorts et chariot guident le mouvement et ajoutent de la résistance. Un Reformer par personne.',
+                'short'    => 'cours collectif sur Reformer, 3 personnes max',
+                'chips'    => array( '3 personnes max', 'Un Reformer chacun', 'Débutants bienvenus' ),
+                'page'     => '/seances-pilates-machine/',
+                'validity' => array( 1 => 3, 5 => 5, 10 => 10 ),
+            ),
+        );
+    }
+
+    /**
+     * Type de cours d'un produit carte cadeau (les anciennes cartes sont des cartes Tapis).
+     */
+    public static function get_product_course_type( $product_id ) {
+        $type = get_post_meta( $product_id, '_mpgc_course_type', true );
+        return isset( self::course_types()[ $type ] ) ? $type : 'tapis';
+    }
+
+    /**
+     * Validité en mois à partir de la première séance.
+     */
+    public static function get_validity_months( $type, $sessions ) {
+        $types = self::course_types();
+        $map   = isset( $types[ $type ] ) ? $types[ $type ]['validity'] : $types['tapis']['validity'];
+        return isset( $map[ $sessions ] ) ? (int) $map[ $sessions ] : 6;
+    }
+
+    /**
+     * Cartes contenues dans une commande, regroupées par type de cours.
+     *
+     * @return array[] Chaque ligne : type, label, short, sessions, validity (mois).
+     */
+    public static function get_order_cards( $order ) {
+        $cards = array();
+        if ( ! $order ) {
+            return $cards;
+        }
+        $types = self::course_types();
+        foreach ( $order->get_items() as $item ) {
+            $pid = $item->get_product_id();
+            if ( ! self::is_gift_card_product( $pid ) ) {
+                continue;
+            }
+            $type     = $item->get_meta( '_mpgc_course_type' );
+            if ( ! isset( $types[ $type ] ) ) {
+                $type = self::get_product_course_type( $pid );
+            }
+            $sessions = self::get_product_sessions( $pid );
+            for ( $i = 0; $i < max( 1, (int) $item->get_quantity() ); $i++ ) {
+                $cards[] = array(
+                    'type'     => $type,
+                    'label'    => $types[ $type ]['label'],
+                    'short'    => $types[ $type ]['short'],
+                    'sessions' => $sessions,
+                    'validity' => self::get_validity_months( $type, $sessions ),
+                );
+            }
+        }
+        return $cards;
+    }
+
+    /**
+     * « 5 séances de Pilates Machine » (plusieurs cartes reliées par « + »).
+     */
+    public static function get_order_cards_text( $order ) {
+        $parts = array();
+        foreach ( self::get_order_cards( $order ) as $card ) {
+            $parts[] = self::sessions_text( $card['sessions'] ) . ' de ' . $card['label'];
+        }
+        if ( $parts ) {
+            return implode( ' + ', $parts );
+        }
+        $total = (int) $order->get_meta( '_mpgc_total_sessions' );
+        return self::sessions_text( $total ) . ' de Pilates';
+    }
+
+    /**
+     * « 1 séance » / « 5 séances ».
+     */
+    public static function sessions_text( $n ) {
+        $n = (int) $n;
+        return $n . ( $n > 1 ? ' séances' : ' séance' );
     }
 }
 

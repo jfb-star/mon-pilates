@@ -21,6 +21,7 @@ class MPGC_Checkout {
 
         // Sauvegarder les données
         add_action( 'woocommerce_checkout_create_order', array( $this, 'save_gift_card_data' ), 10, 2 );
+        add_action( 'woocommerce_checkout_create_order_line_item', array( __CLASS__, 'save_item_course_type' ), 10, 4 );
 
         // Après paiement réussi
         add_action( 'woocommerce_payment_complete', array( $this, 'process_gift_card_order' ), 10, 1 );
@@ -82,11 +83,11 @@ class MPGC_Checkout {
         $gift_cards_in_cart = array();
         foreach ( WC()->cart->get_cart() as $cart_item_key => $cart_item ) {
             if ( MonPilates_GiftCards::is_gift_card_product( $cart_item['product_id'] ) ) {
-                $product = wc_get_product( $cart_item['product_id'] );
                 $sessions = MonPilates_GiftCards::get_product_sessions( $cart_item['product_id'] );
+                $type     = MonPilates_GiftCards::get_product_course_type( $cart_item['product_id'] );
                 $gift_cards_in_cart[] = array(
                     'key'      => $cart_item_key,
-                    'name'     => $product->get_name(),
+                    'name'     => MonPilates_GiftCards::sessions_text( $sessions ) . ' de ' . MonPilates_GiftCards::course_types()[ $type ]['label'],
                     'sessions' => $sessions,
                     'qty'      => $cart_item['quantity'],
                 );
@@ -120,7 +121,7 @@ class MPGC_Checkout {
                        maxlength="254"
                        value="<?php echo esc_attr( WC()->checkout->get_value( 'mpgc_recipient_email' ) ); ?>"
                        required>
-                <span class="mpgc-field-note">La carte cadeau sera envoyée à cette adresse. Cette donnée est utilisée uniquement pour la livraison de votre carte cadeau.</span>
+                <span class="mpgc-field-note">La carte vous est envoyée à vous, pour que vous puissiez l'offrir quand vous le souhaitez. Cette adresse sert seulement à retrouver la carte si le bénéficiaire la perd.</span>
             </p>
 
             <p class="form-row form-row-wide">
@@ -183,8 +184,8 @@ class MPGC_Checkout {
             <div class="mpgc-info-box">
                 <p>
                     <strong>📧 Comment ça marche ?</strong><br>
-                    Après votre paiement, vous recevrez immédiatement un email avec la carte cadeau en PDF à imprimer ou transférer.
-                    Le destinataire pourra l'utiliser pour réserver ses séances.
+                    Dès le paiement validé, vous recevez par email la carte cadeau à imprimer ou à transférer.
+                    Le bénéficiaire contacte ensuite le studio avec la référence de la carte pour réserver sa première séance.
                 </p>
             </div>
         </div>
@@ -312,6 +313,15 @@ class MPGC_Checkout {
             }
         }
         $order->update_meta_data( '_mpgc_total_sessions', $total_sessions );
+    }
+
+    /**
+     * Type de cours des lignes de commande (garde une trace même si le produit change ensuite).
+     */
+    public static function save_item_course_type( $item, $cart_item_key, $values, $order ) {
+        if ( MonPilates_GiftCards::is_gift_card_product( $values['product_id'] ) ) {
+            $item->add_meta_data( '_mpgc_course_type', MonPilates_GiftCards::get_product_course_type( $values['product_id'] ), true );
+        }
     }
 
     /**

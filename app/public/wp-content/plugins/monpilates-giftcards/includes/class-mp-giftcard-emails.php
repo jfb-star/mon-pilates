@@ -124,15 +124,9 @@ class MPGC_Emails {
         $buyer_name = $order->get_billing_first_name();
         $recipient_name = $order->get_meta( '_mpgc_recipient_name' );
         $recipient_email = $order->get_meta( '_mpgc_recipient_email' );
-        $total_sessions = $order->get_meta( '_mpgc_total_sessions' );
         $pdf_url = MPGC()->pdf->get_pdf_download_url( $order );
-
-        // Texte des séances
-        if ( $total_sessions == 1 ) {
-            $sessions_text = '1 séance de Pilates';
-        } else {
-            $sessions_text = $total_sessions . ' séances de Pilates';
-        }
+        $cards = MonPilates_GiftCards::get_order_cards( $order );
+        $sessions_text = MonPilates_GiftCards::get_order_cards_text( $order );
 
         // Couleurs
         $color_ocean = MPGC_COLOR_OCEAN;
@@ -203,9 +197,13 @@ class MPGC_Emails {
                                             📋 Comment utiliser cette carte ?
                                         </h3>
                                         <ol style="color: #555; font-size: 14px; line-height: 1.8; margin: 0; padding-left: 20px;">
-                                            <li>Imprimez ou transférez cette carte au bénéficiaire</li>
-                                            <li>Le bénéficiaire contacte le studio pour sa première réservation</li>
-                                            <li>Les séances sont créditées sur son compte lors de la première venue</li>
+                                            <li>Imprimez ou transférez cette carte au bénéficiaire, quand vous le souhaitez</li>
+                                            <li>Le bénéficiaire contacte le studio (06 99 18 32 16 ou contact@mon-pilates.bzh) avec la référence #<?php echo esc_html( $order_id ); ?> pour réserver sa première séance</li>
+                                            <li>La validité démarre à cette première séance<?php
+                                            if ( 1 === count( $cards ) ) {
+                                                echo esc_html( ' : ' . $cards[0]['validity'] . ' mois pour en profiter' );
+                                            }
+                                            ?></li>
                                         </ol>
                                     </td>
                                 </tr>
@@ -290,11 +288,11 @@ class MPGC_Emails {
 
         $recipient_name = $order->get_meta( '_mpgc_recipient_name' );
         $recipient_email = $order->get_meta( '_mpgc_recipient_email' );
-        $total_sessions = $order->get_meta( '_mpgc_total_sessions' );
+        $total_sessions = MonPilates_GiftCards::get_order_cards_text( $order );
 
         if ( $plain_text ) {
             echo "\n\n=== CARTE CADEAU ===\n";
-            echo "Séances : " . $total_sessions . "\n";
+            echo "Carte : " . $total_sessions . "\n";
             if ( $recipient_name ) {
                 echo "Bénéficiaire : " . $recipient_name . "\n";
             }
@@ -303,7 +301,7 @@ class MPGC_Emails {
             ?>
             <div style="margin: 20px 0; padding: 20px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid <?php echo MPGC_COLOR_ROSE; ?>;">
                 <h3 style="margin: 0 0 10px; color: <?php echo MPGC_COLOR_DARK; ?>;">🎁 Carte Cadeau</h3>
-                <p style="margin: 5px 0;"><strong>Séances :</strong> <?php echo esc_html( $total_sessions ); ?></p>
+                <p style="margin: 5px 0;"><strong>Carte :</strong> <?php echo esc_html( $total_sessions ); ?></p>
                 <?php if ( $recipient_name ) : ?>
                 <p style="margin: 5px 0;"><strong>Bénéficiaire :</strong> <?php echo esc_html( $recipient_name ); ?></p>
                 <?php endif; ?>

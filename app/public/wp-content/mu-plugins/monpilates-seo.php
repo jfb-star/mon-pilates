@@ -17,7 +17,7 @@ add_action( 'template_redirect', function () {
 
 	$path = trailingslashit( strtolower( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH ) ) );
 
-	$gift = '/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/';
+	$gift = '/cartes-cadeaux/';
 
 	$map = array(
 		'/nouvelle-salle-pilates-larmor-plage/' => '/seances-individuelles/',
@@ -25,7 +25,14 @@ add_action( 'template_redirect', function () {
 		'/cours-prives/'                        => '/seances-individuelles/',
 		'/shop/'                                => $gift,
 		'/testimonials/'                        => '/',
+		'/carte-cadeau/'                        => $gift,
 	);
+
+	// Ancienne URL (trop longue) de la page cartes cadeaux, renommée le 01/12/2026.
+	// Uniquement si la nouvelle page existe, pour ne jamais rediriger vers une 404.
+	if ( '/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/' === $path && get_page_by_path( 'cartes-cadeaux' ) ) {
+		$map[ $path ] = $gift;
+	}
 
 	$target = $map[ $path ] ?? null;
 

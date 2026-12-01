@@ -775,3 +775,175 @@
     max-width: 800px;
     margin: 0 auto;
 }
+
+/* ==========================================================================
+   CARTES PAR TYPE DE COURS (Tapis / Machine)
+   ========================================================================== */
+
+.mp-gift-types-nav {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: -16px auto 56px;
+}
+
+.mp-gift-types-nav__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 220px;
+    padding: 14px 28px;
+    background: var(--gift-white);
+    border: 1px solid rgba(90, 138, 154, 0.25);
+    border-radius: var(--gift-radius-sm);
+    text-decoration: none;
+    color: var(--gift-dark);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mp-gift-types-nav__link:hover,
+.mp-gift-types-nav__link:focus-visible {
+    border-color: var(--gift-ocean-deep);
+    box-shadow: var(--gift-shadow);
+    color: var(--gift-dark);
+}
+
+.mp-gift-types-nav__link strong {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.mp-gift-types-nav__link span {
+    font-size: 0.8rem;
+    color: var(--gift-gray);
+}
+
+.mp-gift-group {
+    scroll-margin-top: 120px;
+}
+
+.mp-gift-group + .mp-gift-group {
+    margin-top: 72px;
+    padding-top: 64px;
+    border-top: 1px solid rgba(90, 138, 154, 0.2);
+}
+
+.mp-gift-group__header {
+    max-width: 680px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.mp-gift-group__kicker {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--gift-ocean-deep);
+    margin-bottom: 8px;
+}
+
+.mp-gift-group__title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.5rem, 3.5vw, 1.9rem);
+    font-weight: 500;
+    color: var(--gift-dark);
+    margin: 0 0 12px;
+}
+
+.mp-gift-group__summary {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--gift-dark-soft);
+    margin: 0 0 16px;
+}
+
+.mp-gift-group__chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.mp-gift-group__chips li {
+    padding: 5px 14px;
+    background: var(--gift-ocean-light);
+    color: var(--gift-ocean-deep);
+    font-size: 0.8rem;
+    font-weight: 500;
+    border-radius: 20px;
+    margin: 0;
+}
+
+.mp-gift-group__more {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--gift-ocean-deep);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.mp-gift-group__more:hover {
+    color: var(--gift-rose);
+}
+
+.mp-gift-group .mp-gift-cards__grid {
+    margin-bottom: 0;
+}
+
+.mp-gift-card__course {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--gift-ocean-deep);
+    margin-top: 4px;
+}
+
+.mp-gift-card__unit {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--gift-gray);
+    margin-top: 2px;
+}
+
+.mp-gift-private-note {
+    max-width: 640px;
+    margin: 56px auto 0;
+    padding: 20px 24px;
+    background: var(--gift-white);
+    border-radius: var(--gift-radius-sm);
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--gift-dark-soft);
+}
+
+.mp-gift-private-note a {
+    color: var(--gift-rose);
+    font-weight: 600;
+}
+
+.mp-gift-how .mp-gift-section-subtitle {
+    max-width: 620px;
+}
+
+@media (max-width: 600px) {
+    .mp-gift-types-nav {
+        margin-bottom: 40px;
+    }
+    .mp-gift-types-nav__link {
+        min-width: 0;
+        flex: 1 1 140px;
+        padding: 12px 14px;
+    }
+    .mp-gift-group + .mp-gift-group {
+        margin-top: 56px;
+        padding-top: 48px;
+    }
+}

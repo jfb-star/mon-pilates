@@ -1,6 +1,6 @@
 <?php
 /**
- * Template: Affichage des cartes cadeaux (style premium)
+ * Template: Affichage des cartes cadeaux, regroupées par type de cours
  *
  * Shortcode: [mpgc_gift_cards]
  *
@@ -9,9 +9,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
-// Récupérer les produits cartes cadeaux
-$args = array(
+$products = get_posts( array(
     'post_type'      => 'product',
+    'post_status'    => 'publish',
     'posts_per_page' => -1,
     'meta_query'     => array(
         array(
@@ -22,125 +22,155 @@ $args = array(
     'orderby'        => 'meta_value_num',
     'meta_key'       => '_mpgc_sessions',
     'order'          => 'ASC',
-);
-
-$products = get_posts( $args );
+) );
 
 if ( empty( $products ) ) {
     echo '<p>Aucune carte cadeau disponible pour le moment.</p>';
     return;
 }
 
-// Données pour chaque carte
+$course_types = MonPilates_GiftCards::course_types();
+
+// Textes de chaque carte, par type de cours puis nombre de séances
 $cards_config = array(
-    1 => array(
-        'label'       => 'Pour commencer',
-        'name'        => 'Carte Découverte',
-        'tagline'     => 'Pour éveiller la curiosité',
-        'description' => 'Idéale pour quelqu\'un qui n\'a jamais essayé le Pilates, ou qui hésite à se lancer. Une première séance en petit groupe, sans engagement, pour découvrir les bienfaits en douceur.',
-        'features'    => array(
-            '1 séance collective en petit groupe',
-            'Tous niveaux bienvenus',
-            'Matériel fourni',
+    'tapis'   => array(
+        1  => array(
+            'label'       => 'Pour essayer',
+            'tagline'     => 'Pour éveiller la curiosité',
+            'description' => 'Idéale pour quelqu\'un qui n\'a jamais essayé le Pilates, ou qui hésite à se lancer. Un premier cours en douceur, sans engagement.',
         ),
-        'validity'    => 'Valable 3 mois après activation',
-        'featured'    => false,
+        5  => array(
+            'label'       => 'Le plus offert',
+            'tagline'     => 'Pour prendre une vraie pause',
+            'description' => 'Cinq cours, c\'est le temps de sentir les premiers changements : moins de tensions, plus de fluidité. Un cadeau qui accompagne sur plusieurs semaines.',
+            'badge'       => 'Coup de cœur',
+        ),
+        10 => array(
+            'label'       => 'Pour durer',
+            'tagline'     => 'Pour ancrer une nouvelle habitude',
+            'description' => 'Pour quelqu\'un qui veut prendre soin de son corps sur la durée. Dix cours pour installer une pratique régulière et en récolter les bienfaits.',
+        ),
     ),
-    5 => array(
-        'label'       => 'Le plus offert',
-        'name'        => 'Carte Bien-Être',
-        'tagline'     => 'Pour prendre une vraie pause',
-        'description' => 'Cinq séances, c\'est le temps de ressentir les premiers changements : moins de tensions, plus de fluidité. Un cadeau qui accompagne sur plusieurs semaines.',
-        'features'    => array(
-            '5 séances collectives en petit groupe',
-            'Progression à son rythme',
-            'Suivi personnalisé',
+    'machine' => array(
+        1  => array(
+            'label'       => 'Pour essayer',
+            'tagline'     => 'Pour découvrir le Reformer',
+            'description' => 'Un premier cours sur machine, pour sentir comment le Reformer soutient le mouvement tout en faisant travailler en profondeur. Aucune expérience nécessaire.',
         ),
-        'validity'    => 'Valable 4 mois après activation',
-        'featured'    => true,
-        'badge'       => 'Coup de cœur',
-    ),
-    10 => array(
-        'label'       => 'Pour durer',
-        'name'        => 'Carte Équilibre',
-        'tagline'     => 'Pour ancrer une nouvelle habitude',
-        'description' => 'Le cadeau idéal pour quelqu\'un qui veut vraiment prendre soin de son corps sur la durée. Dix séances pour installer une pratique régulière et en récolter tous les bienfaits.',
-        'features'    => array(
-            '10 séances collectives en petit groupe',
-            'Transformation durable',
-            'Liberté totale sur le planning',
+        5  => array(
+            'label'       => 'Pour progresser',
+            'tagline'     => 'Pour prendre ses marques sur machine',
+            'description' => 'Cinq cours pour être à l\'aise sur le Reformer et ressentir le travail ciblé qu\'il permet : gainage, mobilité, posture.',
+            'badge'       => 'Nouveau',
         ),
-        'validity'    => 'Valable 6 mois après activation',
-        'featured'    => false,
+        10 => array(
+            'label'       => 'Pour durer',
+            'tagline'     => 'Pour une pratique régulière sur Reformer',
+            'description' => 'Pour quelqu\'un qui pratique déjà ou qui veut s\'y mettre sérieusement. Dix cours pour une vraie progression sur machine.',
+        ),
     ),
 );
 
-// Construire les données avec les produits WooCommerce
-$cards_data = array();
+// Regrouper les produits par type de cours
+$groups = array();
 foreach ( $products as $post ) {
     $product  = wc_get_product( $post->ID );
-    $sessions = (int) get_post_meta( $post->ID, '_mpgc_sessions', true );
+    $type     = MonPilates_GiftCards::get_product_course_type( $post->ID );
+    $sessions = MonPilates_GiftCards::get_product_sessions( $post->ID );
 
-    if ( ! isset( $cards_config[ $sessions ] ) ) {
+    if ( ! $product || ! isset( $cards_config[ $type ][ $sessions ] ) ) {
         continue;
     }
 
-    $config = $cards_config[ $sessions ];
-    // URL directe vers le wizard checkout
-    $cart_url = add_query_arg( 'add-to-cart', $product->get_id(), wc_get_checkout_url() );
-    $cards_data[] = array(
-        'product'     => $product,
+    $config = $cards_config[ $type ][ $sessions ];
+    $price  = (float) $product->get_price();
+
+    $groups[ $type ][] = array(
         'sessions'    => $sessions,
-        'price'       => $product->get_price(),
-        'url'         => $cart_url,
+        'price'       => $price,
+        'per_session' => $sessions > 1 ? $price / $sessions : 0,
+        // Ajout au panier puis wizard de paiement
+        'url'         => add_query_arg( 'add-to-cart', $product->get_id(), wc_get_checkout_url() ),
         'label'       => $config['label'],
-        'name'        => $config['name'],
         'tagline'     => $config['tagline'],
         'description' => $config['description'],
-        'features'    => $config['features'],
-        'validity'    => $config['validity'],
-        'featured'    => $config['featured'],
         'badge'       => isset( $config['badge'] ) ? $config['badge'] : '',
+        'validity'    => MonPilates_GiftCards::get_validity_months( $type, $sessions ),
     );
 }
+
+$format_price = function ( $amount ) {
+    return number_format( $amount, floor( $amount ) == $amount ? 0 : 2, ',', ' ' );
+};
 ?>
 
-<div class="mp-gift-cards__grid">
-
-    <?php foreach ( $cards_data as $card ) : ?>
-    <div class="mp-gift-card <?php echo $card['featured'] ? 'mp-gift-card--featured' : ''; ?>">
-        <?php if ( $card['badge'] ) : ?>
-        <div class="mp-gift-card__badge"><?php echo esc_html( $card['badge'] ); ?></div>
-        <?php endif; ?>
-
-        <div class="mp-gift-card__header">
-            <span class="mp-gift-card__label"><?php echo esc_html( $card['label'] ); ?></span>
-            <h3 class="mp-gift-card__name"><?php echo esc_html( $card['name'] ); ?></h3>
-            <p class="mp-gift-card__tagline"><?php echo esc_html( $card['tagline'] ); ?></p>
-        </div>
-
-        <div class="mp-gift-card__body">
-            <p class="mp-gift-card__description">
-                <?php echo esc_html( $card['description'] ); ?>
-            </p>
-            <ul class="mp-gift-card__features">
-                <?php foreach ( $card['features'] as $feature ) : ?>
-                <li><?php echo esc_html( $feature ); ?></li>
-                <?php endforeach; ?>
-            </ul>
-        </div>
-
-        <div class="mp-gift-card__footer">
-            <div class="mp-gift-card__price">
-                <span class="mp-gift-card__amount"><?php echo esc_html( number_format( $card['price'], 0, ',', ' ' ) ); ?></span>
-                <span class="mp-gift-card__currency">€</span>
-            </div>
-            <a href="<?php echo esc_url( $card['url'] ); ?>" class="mp-gift-card__cta">
-                Offrir cette carte
-            </a>
-            <span class="mp-gift-card__validity"><?php echo esc_html( $card['validity'] ); ?></span>
-        </div>
-    </div>
+<?php if ( count( $groups ) > 1 ) : ?>
+<nav class="mp-gift-types-nav" aria-label="Type de cours">
+    <?php foreach ( $groups as $type => $cards ) : ?>
+    <a href="#carte-<?php echo esc_attr( $type ); ?>" class="mp-gift-types-nav__link">
+        <strong><?php echo esc_html( $course_types[ $type ]['label'] ); ?></strong>
+        <span><?php echo esc_html( $course_types[ $type ]['kicker'] ); ?></span>
+    </a>
     <?php endforeach; ?>
+</nav>
+<?php endif; ?>
 
+<?php foreach ( $groups as $type => $cards ) :
+    $course = $course_types[ $type ];
+?>
+<div class="mp-gift-group mp-gift-group--<?php echo esc_attr( $type ); ?>" id="carte-<?php echo esc_attr( $type ); ?>">
+
+    <div class="mp-gift-group__header">
+        <span class="mp-gift-group__kicker"><?php echo esc_html( $course['kicker'] ); ?></span>
+        <h3 class="mp-gift-group__title">Cartes cadeaux <?php echo esc_html( $course['label'] ); ?></h3>
+        <p class="mp-gift-group__summary"><?php echo esc_html( $course['summary'] ); ?></p>
+        <ul class="mp-gift-group__chips">
+            <?php foreach ( $course['chips'] as $chip ) : ?>
+            <li><?php echo esc_html( $chip ); ?></li>
+            <?php endforeach; ?>
+        </ul>
+        <a class="mp-gift-group__more" href="<?php echo esc_url( home_url( $course['page'] ) ); ?>">
+            Comment se passe un cours de <?php echo esc_html( $course['label'] ); ?>&nbsp;?
+        </a>
+    </div>
+
+    <div class="mp-gift-cards__grid">
+        <?php foreach ( $cards as $card ) : ?>
+        <div class="mp-gift-card <?php echo $card['badge'] ? 'mp-gift-card--featured' : ''; ?>">
+            <?php if ( $card['badge'] ) : ?>
+            <div class="mp-gift-card__badge"><?php echo esc_html( $card['badge'] ); ?></div>
+            <?php endif; ?>
+
+            <div class="mp-gift-card__header">
+                <span class="mp-gift-card__label"><?php echo esc_html( $card['label'] ); ?></span>
+                <h4 class="mp-gift-card__name">
+                    <?php echo esc_html( MonPilates_GiftCards::sessions_text( $card['sessions'] ) ); ?>
+                    <span class="mp-gift-card__course"><?php echo esc_html( $course['label'] ); ?></span>
+                </h4>
+                <p class="mp-gift-card__tagline"><?php echo esc_html( $card['tagline'] ); ?></p>
+            </div>
+
+            <div class="mp-gift-card__body">
+                <p class="mp-gift-card__description"><?php echo esc_html( $card['description'] ); ?></p>
+            </div>
+
+            <div class="mp-gift-card__footer">
+                <div class="mp-gift-card__price">
+                    <span class="mp-gift-card__amount"><?php echo esc_html( $format_price( $card['price'] ) ); ?></span>
+                    <span class="mp-gift-card__currency">€</span>
+                    <?php if ( $card['per_session'] ) : ?>
+                    <span class="mp-gift-card__unit">soit <?php echo esc_html( $format_price( $card['per_session'] ) ); ?>&nbsp;€ la séance</span>
+                    <?php endif; ?>
+                </div>
+                <a href="<?php echo esc_url( $card['url'] ); ?>" class="mp-gift-card__cta" rel="nofollow">
+                    Offrir cette carte
+                </a>
+                <span class="mp-gift-card__validity">
+                    Valable <?php echo (int) $card['validity']; ?>&nbsp;mois à partir de la première séance
+                </span>
+            </div>
+        </div>
+        <?php endforeach; ?>
+    </div>
 </div>
+<?php endforeach; ?>

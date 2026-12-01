@@ -94,8 +94,7 @@ class MPGC_Admin {
         switch ( $column ) {
             case 'mpgc_gift_card':
                 if ( $is_gift_card ) {
-                    $sessions = $order->get_meta( '_mpgc_total_sessions' );
-                    echo '<span class="mpgc-badge mpgc-badge--gift">🎁 ' . esc_html( $sessions ) . ' séance' . ( $sessions > 1 ? 's' : '' ) . '</span>';
+                    echo '<span class="mpgc-badge mpgc-badge--gift">🎁 ' . esc_html( MonPilates_GiftCards::get_order_cards_text( $order ) ) . '</span>';
                 } else {
                     echo '<span class="mpgc-badge mpgc-badge--none">—</span>';
                 }
@@ -262,7 +261,7 @@ class MPGC_Admin {
             <div class="mpgc-admin-section">
                 <div class="mpgc-admin-row">
                     <span class="mpgc-admin-label">Type :</span>
-                    <span class="mpgc-admin-value"><strong><?php echo esc_html( $sessions ); ?> séance<?php echo $sessions > 1 ? 's' : ''; ?></strong></span>
+                    <span class="mpgc-admin-value"><strong><?php echo esc_html( MonPilates_GiftCards::get_order_cards_text( $order ) ); ?></strong></span>
                 </div>
 
                 <div class="mpgc-admin-row">
@@ -561,7 +560,9 @@ class MPGC_Admin {
         if ( 'mpgc_gift_card' === $column ) {
             if ( MonPilates_GiftCards::is_gift_card_product( $post_id ) ) {
                 $sessions = MonPilates_GiftCards::get_product_sessions( $post_id );
-                echo '<span title="Carte cadeau ' . esc_attr( $sessions ) . ' séances">🎁</span>';
+                $type     = MonPilates_GiftCards::get_product_course_type( $post_id );
+                $label    = MonPilates_GiftCards::course_types()[ $type ]['label'];
+                echo '<span title="' . esc_attr( 'Carte cadeau ' . $label . ' : ' . MonPilates_GiftCards::sessions_text( $sessions ) ) . '">🎁 ' . esc_html( $label ) . '</span>';
             }
         }
     }
@@ -588,6 +589,19 @@ class MPGC_Admin {
             'description'       => __( 'Nombre de séances incluses dans cette carte cadeau', 'monpilates-giftcards' ),
         ) );
 
+        $type_options = array();
+        foreach ( MonPilates_GiftCards::course_types() as $key => $course ) {
+            $type_options[ $key ] = $course['label'];
+        }
+        woocommerce_wp_select( array(
+            'id'          => '_mpgc_course_type',
+            'label'       => __( 'Type de cours', 'monpilates-giftcards' ),
+            'options'     => $type_options,
+            'value'       => MonPilates_GiftCards::get_product_course_type( $post->ID ),
+            'description' => __( 'Cours couvert par la carte (affiché sur la page, la carte PDF et les e-mails). Les nombres de séances affichés sur la page : 1, 5 ou 10.', 'monpilates-giftcards' ),
+            'desc_tip'    => true,
+        ) );
+
         echo '</div>';
     }
 
@@ -600,6 +614,13 @@ class MPGC_Admin {
 
         if ( isset( $_POST['_mpgc_sessions'] ) ) {
             update_post_meta( $post_id, '_mpgc_sessions', absint( $_POST['_mpgc_sessions'] ) );
+        }
+
+        if ( isset( $_POST['_mpgc_course_type'] ) ) {
+            $type = sanitize_key( wp_unslash( $_POST['_mpgc_course_type'] ) );
+            if ( isset( MonPilates_GiftCards::course_types()[ $type ] ) ) {
+                update_post_meta( $post_id, '_mpgc_course_type', $type );
+            }
         }
     }
 
@@ -697,9 +718,9 @@ class MPGC_Admin {
                     <h2>Configuration</h2>
                     <p>Les produits cartes cadeaux sont automatiquement créés à l'activation du plugin :</p>
                     <ul>
-                        <li>Carte Cadeau - 1 séance (20€)</li>
-                        <li>Carte Cadeau - 5 séances (95€)</li>
-                        <li>Carte Cadeau - 10 séances (180€)</li>
+                        <?php foreach ( MonPilates_GiftCards::catalog() as $item ) : ?>
+                        <li><?php echo esc_html( $item['name'] . ' (' . $item['price'] . ' €)' ); ?></li>
+                        <?php endforeach; ?>
                     </ul>
                     <p>Pour modifier les prix, éditez les produits dans WooCommerce > Produits.</p>
                 </div>

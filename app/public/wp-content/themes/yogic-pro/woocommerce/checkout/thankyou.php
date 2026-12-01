@@ -29,7 +29,9 @@ defined( 'ABSPATH' ) || exit;
 		// Données de la commande
 		$recipient_name = $order->get_meta( '_mpgc_recipient_name' );
 		$total_sessions = $order->get_meta( '_mpgc_total_sessions' );
-		$sessions_text  = $total_sessions == 1 ? '1 séance' : $total_sessions . ' séances';
+		$sessions_text  = ( $is_gift_card && class_exists( 'MonPilates_GiftCards' ) && method_exists( 'MonPilates_GiftCards', 'get_order_cards_text' ) )
+			? MonPilates_GiftCards::get_order_cards_text( $order )
+			: ( $total_sessions == 1 ? '1 séance de Pilates' : $total_sessions . ' séances de Pilates' );
 	?>
 
 		<?php if ( $order->has_status( 'failed' ) ) : ?>
@@ -56,7 +58,7 @@ defined( 'ABSPATH' ) || exit;
 					</div>
 					<h2 class="mp-thankyou__title">Votre cadeau est prêt !</h2>
 					<p class="mp-thankyou__subtitle">
-						La carte cadeau <strong><?php echo esc_html( $sessions_text ); ?> de Pilates</strong>
+						La carte cadeau <strong><?php echo esc_html( $sessions_text ); ?></strong>
 						<?php if ( $recipient_name ) : ?>
 							pour <strong><?php echo esc_html( $recipient_name ); ?></strong>
 						<?php endif; ?>
@@ -92,13 +94,13 @@ defined( 'ABSPATH' ) || exit;
 						<div class="mp-thankyou__step">
 							<div class="mp-thankyou__step-number">2</div>
 							<div class="mp-thankyou__step-text">
-								<strong>Le bénéficiaire contacte</strong> le studio pour réserver
+								<strong>Le bénéficiaire contacte</strong> le studio avec la référence de la carte pour réserver
 							</div>
 						</div>
 						<div class="mp-thankyou__step">
 							<div class="mp-thankyou__step-number">3</div>
 							<div class="mp-thankyou__step-text">
-								<strong>Les séances sont activées</strong> lors de la première venue
+								<strong>La validité démarre</strong> à sa première séance
 							</div>
 						</div>
 					</div>

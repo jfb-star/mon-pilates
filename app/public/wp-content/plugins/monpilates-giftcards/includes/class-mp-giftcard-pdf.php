@@ -133,6 +133,8 @@ class MPGC_PDF {
         $recipient_name = $order->get_meta( '_mpgc_recipient_name' );
         $personal_message = $order->get_meta( '_mpgc_personal_message' );
         $total_sessions = $order->get_meta( '_mpgc_total_sessions' );
+        $cards = MonPilates_GiftCards::get_order_cards( $order );
+        $single_card = 1 === count( $cards ) ? $cards[0] : null;
         $order_date = $order->get_date_created()->date_i18n( 'j F Y' );
         $buyer_name = $order->get_billing_first_name() . ' ' . $order->get_billing_last_name();
 
@@ -270,6 +272,13 @@ class MPGC_PDF {
             font-weight: 600;
             letter-spacing: 3px;
             text-transform: uppercase;
+            color: var(--c-ink-soft);
+        }
+
+        .gc-value-detail {
+            margin-top: 8px;
+            font-size: 13px;
+            font-style: italic;
             color: var(--c-ink-soft);
         }
 
@@ -524,8 +533,18 @@ class MPGC_PDF {
         </header>
 
         <section class="gc-value">
+            <?php if ( $single_card ) : ?>
+            <div class="gc-value-amount"><?php echo (int) $single_card['sessions']; ?></div>
+            <div class="gc-value-unit"><?php echo esc_html( ( $single_card['sessions'] > 1 ? 'séances de ' : 'séance de ' ) . $single_card['label'] ); ?></div>
+            <div class="gc-value-detail"><?php echo esc_html( ucfirst( $single_card['short'] ) ); ?></div>
+            <?php elseif ( $cards ) : ?>
+            <div class="gc-value-amount"><?php echo (int) $total_sessions; ?></div>
+            <div class="gc-value-unit">séances de Pilates</div>
+            <div class="gc-value-detail"><?php echo esc_html( MonPilates_GiftCards::get_order_cards_text( $order ) ); ?></div>
+            <?php else : ?>
             <div class="gc-value-amount"><?php echo (int) $total_sessions; ?></div>
             <div class="gc-value-unit"><?php echo $total_sessions > 1 ? 'séances de Pilates' : 'séance de Pilates'; ?></div>
+            <?php endif; ?>
         </section>
 
         <?php if ( ! empty( $recipient_name ) ) : ?>
@@ -554,12 +573,19 @@ class MPGC_PDF {
                 <div class="gc-info-label">Offert par</div>
                 <div class="gc-info-value"><?php echo esc_html( $buyer_name ); ?></div>
             </div>
+            <?php if ( $single_card ) : ?>
+            <div class="gc-info-item">
+                <div class="gc-info-label">Validité</div>
+                <div class="gc-info-value"><?php echo (int) $single_card['validity']; ?> mois</div>
+            </div>
+            <?php endif; ?>
         </div>
 
         <footer class="gc-footer">
             <p class="gc-footer-note">
-                Cette carte sera <strong>activée à la première séance</strong>.<br>
-                Présentez-la à votre arrivée au studio, ou mentionnez la référence lors de votre réservation.
+                <strong>Pour réserver</strong> : appelez le 06 99 18 32 16 ou écrivez à contact@mon-pilates.bzh
+                en donnant la référence #<?php echo esc_html( $order_id ); ?>.<br>
+                La validité démarre à la première séance.
             </p>
             <div class="gc-footer-divider"></div>
             <p class="gc-footer-contact">

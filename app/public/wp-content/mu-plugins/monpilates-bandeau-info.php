@@ -41,7 +41,7 @@ function monpilates_bandeau_config(): array {
 		'court'    => 'Noël : offrez du Pilates face à la mer',
 		// Facultatif : bouton à droite du message (laisser vide pour un simple texte).
 		'lien'     => array(
-			'url'   => '/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/',
+			'url'   => '/cartes-cadeaux/',
 			'texte' => 'Choisir une carte',
 			'court' => 'Offrir',
 		),

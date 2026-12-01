@@ -16,14 +16,17 @@ if ( WC()->cart ) {
 	foreach ( WC()->cart->get_cart() as $cart_item ) {
 		$pid = $cart_item['product_id'];
 		if ( 'yes' === get_post_meta( $pid, '_mpgc_is_gift_card', true ) ) {
-			$product      = wc_get_product( $pid );
-			$sessions     = (int) get_post_meta( $pid, '_mpgc_sessions', true );
-			$validity_map = array( 1 => '3 mois', 5 => '4 mois', 10 => '6 mois' );
-			$gift_data    = array(
-				'name'     => $product->get_name(),
-				'sessions' => $sessions,
+			$product   = wc_get_product( $pid );
+			$sessions  = (int) get_post_meta( $pid, '_mpgc_sessions', true );
+			$has_types = class_exists( 'MonPilates_GiftCards' ) && method_exists( 'MonPilates_GiftCards', 'course_types' );
+			$type      = $has_types ? MonPilates_GiftCards::get_product_course_type( $pid ) : 'tapis';
+			$course    = $has_types ? MonPilates_GiftCards::course_types()[ $type ] : array( 'label' => 'Pilates', 'short' => '' );
+			$gift_data = array(
+				'name'     => $sessions . ( $sessions > 1 ? ' séances' : ' séance' ) . ' de ' . $course['label'],
+				'course'   => $course['label'],
+				'short'    => $course['short'],
 				'price'    => number_format( $product->get_price(), 0, ',', ' ' ),
-				'validity' => isset( $validity_map[ $sessions ] ) ? $validity_map[ $sessions ] : '6 mois',
+				'validity' => ( $has_types ? MonPilates_GiftCards::get_validity_months( $type, $sessions ) : 6 ) . ' mois',
 			);
 			break;
 		}
@@ -64,11 +67,11 @@ if ( ! $checkout->is_registration_enabled() && $checkout->is_registration_requir
 		<div class="mp-gift-summary">
 			<div class="mp-gift-summary__visual">🎁</div>
 			<div class="mp-gift-summary__details">
-				<span class="mp-gift-summary__badge">Carte cadeau Pilates</span>
+				<span class="mp-gift-summary__badge">Carte cadeau <?php echo esc_html( $gift_data['course'] ); ?></span>
 				<h3 class="mp-gift-summary__name"><?php echo esc_html( $gift_data['name'] ); ?></h3>
 				<p class="mp-gift-summary__meta">
-					<?php echo esc_html( $gift_data['sessions'] ); ?> séance<?php echo $gift_data['sessions'] > 1 ? 's' : ''; ?>
-					· Valable <?php echo esc_html( $gift_data['validity'] ); ?> après activation
+					<?php if ( $gift_data['short'] ) : ?><?php echo esc_html( ucfirst( $gift_data['short'] ) ); ?><br><?php endif; ?>
+					Valable <?php echo esc_html( $gift_data['validity'] ); ?> à partir de la première séance
 				</p>
 			</div>
 			<div class="mp-gift-summary__price">

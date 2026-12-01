@@ -255,7 +255,7 @@ function yogic_pro_scripts() {
 	// Style page "Cartes Cadeaux" premium
 	if ( is_page_template('template-parts/template-cartes-cadeaux.php')
 		|| is_page('cartes-cadeaux') || is_page('carte-cadeau') || is_page('offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient') ) {
-		wp_enqueue_style( 'yogic-pro-cartes-cadeaux', get_template_directory_uri().'/css/mp-cartes-cadeaux.css', array('yogic-pro-custom-monpilates') );
+		wp_enqueue_style( 'yogic-pro-cartes-cadeaux', get_template_directory_uri().'/css/mp-cartes-cadeaux.css', array('yogic-pro-custom-monpilates'), filemtime( get_template_directory().'/css/mp-cartes-cadeaux.css' ) );
 	}
 
 	// Style pages locales SEO (Pilates Lorient, Pilates Ploemeur)
@@ -1126,8 +1126,8 @@ endif; // class_exists
 function mp_get_gift_card_url() {
     // Slugs possibles pour la page cartes cadeaux
     $slugs = array(
-        'offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient',
         'cartes-cadeaux',
+        'offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient',
         'carte-cadeau',
     );
 
@@ -1139,7 +1139,7 @@ function mp_get_gift_card_url() {
     }
 
     // Fallback : URL par défaut
-    return home_url( '/offrez-du-bien-etre-avec-nos-cartes-cadeaux-pilates-a-larmor-plage-pres-de-lorient/' );
+    return home_url( '/cartes-cadeaux/' );
 }
 
 /**
